@@ -1,0 +1,220 @@
+{
+  "version": 2,
+  "book": "思考，快与慢",
+  "chapter": "ch08",
+  "title": "第6章 意料之外与情理之中",
+  "audio": "norms-surprises-causes.mp3",
+  "duration": 1155.72,
+  "guided": [
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "norms-surprises-causes.html#p-thinking-v2-000412",
+      "audioref": "norms-surprises-causes.mp3#t=0.000,4.320"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "norms-surprises-causes.html#p-thinking-v2-000413",
+      "audioref": "norms-surprises-causes.mp3#t=4.670,47.610"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "norms-surprises-causes.html#p-thinking-v2-000414",
+      "audioref": "norms-surprises-causes.mp3#t=47.960,51.440"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "norms-surprises-causes.html#p-thinking-v2-000415",
+      "audioref": "norms-surprises-causes.mp3#t=51.790,88.470"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "norms-surprises-causes.html#p-thinking-v2-000416",
+      "audioref": "norms-surprises-causes.mp3#t=88.820,135.710"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "norms-surprises-causes.html#p-thinking-v2-000417",
+      "audioref": "norms-surprises-causes.mp3#t=136.060,222.190"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "norms-surprises-causes.html#p-thinking-v2-000418",
+      "audioref": "norms-surprises-causes.mp3#t=222.540,277.020"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "norms-surprises-causes.html#p-thinking-v2-000419",
+      "audioref": "norms-surprises-causes.mp3#t=277.370,295.540"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "norms-surprises-causes.html#p-thinking-v2-000420",
+      "audioref": "norms-surprises-causes.mp3#t=295.890,344.930"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "norms-surprises-causes.html#p-thinking-v2-000421",
+      "audioref": "norms-surprises-causes.mp3#t=345.280,384.250"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "norms-surprises-causes.html#p-thinking-v2-000422",
+      "audioref": "norms-surprises-causes.mp3#t=384.600,439.510"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "norms-surprises-causes.html#p-thinking-v2-000423",
+      "audioref": "norms-surprises-causes.mp3#t=439.860,510.370"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "norms-surprises-causes.html#p-thinking-v2-000424",
+      "audioref": "norms-surprises-causes.mp3#t=510.720,543.260"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "norms-surprises-causes.html#p-thinking-v2-000425",
+      "audioref": "norms-surprises-causes.mp3#t=543.610,588.370"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "norms-surprises-causes.html#p-thinking-v2-000426",
+      "audioref": "norms-surprises-causes.mp3#t=588.720,590.560"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "norms-surprises-causes.html#p-thinking-v2-000427",
+      "audioref": "norms-surprises-causes.mp3#t=590.910,634.930"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "norms-surprises-causes.html#p-thinking-v2-000428",
+      "audioref": "norms-surprises-causes.mp3#t=635.280,694.380"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "norms-surprises-causes.html#p-thinking-v2-000429",
+      "audioref": "norms-surprises-causes.mp3#t=694.730,715.140"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "norms-surprises-causes.html#p-thinking-v2-000430",
+      "audioref": "norms-surprises-causes.mp3#t=715.490,716.650"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "norms-surprises-causes.html#p-thinking-v2-000431",
+      "audioref": "norms-surprises-causes.mp3#t=717.000,723.270"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "norms-surprises-causes.html#p-thinking-v2-000432",
+      "audioref": "norms-surprises-causes.mp3#t=723.620,778.950"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "norms-surprises-causes.html#p-thinking-v2-000433",
+      "audioref": "norms-surprises-causes.mp3#t=779.300,870.660"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "norms-surprises-causes.html#p-thinking-v2-000434",
+      "audioref": "norms-surprises-causes.mp3#t=871.010,955.420"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "norms-surprises-causes.html#p-thinking-v2-000435",
+      "audioref": "norms-surprises-causes.mp3#t=955.770,1033.570"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "norms-surprises-causes.html#p-thinking-v2-000436",
+      "audioref": "norms-surprises-causes.mp3#t=1033.920,1058.350"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "norms-surprises-causes.html#p-thinking-v2-000437",
+      "audioref": "norms-surprises-causes.mp3#t=1058.700,1121.400"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "norms-surprises-causes.html#p-thinking-v2-000438",
+      "audioref": "norms-surprises-causes.mp3#t=1121.750,1124.230"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "norms-surprises-causes.html#p-thinking-v2-000439",
+      "audioref": "norms-surprises-causes.mp3#t=1124.580,1136.700"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "norms-surprises-causes.html#p-thinking-v2-000440",
+      "audioref": "norms-surprises-causes.mp3#t=1137.050,1145.630"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "norms-surprises-causes.html#p-thinking-v2-000441",
+      "audioref": "norms-surprises-causes.mp3#t=1145.980,1155.720"
+    }
+  ]
+}

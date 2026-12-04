@@ -1,0 +1,500 @@
+{
+  "version": 2,
+  "book": "思考，快与慢",
+  "chapter": "ch35",
+  "title": "第30章 被过分关注的罕见事件",
+  "audio": "rare-events.mp3",
+  "duration": 1760.81,
+  "guided": [
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "rare-events.html#p-thinking-v2-001742",
+      "audioref": "rare-events.mp3#t=0.000,3.600"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "rare-events.html#p-thinking-v2-001743",
+      "audioref": "rare-events.mp3#t=3.950,44.830"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "rare-events.html#p-thinking-v2-001744",
+      "audioref": "rare-events.mp3#t=45.180,97.170"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "rare-events.html#p-thinking-v2-001745",
+      "audioref": "rare-events.mp3#t=97.520,161.290"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "rare-events.html#p-thinking-v2-001746",
+      "audioref": "rare-events.mp3#t=161.640,234.320"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "rare-events.html#p-thinking-v2-001747",
+      "audioref": "rare-events.mp3#t=234.670,239.230"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "rare-events.html#p-thinking-v2-001748",
+      "audioref": "rare-events.mp3#t=239.580,243.980"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "rare-events.html#p-thinking-v2-001749",
+      "audioref": "rare-events.mp3#t=244.330,254.570"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "rare-events.html#p-thinking-v2-001750",
+      "audioref": "rare-events.mp3#t=254.920,267.180"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "rare-events.html#p-thinking-v2-001751",
+      "audioref": "rare-events.mp3#t=267.530,279.360"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "rare-events.html#p-thinking-v2-001752",
+      "audioref": "rare-events.mp3#t=279.710,281.870"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "rare-events.html#p-thinking-v2-001753",
+      "audioref": "rare-events.mp3#t=282.220,285.940"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "rare-events.html#p-thinking-v2-001754",
+      "audioref": "rare-events.mp3#t=286.290,296.490"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "rare-events.html#p-thinking-v2-001755",
+      "audioref": "rare-events.mp3#t=296.840,334.760"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "rare-events.html#p-thinking-v2-001756",
+      "audioref": "rare-events.mp3#t=335.110,345.830"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "rare-events.html#p-thinking-v2-001757",
+      "audioref": "rare-events.mp3#t=346.180,350.900"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "rare-events.html#p-thinking-v2-001758",
+      "audioref": "rare-events.mp3#t=351.250,397.680"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "rare-events.html#p-thinking-v2-001759",
+      "audioref": "rare-events.mp3#t=398.030,430.130"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "rare-events.html#p-thinking-v2-001760",
+      "audioref": "rare-events.mp3#t=430.480,498.840"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "rare-events.html#p-thinking-v2-001761",
+      "audioref": "rare-events.mp3#t=499.190,539.710"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "rare-events.html#p-thinking-v2-001762",
+      "audioref": "rare-events.mp3#t=540.060,567.830"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "rare-events.html#p-thinking-v2-001763",
+      "audioref": "rare-events.mp3#t=568.180,571.100"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "rare-events.html#p-thinking-v2-001764",
+      "audioref": "rare-events.mp3#t=571.450,639.060"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "rare-events.html#p-thinking-v2-001765",
+      "audioref": "rare-events.mp3#t=639.410,691.080"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "rare-events.html#p-thinking-v2-001766",
+      "audioref": "rare-events.mp3#t=691.430,706.260"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "rare-events.html#p-thinking-v2-001767",
+      "audioref": "rare-events.mp3#t=706.610,711.130"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "rare-events.html#p-thinking-v2-001768",
+      "audioref": "rare-events.mp3#t=711.480,716.040"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "rare-events.html#p-thinking-v2-001769",
+      "audioref": "rare-events.mp3#t=716.390,721.590"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "rare-events.html#p-thinking-v2-001770",
+      "audioref": "rare-events.mp3#t=721.940,770.290"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "rare-events.html#p-thinking-v2-001771",
+      "audioref": "rare-events.mp3#t=770.640,779.880"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "rare-events.html#p-thinking-v2-001772",
+      "audioref": "rare-events.mp3#t=780.230,786.910"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "rare-events.html#p-thinking-v2-001773",
+      "audioref": "rare-events.mp3#t=787.260,794.500"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "rare-events.html#p-thinking-v2-001774",
+      "audioref": "rare-events.mp3#t=794.850,804.570"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "rare-events.html#p-thinking-v2-001775",
+      "audioref": "rare-events.mp3#t=804.920,813.280"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "rare-events.html#p-thinking-v2-001776",
+      "audioref": "rare-events.mp3#t=813.630,819.910"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "rare-events.html#p-thinking-v2-001777",
+      "audioref": "rare-events.mp3#t=820.260,826.580"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "rare-events.html#p-thinking-v2-001778",
+      "audioref": "rare-events.mp3#t=826.930,853.990"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "rare-events.html#p-thinking-v2-001779",
+      "audioref": "rare-events.mp3#t=854.340,881.800"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "rare-events.html#p-thinking-v2-001780",
+      "audioref": "rare-events.mp3#t=882.150,887.910"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "rare-events.html#p-thinking-v2-001781",
+      "audioref": "rare-events.mp3#t=888.260,896.380"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "rare-events.html#p-thinking-v2-001782",
+      "audioref": "rare-events.mp3#t=896.730,938.590"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "rare-events.html#p-thinking-v2-001783",
+      "audioref": "rare-events.mp3#t=938.940,943.340"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "rare-events.html#p-thinking-v2-001784",
+      "audioref": "rare-events.mp3#t=943.690,958.880"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "rare-events.html#p-thinking-v2-001785",
+      "audioref": "rare-events.mp3#t=959.230,963.470"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "rare-events.html#p-thinking-v2-001786",
+      "audioref": "rare-events.mp3#t=963.820,967.660"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "rare-events.html#p-thinking-v2-001787",
+      "audioref": "rare-events.mp3#t=968.010,995.560"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "rare-events.html#p-thinking-v2-001788",
+      "audioref": "rare-events.mp3#t=995.910,1057.140"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "rare-events.html#p-thinking-v2-001789",
+      "audioref": "rare-events.mp3#t=1057.490,1119.390"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "rare-events.html#p-thinking-v2-001790",
+      "audioref": "rare-events.mp3#t=1119.740,1184.290"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "rare-events.html#p-thinking-v2-001791",
+      "audioref": "rare-events.mp3#t=1184.640,1208.870"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "rare-events.html#p-thinking-v2-001792",
+      "audioref": "rare-events.mp3#t=1209.220,1223.610"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "rare-events.html#p-thinking-v2-001793",
+      "audioref": "rare-events.mp3#t=1223.960,1238.630"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "rare-events.html#p-thinking-v2-001794",
+      "audioref": "rare-events.mp3#t=1238.980,1296.310"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "rare-events.html#p-thinking-v2-001795",
+      "audioref": "rare-events.mp3#t=1296.660,1327.550"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "rare-events.html#p-thinking-v2-001796",
+      "audioref": "rare-events.mp3#t=1327.900,1330.700"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "rare-events.html#p-thinking-v2-001797",
+      "audioref": "rare-events.mp3#t=1331.050,1466.040"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "rare-events.html#p-thinking-v2-001798",
+      "audioref": "rare-events.mp3#t=1466.390,1501.520"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "rare-events.html#p-thinking-v2-001799",
+      "audioref": "rare-events.mp3#t=1501.870,1544.480"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "rare-events.html#p-thinking-v2-001800",
+      "audioref": "rare-events.mp3#t=1544.830,1578.900"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "rare-events.html#p-thinking-v2-001801",
+      "audioref": "rare-events.mp3#t=1579.250,1582.010"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "rare-events.html#p-thinking-v2-001802",
+      "audioref": "rare-events.mp3#t=1582.360,1598.840"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "rare-events.html#p-thinking-v2-001803",
+      "audioref": "rare-events.mp3#t=1599.190,1621.650"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "rare-events.html#p-thinking-v2-001804",
+      "audioref": "rare-events.mp3#t=1622.000,1654.980"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "rare-events.html#p-thinking-v2-001805",
+      "audioref": "rare-events.mp3#t=1655.330,1715.070"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "rare-events.html#p-thinking-v2-001806",
+      "audioref": "rare-events.mp3#t=1715.420,1717.860"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "rare-events.html#p-thinking-v2-001807",
+      "audioref": "rare-events.mp3#t=1718.210,1728.630"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "rare-events.html#p-thinking-v2-001808",
+      "audioref": "rare-events.mp3#t=1728.980,1737.800"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "rare-events.html#p-thinking-v2-001809",
+      "audioref": "rare-events.mp3#t=1738.150,1743.820"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "rare-events.html#p-thinking-v2-001810",
+      "audioref": "rare-events.mp3#t=1744.170,1749.690"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "rare-events.html#p-thinking-v2-001811",
+      "audioref": "rare-events.mp3#t=1750.040,1760.810"
+    }
+  ]
+}

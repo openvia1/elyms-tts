@@ -1,0 +1,507 @@
+{
+  "version": 2,
+  "book": "思考，快与慢",
+  "chapter": "ch31",
+  "title": "第26章 更人性化的前景理论",
+  "audio": "prospect-theory.mp3",
+  "duration": 1570.29,
+  "guided": [
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "prospect-theory.html#p-thinking-v2-001493",
+      "audioref": "prospect-theory.mp3#t=0.000,3.120"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "prospect-theory.html#p-thinking-v2-001494",
+      "audioref": "prospect-theory.mp3#t=3.470,61.600"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "prospect-theory.html#p-thinking-v2-001495",
+      "audioref": "prospect-theory.mp3#t=61.950,122.200"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "prospect-theory.html#p-thinking-v2-001496",
+      "audioref": "prospect-theory.mp3#t=122.550,161.200"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "prospect-theory.html#p-thinking-v2-001497",
+      "audioref": "prospect-theory.mp3#t=161.550,166.230"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "prospect-theory.html#p-thinking-v2-001498",
+      "audioref": "prospect-theory.mp3#t=166.580,225.990"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "prospect-theory.html#p-thinking-v2-001499",
+      "audioref": "prospect-theory.mp3#t=226.340,253.290"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "prospect-theory.html#p-thinking-v2-001500",
+      "audioref": "prospect-theory.mp3#t=253.640,256.680"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "prospect-theory.html#p-thinking-v2-001501",
+      "audioref": "prospect-theory.mp3#t=257.030,262.670"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "prospect-theory.html#p-thinking-v2-001502",
+      "audioref": "prospect-theory.mp3#t=263.020,265.180"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "prospect-theory.html#p-thinking-v2-001503",
+      "audioref": "prospect-theory.mp3#t=265.530,271.850"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "prospect-theory.html#p-thinking-v2-001504",
+      "audioref": "prospect-theory.mp3#t=272.200,287.430"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "prospect-theory.html#p-thinking-v2-001505",
+      "audioref": "prospect-theory.mp3#t=287.780,322.620"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "prospect-theory.html#p-thinking-v2-001506",
+      "audioref": "prospect-theory.mp3#t=322.970,359.660"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "prospect-theory.html#p-thinking-v2-001507",
+      "audioref": "prospect-theory.mp3#t=360.010,374.430"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "prospect-theory.html#p-thinking-v2-001508",
+      "audioref": "prospect-theory.mp3#t=374.780,383.600"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "prospect-theory.html#p-thinking-v2-001509",
+      "audioref": "prospect-theory.mp3#t=383.950,389.590"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "prospect-theory.html#p-thinking-v2-001510",
+      "audioref": "prospect-theory.mp3#t=389.940,424.490"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "prospect-theory.html#p-thinking-v2-001511",
+      "audioref": "prospect-theory.mp3#t=424.840,434.480"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "prospect-theory.html#p-thinking-v2-001512",
+      "audioref": "prospect-theory.mp3#t=434.830,475.460"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "prospect-theory.html#p-thinking-v2-001513",
+      "audioref": "prospect-theory.mp3#t=475.810,527.570"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "prospect-theory.html#p-thinking-v2-001514",
+      "audioref": "prospect-theory.mp3#t=527.920,569.570"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "prospect-theory.html#p-thinking-v2-001515",
+      "audioref": "prospect-theory.mp3#t=569.920,593.670"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "prospect-theory.html#p-thinking-v2-001516",
+      "audioref": "prospect-theory.mp3#t=594.020,645.280"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "prospect-theory.html#p-thinking-v2-001517",
+      "audioref": "prospect-theory.mp3#t=645.630,671.400"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "prospect-theory.html#p-thinking-v2-001518",
+      "audioref": "prospect-theory.mp3#t=671.750,691.050"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "prospect-theory.html#p-thinking-v2-001519",
+      "audioref": "prospect-theory.mp3#t=691.400,739.410"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "prospect-theory.html#p-thinking-v2-001520",
+      "audioref": "prospect-theory.mp3#t=739.760,741.040"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "prospect-theory.html#p-thinking-v2-001521",
+      "audioref": "prospect-theory.mp3#t=741.390,746.630"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "prospect-theory.html#p-thinking-v2-001522",
+      "audioref": "prospect-theory.mp3#t=746.980,779.050"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "prospect-theory.html#p-thinking-v2-001523",
+      "audioref": "prospect-theory.mp3#t=779.400,783.450"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "prospect-theory.html#p-thinking-v2-001524",
+      "audioref": "prospect-theory.mp3#t=783.800,786.760"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "prospect-theory.html#p-thinking-v2-001525",
+      "audioref": "prospect-theory.mp3#t=787.110,790.510"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "prospect-theory.html#p-thinking-v2-001526",
+      "audioref": "prospect-theory.mp3#t=790.860,793.490"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "prospect-theory.html#p-thinking-v2-001527",
+      "audioref": "prospect-theory.mp3#t=793.840,835.340"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "prospect-theory.html#p-thinking-v2-001528",
+      "audioref": "prospect-theory.mp3#t=835.690,887.600"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "prospect-theory.html#p-thinking-v2-001529",
+      "audioref": "prospect-theory.mp3#t=887.950,901.150"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "prospect-theory.html#p-thinking-v2-001530",
+      "audioref": "prospect-theory.mp3#t=901.500,927.430"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "prospect-theory.html#p-thinking-v2-001531",
+      "audioref": "prospect-theory.mp3#t=927.780,936.440"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "prospect-theory.html#p-thinking-v2-001532",
+      "audioref": "prospect-theory.mp3#t=936.790,940.030"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "prospect-theory.html#p-thinking-v2-001533",
+      "audioref": "prospect-theory.mp3#t=940.380,968.890"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "prospect-theory.html#p-thinking-v2-001534",
+      "audioref": "prospect-theory.mp3#t=969.240,971.240"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "prospect-theory.html#p-thinking-v2-001535",
+      "audioref": "prospect-theory.mp3#t=971.590,982.010"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "prospect-theory.html#p-thinking-v2-001536",
+      "audioref": "prospect-theory.mp3#t=982.360,988.360"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "prospect-theory.html#p-thinking-v2-001537",
+      "audioref": "prospect-theory.mp3#t=988.710,995.670"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "prospect-theory.html#p-thinking-v2-001538",
+      "audioref": "prospect-theory.mp3#t=996.020,1023.760"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "prospect-theory.html#p-thinking-v2-001539",
+      "audioref": "prospect-theory.mp3#t=1024.110,1084.600"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "prospect-theory.html#p-thinking-v2-001540",
+      "audioref": "prospect-theory.mp3#t=1084.950,1091.350"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "prospect-theory.html#p-thinking-v2-001541",
+      "audioref": "prospect-theory.mp3#t=1091.700,1098.540"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "prospect-theory.html#p-thinking-v2-001542",
+      "audioref": "prospect-theory.mp3#t=1098.890,1105.810"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "prospect-theory.html#p-thinking-v2-001543",
+      "audioref": "prospect-theory.mp3#t=1106.160,1129.120"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "prospect-theory.html#p-thinking-v2-001544",
+      "audioref": "prospect-theory.mp3#t=1129.470,1173.710"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "prospect-theory.html#p-thinking-v2-001545",
+      "audioref": "prospect-theory.mp3#t=1174.060,1177.100"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "prospect-theory.html#p-thinking-v2-001546",
+      "audioref": "prospect-theory.mp3#t=1177.450,1187.380"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "prospect-theory.html#p-thinking-v2-001547",
+      "audioref": "prospect-theory.mp3#t=1187.730,1224.060"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "prospect-theory.html#p-thinking-v2-001548",
+      "audioref": "prospect-theory.mp3#t=1224.410,1305.110"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "prospect-theory.html#p-thinking-v2-001549",
+      "audioref": "prospect-theory.mp3#t=1305.460,1321.760"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "prospect-theory.html#p-thinking-v2-001550",
+      "audioref": "prospect-theory.mp3#t=1322.110,1326.990"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "prospect-theory.html#p-thinking-v2-001551",
+      "audioref": "prospect-theory.mp3#t=1327.340,1334.180"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "prospect-theory.html#p-thinking-v2-001552",
+      "audioref": "prospect-theory.mp3#t=1334.530,1343.080"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "prospect-theory.html#p-thinking-v2-001553",
+      "audioref": "prospect-theory.mp3#t=1343.430,1416.520"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "prospect-theory.html#p-thinking-v2-001554",
+      "audioref": "prospect-theory.mp3#t=1416.870,1432.880"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "prospect-theory.html#p-thinking-v2-001555",
+      "audioref": "prospect-theory.mp3#t=1433.230,1440.100"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "prospect-theory.html#p-thinking-v2-001556",
+      "audioref": "prospect-theory.mp3#t=1440.450,1448.970"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "prospect-theory.html#p-thinking-v2-001557",
+      "audioref": "prospect-theory.mp3#t=1449.320,1477.080"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "prospect-theory.html#p-thinking-v2-001558",
+      "audioref": "prospect-theory.mp3#t=1477.430,1518.040"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "prospect-theory.html#p-thinking-v2-001559",
+      "audioref": "prospect-theory.mp3#t=1518.390,1550.040"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "prospect-theory.html#p-thinking-v2-001560",
+      "audioref": "prospect-theory.mp3#t=1550.390,1552.710"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "prospect-theory.html#p-thinking-v2-001561",
+      "audioref": "prospect-theory.mp3#t=1553.060,1558.140"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "prospect-theory.html#p-thinking-v2-001562",
+      "audioref": "prospect-theory.mp3#t=1558.490,1565.010"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "prospect-theory.html#p-thinking-v2-001563",
+      "audioref": "prospect-theory.mp3#t=1565.360,1570.290"
+    }
+  ]
+}

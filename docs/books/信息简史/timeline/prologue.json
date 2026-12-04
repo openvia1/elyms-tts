@@ -1,0 +1,178 @@
+{
+  "version": 2,
+  "book": "信息简史",
+  "chapter": "ch01",
+  "title": "引子",
+  "audio": "prologue.mp3",
+  "duration": 1387.23,
+  "guided": [
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "prologue.html#p-info-history-v2-000053",
+      "audioref": "prologue.mp3#t=0.000,8.650"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "prologue.html#p-info-history-v2-000054",
+      "audioref": "prologue.mp3#t=9.000,13.040"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "prologue.html#p-info-history-v2-000055",
+      "audioref": "prologue.mp3#t=13.390,40.100"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "prologue.html#p-info-history-v2-000056",
+      "audioref": "prologue.mp3#t=40.450,110.150"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "prologue.html#p-info-history-v2-000057",
+      "audioref": "prologue.mp3#t=110.500,158.920"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "prologue.html#p-info-history-v2-000058",
+      "audioref": "prologue.mp3#t=159.270,168.120"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "prologue.html#p-info-history-v2-000059",
+      "audioref": "prologue.mp3#t=168.470,249.690"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "prologue.html#p-info-history-v2-000060",
+      "audioref": "prologue.mp3#t=250.040,372.170"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "prologue.html#p-info-history-v2-000061",
+      "audioref": "prologue.mp3#t=372.520,482.010"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "prologue.html#p-info-history-v2-000062",
+      "audioref": "prologue.mp3#t=482.360,543.910"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "prologue.html#p-info-history-v2-000063",
+      "audioref": "prologue.mp3#t=544.260,611.210"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "prologue.html#p-info-history-v2-000064",
+      "audioref": "prologue.mp3#t=611.560,679.330"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "prologue.html#p-info-history-v2-000065",
+      "audioref": "prologue.mp3#t=679.680,683.200"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "prologue.html#p-info-history-v2-000066",
+      "audioref": "prologue.mp3#t=683.550,731.110"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "prologue.html#p-info-history-v2-000067",
+      "audioref": "prologue.mp3#t=731.460,826.550"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "prologue.html#p-info-history-v2-000068",
+      "audioref": "prologue.mp3#t=826.900,864.200"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "prologue.html#p-info-history-v2-000069",
+      "audioref": "prologue.mp3#t=864.550,899.750"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "prologue.html#p-info-history-v2-000070",
+      "audioref": "prologue.mp3#t=900.100,947.850"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "prologue.html#p-info-history-v2-000071",
+      "audioref": "prologue.mp3#t=948.200,1047.370"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "prologue.html#p-info-history-v2-000072",
+      "audioref": "prologue.mp3#t=1047.720,1111.480"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "prologue.html#p-info-history-v2-000073",
+      "audioref": "prologue.mp3#t=1111.830,1170.800"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "prologue.html#p-info-history-v2-000074",
+      "audioref": "prologue.mp3#t=1171.150,1225.740"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "prologue.html#p-info-history-v2-000075",
+      "audioref": "prologue.mp3#t=1226.090,1374.770"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "prologue.html#p-info-history-v2-000076",
+      "audioref": "prologue.mp3#t=1375.120,1386.880"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "book": "思考，快与慢",
+  "chapter": "ch02",
+  "title": "第一部分 系统1，系统2",
+  "audio": "two-systems.mp3",
+  "duration": 2.44,
+  "guided": [
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "two-systems.html#p-thinking-v2-000126",
+      "audioref": "two-systems.mp3#t=0.000,2.440"
+    }
+  ]
+}

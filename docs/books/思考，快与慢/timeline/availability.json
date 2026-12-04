@@ -1,0 +1,381 @@
+{
+  "version": 2,
+  "book": "思考，快与慢",
+  "chapter": "ch15",
+  "title": "第12章 科学地利用可得性启发法",
+  "audio": "availability.mp3",
+  "duration": 1045.04,
+  "guided": [
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "availability.html#p-thinking-v2-000719",
+      "audioref": "availability.mp3#t=0.000,3.840"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "availability.html#p-thinking-v2-000720",
+      "audioref": "availability.mp3#t=4.190,59.100"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "availability.html#p-thinking-v2-000721",
+      "audioref": "availability.mp3#t=59.450,119.350"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "availability.html#p-thinking-v2-000722",
+      "audioref": "availability.mp3#t=119.700,134.290"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "availability.html#p-thinking-v2-000723",
+      "audioref": "availability.mp3#t=134.640,143.040"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "availability.html#p-thinking-v2-000724",
+      "audioref": "availability.mp3#t=143.390,150.390"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "availability.html#p-thinking-v2-000725",
+      "audioref": "availability.mp3#t=150.740,174.050"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "availability.html#p-thinking-v2-000726",
+      "audioref": "availability.mp3#t=174.400,177.960"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "availability.html#p-thinking-v2-000727",
+      "audioref": "availability.mp3#t=178.310,210.030"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "availability.html#p-thinking-v2-000728",
+      "audioref": "availability.mp3#t=210.380,227.420"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "availability.html#p-thinking-v2-000729",
+      "audioref": "availability.mp3#t=227.770,248.430"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "availability.html#p-thinking-v2-000730",
+      "audioref": "availability.mp3#t=248.780,267.750"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "availability.html#p-thinking-v2-000731",
+      "audioref": "availability.mp3#t=268.100,302.770"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "availability.html#p-thinking-v2-000732",
+      "audioref": "availability.mp3#t=303.120,378.200"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "availability.html#p-thinking-v2-000733",
+      "audioref": "availability.mp3#t=378.550,418.360"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "availability.html#p-thinking-v2-000734",
+      "audioref": "availability.mp3#t=418.710,422.190"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "availability.html#p-thinking-v2-000735",
+      "audioref": "availability.mp3#t=422.540,441.230"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "availability.html#p-thinking-v2-000736",
+      "audioref": "availability.mp3#t=441.580,444.980"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "availability.html#p-thinking-v2-000737",
+      "audioref": "availability.mp3#t=445.330,449.290"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "availability.html#p-thinking-v2-000738",
+      "audioref": "availability.mp3#t=449.640,452.280"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "availability.html#p-thinking-v2-000739",
+      "audioref": "availability.mp3#t=452.630,462.790"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "availability.html#p-thinking-v2-000740",
+      "audioref": "availability.mp3#t=463.140,470.660"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "availability.html#p-thinking-v2-000741",
+      "audioref": "availability.mp3#t=471.010,472.890"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "availability.html#p-thinking-v2-000742",
+      "audioref": "availability.mp3#t=473.240,475.760"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "availability.html#p-thinking-v2-000743",
+      "audioref": "availability.mp3#t=476.110,500.100"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "availability.html#p-thinking-v2-000744",
+      "audioref": "availability.mp3#t=500.450,532.080"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "availability.html#p-thinking-v2-000745",
+      "audioref": "availability.mp3#t=532.430,574.420"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "availability.html#p-thinking-v2-000746",
+      "audioref": "availability.mp3#t=574.770,582.300"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "availability.html#p-thinking-v2-000747",
+      "audioref": "availability.mp3#t=582.650,589.290"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "availability.html#p-thinking-v2-000748",
+      "audioref": "availability.mp3#t=589.640,594.120"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "availability.html#p-thinking-v2-000749",
+      "audioref": "availability.mp3#t=594.470,600.590"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "availability.html#p-thinking-v2-000750",
+      "audioref": "availability.mp3#t=600.940,605.100"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "availability.html#p-thinking-v2-000751",
+      "audioref": "availability.mp3#t=605.450,623.350"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "availability.html#p-thinking-v2-000752",
+      "audioref": "availability.mp3#t=623.700,646.010"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "availability.html#p-thinking-v2-000753",
+      "audioref": "availability.mp3#t=646.360,693.410"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "availability.html#p-thinking-v2-000754",
+      "audioref": "availability.mp3#t=693.760,755.230"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "availability.html#p-thinking-v2-000755",
+      "audioref": "availability.mp3#t=755.580,794.890"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "availability.html#p-thinking-v2-000756",
+      "audioref": "availability.mp3#t=795.240,855.290"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "availability.html#p-thinking-v2-000757",
+      "audioref": "availability.mp3#t=855.640,922.830"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "availability.html#p-thinking-v2-000758",
+      "audioref": "availability.mp3#t=923.180,958.850"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "availability.html#p-thinking-v2-000759",
+      "audioref": "availability.mp3#t=959.200,962.520"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "availability.html#p-thinking-v2-000760",
+      "audioref": "availability.mp3#t=962.870,967.470"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "availability.html#p-thinking-v2-000761",
+      "audioref": "availability.mp3#t=967.820,970.940"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "availability.html#p-thinking-v2-000762",
+      "audioref": "availability.mp3#t=971.290,979.250"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "availability.html#p-thinking-v2-000763",
+      "audioref": "availability.mp3#t=979.600,982.360"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "availability.html#p-thinking-v2-000764",
+      "audioref": "availability.mp3#t=982.710,985.950"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "availability.html#p-thinking-v2-000765",
+      "audioref": "availability.mp3#t=986.300,1007.720"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "availability.html#p-thinking-v2-000766",
+      "audioref": "availability.mp3#t=1008.070,1009.310"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "availability.html#p-thinking-v2-000766-part2",
+      "audioref": "availability.mp3#t=1009.310,1021.460"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "availability.html#p-thinking-v2-000768",
+      "audioref": "availability.mp3#t=1021.810,1028.140"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "availability.html#p-thinking-v2-000769",
+      "audioref": "availability.mp3#t=1028.490,1030.290"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "availability.html#p-thinking-v2-000770",
+      "audioref": "availability.mp3#t=1030.640,1035.680"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "availability.html#p-thinking-v2-000771",
+      "audioref": "availability.mp3#t=1036.030,1045.040"
+    }
+  ]
+}

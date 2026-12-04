@@ -1,0 +1,535 @@
+{
+  "version": 2,
+  "book": "思考，快与慢",
+  "chapter": "ch11",
+  "title": "第9章 目标问题与启发性问题形影不离",
+  "audio": "answering-an-easier-question.mp3",
+  "duration": 1049.12,
+  "guided": [
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "answering-an-easier-question.html#p-thinking-v2-000534",
+      "audioref": "answering-an-easier-question.mp3#t=0.000,4.680"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "answering-an-easier-question.html#p-thinking-v2-000535",
+      "audioref": "answering-an-easier-question.mp3#t=5.030,50.580"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "answering-an-easier-question.html#p-thinking-v2-000536",
+      "audioref": "answering-an-easier-question.mp3#t=50.930,53.050"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "answering-an-easier-question.html#p-thinking-v2-000537",
+      "audioref": "answering-an-easier-question.mp3#t=53.400,77.200"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "answering-an-easier-question.html#p-thinking-v2-000538",
+      "audioref": "answering-an-easier-question.mp3#t=77.550,80.670"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "answering-an-easier-question.html#p-thinking-v2-000539",
+      "audioref": "answering-an-easier-question.mp3#t=81.020,86.420"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "answering-an-easier-question.html#p-thinking-v2-000540",
+      "audioref": "answering-an-easier-question.mp3#t=86.770,99.160"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "answering-an-easier-question.html#p-thinking-v2-000541",
+      "audioref": "answering-an-easier-question.mp3#t=99.510,151.700"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "answering-an-easier-question.html#p-thinking-v2-000542",
+      "audioref": "answering-an-easier-question.mp3#t=152.050,182.730"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "answering-an-easier-question.html#p-thinking-v2-000543",
+      "audioref": "answering-an-easier-question.mp3#t=183.080,220.120"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "answering-an-easier-question.html#p-thinking-v2-000544",
+      "audioref": "answering-an-easier-question.mp3#t=220.470,222.910"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "answering-an-easier-question.html#p-thinking-v2-000545",
+      "audioref": "answering-an-easier-question.mp3#t=223.260,226.060"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "answering-an-easier-question.html#p-thinking-v2-000546",
+      "audioref": "answering-an-easier-question.mp3#t=226.410,228.250"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "answering-an-easier-question.html#p-thinking-v2-000547",
+      "audioref": "answering-an-easier-question.mp3#t=228.600,232.080"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "answering-an-easier-question.html#p-thinking-v2-000548",
+      "audioref": "answering-an-easier-question.mp3#t=232.430,235.950"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "answering-an-easier-question.html#p-thinking-v2-000549",
+      "audioref": "answering-an-easier-question.mp3#t=236.300,240.220"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "answering-an-easier-question.html#p-thinking-v2-000550",
+      "audioref": "answering-an-easier-question.mp3#t=240.570,241.779"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "answering-an-easier-question.html#p-thinking-v2-000550-part2",
+      "audioref": "answering-an-easier-question.mp3#t=241.779,245.890"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "answering-an-easier-question.html#p-thinking-v2-000552",
+      "audioref": "answering-an-easier-question.mp3#t=246.240,247.800"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "answering-an-easier-question.html#p-thinking-v2-000553",
+      "audioref": "answering-an-easier-question.mp3#t=248.150,249.910"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "answering-an-easier-question.html#p-thinking-v2-000554",
+      "audioref": "answering-an-easier-question.mp3#t=250.260,253.510"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "answering-an-easier-question.html#p-thinking-v2-000555",
+      "audioref": "answering-an-easier-question.mp3#t=253.860,257.380"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "answering-an-easier-question.html#p-thinking-v2-000556",
+      "audioref": "answering-an-easier-question.mp3#t=257.730,286.570"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "answering-an-easier-question.html#p-thinking-v2-000557",
+      "audioref": "answering-an-easier-question.mp3#t=286.920,338.470"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "answering-an-easier-question.html#p-thinking-v2-000558",
+      "audioref": "answering-an-easier-question.mp3#t=338.820,377.960"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "answering-an-easier-question.html#p-thinking-v2-000559",
+      "audioref": "answering-an-easier-question.mp3#t=378.310,382.330"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "answering-an-easier-question.html#p-thinking-v2-000560",
+      "audioref": "answering-an-easier-question.mp3#t=382.680,385.320"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "answering-an-easier-question.html#p-thinking-v2-000561",
+      "audioref": "answering-an-easier-question.mp3#t=385.670,386.239"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "answering-an-easier-question.html#p-thinking-v2-000561-part2",
+      "audioref": "answering-an-easier-question.mp3#t=386.239,391.360"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "answering-an-easier-question.html#p-thinking-v2-000563",
+      "audioref": "answering-an-easier-question.mp3#t=391.710,408.610"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "answering-an-easier-question.html#p-thinking-v2-000564",
+      "audioref": "answering-an-easier-question.mp3#t=408.960,444.150"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "answering-an-easier-question.html#p-thinking-v2-000565",
+      "audioref": "answering-an-easier-question.mp3#t=444.500,472.750"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "answering-an-easier-question.html#p-thinking-v2-000566",
+      "audioref": "answering-an-easier-question.mp3#t=473.100,512.320"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "answering-an-easier-question.html#p-thinking-v2-000567",
+      "audioref": "answering-an-easier-question.mp3#t=512.670,520.640"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "answering-an-easier-question.html#p-thinking-v2-000568",
+      "audioref": "answering-an-easier-question.mp3#t=520.990,522.470"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "answering-an-easier-question.html#p-thinking-v2-000569",
+      "audioref": "answering-an-easier-question.mp3#t=522.820,525.100"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "answering-an-easier-question.html#p-thinking-v2-000570",
+      "audioref": "answering-an-easier-question.mp3#t=525.450,546.680"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "answering-an-easier-question.html#p-thinking-v2-000571",
+      "audioref": "answering-an-easier-question.mp3#t=547.030,551.040"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "answering-an-easier-question.html#p-thinking-v2-000572",
+      "audioref": "answering-an-easier-question.mp3#t=551.390,553.670"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "answering-an-easier-question.html#p-thinking-v2-000573",
+      "audioref": "answering-an-easier-question.mp3#t=554.020,555.500"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "answering-an-easier-question.html#p-thinking-v2-000574",
+      "audioref": "answering-an-easier-question.mp3#t=555.850,565.690"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "answering-an-easier-question.html#p-thinking-v2-000575",
+      "audioref": "answering-an-easier-question.mp3#t=566.040,599.450"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "answering-an-easier-question.html#p-thinking-v2-000576",
+      "audioref": "answering-an-easier-question.mp3#t=599.800,635.980"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "answering-an-easier-question.html#p-thinking-v2-000577",
+      "audioref": "answering-an-easier-question.mp3#t=636.330,676.550"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "answering-an-easier-question.html#p-thinking-v2-000578",
+      "audioref": "answering-an-easier-question.mp3#t=676.900,709.060"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "answering-an-easier-question.html#p-thinking-v2-000579",
+      "audioref": "answering-an-easier-question.mp3#t=709.410,713.370"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "answering-an-easier-question.html#p-thinking-v2-000580",
+      "audioref": "answering-an-easier-question.mp3#t=713.720,782.110"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "answering-an-easier-question.html#p-thinking-v2-000581",
+      "audioref": "answering-an-easier-question.mp3#t=782.460,815.330"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "answering-an-easier-question.html#p-thinking-v2-000582",
+      "audioref": "answering-an-easier-question.mp3#t=815.680,873.280"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "answering-an-easier-question.html#p-thinking-v2-000583",
+      "audioref": "answering-an-easier-question.mp3#t=873.630,876.430"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "answering-an-easier-question.html#p-thinking-v2-000584",
+      "audioref": "answering-an-easier-question.mp3#t=876.780,883.220"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "answering-an-easier-question.html#p-thinking-v2-000585",
+      "audioref": "answering-an-easier-question.mp3#t=883.570,894.610"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "answering-an-easier-question.html#p-thinking-v2-000586",
+      "audioref": "answering-an-easier-question.mp3#t=894.960,903.240"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "answering-an-easier-question.html#p-thinking-v2-000587",
+      "audioref": "answering-an-easier-question.mp3#t=903.590,914.990"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "answering-an-easier-question.html#p-thinking-v2-000588",
+      "audioref": "answering-an-easier-question.mp3#t=915.340,944.340"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "answering-an-easier-question.html#p-thinking-v2-000589",
+      "audioref": "answering-an-easier-question.mp3#t=944.690,946.050"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "answering-an-easier-question.html#p-thinking-v2-000590",
+      "audioref": "answering-an-easier-question.mp3#t=946.400,955.470"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "answering-an-easier-question.html#p-thinking-v2-000591",
+      "audioref": "answering-an-easier-question.mp3#t=955.820,962.750"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "answering-an-easier-question.html#p-thinking-v2-000592",
+      "audioref": "answering-an-easier-question.mp3#t=963.100,968.340"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "answering-an-easier-question.html#p-thinking-v2-000593",
+      "audioref": "answering-an-easier-question.mp3#t=968.690,973.450"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "answering-an-easier-question.html#p-thinking-v2-000594",
+      "audioref": "answering-an-easier-question.mp3#t=973.800,977.800"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "answering-an-easier-question.html#p-thinking-v2-000595",
+      "audioref": "answering-an-easier-question.mp3#t=978.150,984.390"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "answering-an-easier-question.html#p-thinking-v2-000596",
+      "audioref": "answering-an-easier-question.mp3#t=984.740,992.290"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "answering-an-easier-question.html#p-thinking-v2-000597",
+      "audioref": "answering-an-easier-question.mp3#t=992.640,994.880"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "answering-an-easier-question.html#p-thinking-v2-000598",
+      "audioref": "answering-an-easier-question.mp3#t=995.230,1001.390"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "answering-an-easier-question.html#p-thinking-v2-000599",
+      "audioref": "answering-an-easier-question.mp3#t=1001.740,1009.600"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "answering-an-easier-question.html#p-thinking-v2-000600",
+      "audioref": "answering-an-easier-question.mp3#t=1009.950,1014.710"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "answering-an-easier-question.html#p-thinking-v2-000601",
+      "audioref": "answering-an-easier-question.mp3#t=1015.060,1018.660"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "answering-an-easier-question.html#p-thinking-v2-000602",
+      "audioref": "answering-an-easier-question.mp3#t=1019.010,1022.610"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "answering-an-easier-question.html#p-thinking-v2-000603",
+      "audioref": "answering-an-easier-question.mp3#t=1022.960,1028.240"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "answering-an-easier-question.html#p-thinking-v2-000604",
+      "audioref": "answering-an-easier-question.mp3#t=1028.590,1031.710"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "answering-an-easier-question.html#p-thinking-v2-000605",
+      "audioref": "answering-an-easier-question.mp3#t=1032.060,1036.350"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "answering-an-easier-question.html#p-thinking-v2-000606",
+      "audioref": "answering-an-easier-question.mp3#t=1036.700,1041.460"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "answering-an-easier-question.html#p-thinking-v2-000607",
+      "audioref": "answering-an-easier-question.mp3#t=1041.810,1044.810"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "answering-an-easier-question.html#p-thinking-v2-000608",
+      "audioref": "answering-an-easier-question.mp3#t=1045.160,1049.120"
+    }
+  ]
+}

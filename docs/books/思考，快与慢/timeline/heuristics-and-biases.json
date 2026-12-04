@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "book": "思考，快与慢",
+  "chapter": "ch12",
+  "title": "第二部分 启发法与偏见",
+  "audio": "heuristics-and-biases.mp3",
+  "duration": 3.24,
+  "guided": [
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "heuristics-and-biases.html#p-thinking-v2-000609",
+      "audioref": "heuristics-and-biases.mp3#t=0.000,3.240"
+    }
+  ]
+}

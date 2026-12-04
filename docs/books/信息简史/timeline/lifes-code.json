@@ -1,0 +1,563 @@
+{
+  "version": 2,
+  "book": "信息简史",
+  "chapter": "ch11",
+  "title": "第10章 生命的编码（关于生物体的完整描述都已写在了卵里）",
+  "audio": "lifes-code.mp3",
+  "duration": 3205.58,
+  "guided": [
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lifes-code.html#p-info-history-v2-001099",
+      "audioref": "lifes-code.mp3#t=0.000,20.890"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lifes-code.html#p-info-history-v2-001100",
+      "audioref": "lifes-code.mp3#t=21.240,23.920"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lifes-code.html#p-info-history-v2-001101",
+      "audioref": "lifes-code.mp3#t=24.270,57.260"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lifes-code.html#p-info-history-v2-001102",
+      "audioref": "lifes-code.mp3#t=57.610,127.980"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lifes-code.html#p-info-history-v2-001103",
+      "audioref": "lifes-code.mp3#t=128.330,198.810"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lifes-code.html#p-info-history-v2-001104",
+      "audioref": "lifes-code.mp3#t=199.160,245.120"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lifes-code.html#p-info-history-v2-001105",
+      "audioref": "lifes-code.mp3#t=245.470,317.330"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lifes-code.html#p-info-history-v2-001106",
+      "audioref": "lifes-code.mp3#t=317.680,333.520"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lifes-code.html#p-info-history-v2-001107",
+      "audioref": "lifes-code.mp3#t=333.870,379.370"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lifes-code.html#p-info-history-v2-001108",
+      "audioref": "lifes-code.mp3#t=379.720,413.130"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lifes-code.html#p-info-history-v2-001109",
+      "audioref": "lifes-code.mp3#t=413.480,425.490"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lifes-code.html#p-info-history-v2-001110",
+      "audioref": "lifes-code.mp3#t=425.840,440.840"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lifes-code.html#p-info-history-v2-001111",
+      "audioref": "lifes-code.mp3#t=441.190,473.870"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lifes-code.html#p-info-history-v2-001112",
+      "audioref": "lifes-code.mp3#t=474.220,491.630"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lifes-code.html#p-info-history-v2-001113",
+      "audioref": "lifes-code.mp3#t=491.980,514.560"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lifes-code.html#p-info-history-v2-001114",
+      "audioref": "lifes-code.mp3#t=514.910,525.470"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lifes-code.html#p-info-history-v2-001115",
+      "audioref": "lifes-code.mp3#t=525.820,615.480"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lifes-code.html#p-info-history-v2-001116",
+      "audioref": "lifes-code.mp3#t=615.830,672.170"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lifes-code.html#p-info-history-v2-001117",
+      "audioref": "lifes-code.mp3#t=672.520,679.980"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lifes-code.html#p-info-history-v2-001118",
+      "audioref": "lifes-code.mp3#t=680.330,719.990"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lifes-code.html#p-info-history-v2-001119",
+      "audioref": "lifes-code.mp3#t=720.340,767.970"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lifes-code.html#p-info-history-v2-001120",
+      "audioref": "lifes-code.mp3#t=768.320,789.500"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lifes-code.html#p-info-history-v2-001121",
+      "audioref": "lifes-code.mp3#t=789.850,808.170"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lifes-code.html#p-info-history-v2-001122",
+      "audioref": "lifes-code.mp3#t=808.520,811.200"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lifes-code.html#p-info-history-v2-001123",
+      "audioref": "lifes-code.mp3#t=811.550,844.890"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lifes-code.html#p-info-history-v2-001124",
+      "audioref": "lifes-code.mp3#t=845.240,916.890"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lifes-code.html#p-info-history-v2-001125",
+      "audioref": "lifes-code.mp3#t=917.240,989.260"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lifes-code.html#p-info-history-v2-001126",
+      "audioref": "lifes-code.mp3#t=989.610,1087.090"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lifes-code.html#p-info-history-v2-001127",
+      "audioref": "lifes-code.mp3#t=1087.440,1109.060"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lifes-code.html#p-info-history-v2-001128",
+      "audioref": "lifes-code.mp3#t=1109.410,1132.140"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lifes-code.html#p-info-history-v2-001129",
+      "audioref": "lifes-code.mp3#t=1132.490,1156.270"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lifes-code.html#p-info-history-v2-001130",
+      "audioref": "lifes-code.mp3#t=1156.620,1226.900"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lifes-code.html#p-info-history-v2-001131",
+      "audioref": "lifes-code.mp3#t=1227.250,1240.160"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lifes-code.html#p-info-history-v2-001132",
+      "audioref": "lifes-code.mp3#t=1240.510,1322.980"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lifes-code.html#p-info-history-v2-001133",
+      "audioref": "lifes-code.mp3#t=1323.330,1344.850"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lifes-code.html#p-info-history-v2-001134",
+      "audioref": "lifes-code.mp3#t=1345.200,1363.740"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lifes-code.html#p-info-history-v2-001135",
+      "audioref": "lifes-code.mp3#t=1364.090,1447.950"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lifes-code.html#p-info-history-v2-001136",
+      "audioref": "lifes-code.mp3#t=1448.300,1510.560"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lifes-code.html#p-info-history-v2-001137",
+      "audioref": "lifes-code.mp3#t=1510.910,1536.020"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lifes-code.html#p-info-history-v2-001138",
+      "audioref": "lifes-code.mp3#t=1536.370,1552.510"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lifes-code.html#p-info-history-v2-001139",
+      "audioref": "lifes-code.mp3#t=1552.860,1560.060"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lifes-code.html#p-info-history-v2-001140",
+      "audioref": "lifes-code.mp3#t=1560.410,1570.430"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lifes-code.html#p-info-history-v2-001141",
+      "audioref": "lifes-code.mp3#t=1570.780,1623.020"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lifes-code.html#p-info-history-v2-001142",
+      "audioref": "lifes-code.mp3#t=1623.370,1659.530"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lifes-code.html#p-info-history-v2-001143",
+      "audioref": "lifes-code.mp3#t=1659.880,1683.790"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lifes-code.html#p-info-history-v2-001144",
+      "audioref": "lifes-code.mp3#t=1684.140,1715.200"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lifes-code.html#p-info-history-v2-001145",
+      "audioref": "lifes-code.mp3#t=1715.550,1804.310"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lifes-code.html#p-info-history-v2-001146",
+      "audioref": "lifes-code.mp3#t=1804.660,1827.290"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lifes-code.html#p-info-history-v2-001147",
+      "audioref": "lifes-code.mp3#t=1827.640,1839.800"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lifes-code.html#p-info-history-v2-001148",
+      "audioref": "lifes-code.mp3#t=1840.150,1872.810"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lifes-code.html#p-info-history-v2-001149",
+      "audioref": "lifes-code.mp3#t=1873.160,1886.900"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lifes-code.html#p-info-history-v2-001150",
+      "audioref": "lifes-code.mp3#t=1887.250,1923.600"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lifes-code.html#p-info-history-v2-001151",
+      "audioref": "lifes-code.mp3#t=1923.950,1996.570"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lifes-code.html#p-info-history-v2-001152",
+      "audioref": "lifes-code.mp3#t=1996.920,2031.760"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lifes-code.html#p-info-history-v2-001153",
+      "audioref": "lifes-code.mp3#t=2032.110,2097.370"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lifes-code.html#p-info-history-v2-001154",
+      "audioref": "lifes-code.mp3#t=2097.720,2109.660"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lifes-code.html#p-info-history-v2-001155",
+      "audioref": "lifes-code.mp3#t=2110.010,2150.730"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lifes-code.html#p-info-history-v2-001156",
+      "audioref": "lifes-code.mp3#t=2151.080,2186.430"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lifes-code.html#p-info-history-v2-001157",
+      "audioref": "lifes-code.mp3#t=2186.780,2215.720"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lifes-code.html#p-info-history-v2-001158",
+      "audioref": "lifes-code.mp3#t=2216.070,2244.740"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lifes-code.html#p-info-history-v2-001159",
+      "audioref": "lifes-code.mp3#t=2245.090,2271.450"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lifes-code.html#p-info-history-v2-001160",
+      "audioref": "lifes-code.mp3#t=2271.800,2316.690"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lifes-code.html#p-info-history-v2-001161",
+      "audioref": "lifes-code.mp3#t=2317.040,2444.470"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lifes-code.html#p-info-history-v2-001162",
+      "audioref": "lifes-code.mp3#t=2444.820,2545.740"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lifes-code.html#p-info-history-v2-001163",
+      "audioref": "lifes-code.mp3#t=2546.090,2596.100"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lifes-code.html#p-info-history-v2-001164",
+      "audioref": "lifes-code.mp3#t=2596.450,2680.150"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lifes-code.html#p-info-history-v2-001165",
+      "audioref": "lifes-code.mp3#t=2680.500,2769.880"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lifes-code.html#p-info-history-v2-001166",
+      "audioref": "lifes-code.mp3#t=2770.230,2850.560"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lifes-code.html#p-info-history-v2-001167",
+      "audioref": "lifes-code.mp3#t=2850.910,2894.150"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lifes-code.html#p-info-history-v2-001168",
+      "audioref": "lifes-code.mp3#t=2894.500,2944.300"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lifes-code.html#p-info-history-v2-001169",
+      "audioref": "lifes-code.mp3#t=2944.650,2987.060"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lifes-code.html#p-info-history-v2-001170",
+      "audioref": "lifes-code.mp3#t=2987.410,3040.360"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lifes-code.html#p-info-history-v2-001171",
+      "audioref": "lifes-code.mp3#t=3040.710,3064.040"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lifes-code.html#p-info-history-v2-001172",
+      "audioref": "lifes-code.mp3#t=3064.390,3085.310"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lifes-code.html#p-info-history-v2-001173",
+      "audioref": "lifes-code.mp3#t=3085.660,3106.740"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lifes-code.html#p-info-history-v2-001174",
+      "audioref": "lifes-code.mp3#t=3107.090,3122.020"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lifes-code.html#p-info-history-v2-001175",
+      "audioref": "lifes-code.mp3#t=3122.370,3161.150"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lifes-code.html#p-info-history-v2-001176",
+      "audioref": "lifes-code.mp3#t=3161.500,3184.120"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lifes-code.html#p-info-history-v2-001177",
+      "audioref": "lifes-code.mp3#t=3184.470,3205.230"
+    }
+  ]
+}

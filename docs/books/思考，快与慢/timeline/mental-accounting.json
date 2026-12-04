@@ -1,0 +1,416 @@
+{
+  "version": 2,
+  "book": "思考，快与慢",
+  "chapter": "ch37",
+  "title": "第32章 心理账户是如何影响我们的选择的？",
+  "audio": "mental-accounting.mp3",
+  "duration": 1655.39,
+  "guided": [
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "mental-accounting.html#p-thinking-v2-001858",
+      "audioref": "mental-accounting.mp3#t=0.000,4.480"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "mental-accounting.html#p-thinking-v2-001859",
+      "audioref": "mental-accounting.mp3#t=4.830,24.960"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "mental-accounting.html#p-thinking-v2-001860",
+      "audioref": "mental-accounting.mp3#t=25.310,72.170"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "mental-accounting.html#p-thinking-v2-001861",
+      "audioref": "mental-accounting.mp3#t=72.520,75.840"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "mental-accounting.html#p-thinking-v2-001862",
+      "audioref": "mental-accounting.mp3#t=76.190,143.480"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "mental-accounting.html#p-thinking-v2-001863",
+      "audioref": "mental-accounting.mp3#t=143.830,172.350"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "mental-accounting.html#p-thinking-v2-001864",
+      "audioref": "mental-accounting.mp3#t=172.700,194.600"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "mental-accounting.html#p-thinking-v2-001865",
+      "audioref": "mental-accounting.mp3#t=194.950,279.180"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "mental-accounting.html#p-thinking-v2-001866",
+      "audioref": "mental-accounting.mp3#t=279.530,287.570"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "mental-accounting.html#p-thinking-v2-001867",
+      "audioref": "mental-accounting.mp3#t=287.920,318.370"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "mental-accounting.html#p-thinking-v2-001868",
+      "audioref": "mental-accounting.mp3#t=318.720,356.240"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "mental-accounting.html#p-thinking-v2-001869",
+      "audioref": "mental-accounting.mp3#t=356.590,400.250"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "mental-accounting.html#p-thinking-v2-001870",
+      "audioref": "mental-accounting.mp3#t=400.600,502.510"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "mental-accounting.html#p-thinking-v2-001871",
+      "audioref": "mental-accounting.mp3#t=502.860,529.080"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "mental-accounting.html#p-thinking-v2-001872",
+      "audioref": "mental-accounting.mp3#t=529.430,580.660"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "mental-accounting.html#p-thinking-v2-001873",
+      "audioref": "mental-accounting.mp3#t=581.010,641.600"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "mental-accounting.html#p-thinking-v2-001874",
+      "audioref": "mental-accounting.mp3#t=641.950,679.090"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "mental-accounting.html#p-thinking-v2-001875",
+      "audioref": "mental-accounting.mp3#t=679.440,681.880"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "mental-accounting.html#p-thinking-v2-001876",
+      "audioref": "mental-accounting.mp3#t=682.230,730.630"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "mental-accounting.html#p-thinking-v2-001877",
+      "audioref": "mental-accounting.mp3#t=730.980,772.920"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "mental-accounting.html#p-thinking-v2-001878",
+      "audioref": "mental-accounting.mp3#t=773.270,777.410"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "mental-accounting.html#p-thinking-v2-001879",
+      "audioref": "mental-accounting.mp3#t=777.760,784.620"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "mental-accounting.html#p-thinking-v2-001880",
+      "audioref": "mental-accounting.mp3#t=784.970,792.010"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "mental-accounting.html#p-thinking-v2-001881",
+      "audioref": "mental-accounting.mp3#t=792.360,795.040"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "mental-accounting.html#p-thinking-v2-001882",
+      "audioref": "mental-accounting.mp3#t=795.390,804.880"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "mental-accounting.html#p-thinking-v2-001883",
+      "audioref": "mental-accounting.mp3#t=805.230,811.880"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "mental-accounting.html#p-thinking-v2-001884",
+      "audioref": "mental-accounting.mp3#t=812.230,814.950"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "mental-accounting.html#p-thinking-v2-001885",
+      "audioref": "mental-accounting.mp3#t=815.300,823.500"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "mental-accounting.html#p-thinking-v2-001886",
+      "audioref": "mental-accounting.mp3#t=823.850,869.070"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "mental-accounting.html#p-thinking-v2-001887",
+      "audioref": "mental-accounting.mp3#t=869.420,881.090"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "mental-accounting.html#p-thinking-v2-001888",
+      "audioref": "mental-accounting.mp3#t=881.440,898.030"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "mental-accounting.html#p-thinking-v2-001889",
+      "audioref": "mental-accounting.mp3#t=898.380,912.160"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "mental-accounting.html#p-thinking-v2-001890",
+      "audioref": "mental-accounting.mp3#t=912.510,913.830"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "mental-accounting.html#p-thinking-v2-001891",
+      "audioref": "mental-accounting.mp3#t=914.180,921.410"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "mental-accounting.html#p-thinking-v2-001892",
+      "audioref": "mental-accounting.mp3#t=921.760,1007.680"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "mental-accounting.html#p-thinking-v2-001893",
+      "audioref": "mental-accounting.mp3#t=1008.030,1049.420"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "mental-accounting.html#p-thinking-v2-001894",
+      "audioref": "mental-accounting.mp3#t=1049.770,1085.150"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "mental-accounting.html#p-thinking-v2-001895",
+      "audioref": "mental-accounting.mp3#t=1085.500,1129.100"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "mental-accounting.html#p-thinking-v2-001896",
+      "audioref": "mental-accounting.mp3#t=1129.450,1132.850"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "mental-accounting.html#p-thinking-v2-001897",
+      "audioref": "mental-accounting.mp3#t=1133.200,1167.340"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "mental-accounting.html#p-thinking-v2-001898",
+      "audioref": "mental-accounting.mp3#t=1167.690,1184.480"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "mental-accounting.html#p-thinking-v2-001899",
+      "audioref": "mental-accounting.mp3#t=1184.830,1197.780"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "mental-accounting.html#p-thinking-v2-001900",
+      "audioref": "mental-accounting.mp3#t=1198.130,1202.130"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "mental-accounting.html#p-thinking-v2-001901",
+      "audioref": "mental-accounting.mp3#t=1202.480,1218.980"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "mental-accounting.html#p-thinking-v2-001902",
+      "audioref": "mental-accounting.mp3#t=1219.330,1276.860"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "mental-accounting.html#p-thinking-v2-001903",
+      "audioref": "mental-accounting.mp3#t=1277.210,1331.750"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "mental-accounting.html#p-thinking-v2-001904",
+      "audioref": "mental-accounting.mp3#t=1332.100,1401.980"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "mental-accounting.html#p-thinking-v2-001905",
+      "audioref": "mental-accounting.mp3#t=1402.330,1480.370"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "mental-accounting.html#p-thinking-v2-001906",
+      "audioref": "mental-accounting.mp3#t=1480.720,1517.050"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "mental-accounting.html#p-thinking-v2-001907",
+      "audioref": "mental-accounting.mp3#t=1517.400,1544.520"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "mental-accounting.html#p-thinking-v2-001908",
+      "audioref": "mental-accounting.mp3#t=1544.870,1592.550"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "mental-accounting.html#p-thinking-v2-001909",
+      "audioref": "mental-accounting.mp3#t=1592.900,1616.000"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "mental-accounting.html#p-thinking-v2-001910",
+      "audioref": "mental-accounting.mp3#t=1616.350,1618.350"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "mental-accounting.html#p-thinking-v2-001911",
+      "audioref": "mental-accounting.mp3#t=1618.700,1627.300"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "mental-accounting.html#p-thinking-v2-001912",
+      "audioref": "mental-accounting.mp3#t=1627.650,1633.680"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "mental-accounting.html#p-thinking-v2-001913",
+      "audioref": "mental-accounting.mp3#t=1634.030,1636.750"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "mental-accounting.html#p-thinking-v2-001914",
+      "audioref": "mental-accounting.mp3#t=1637.100,1645.590"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "mental-accounting.html#p-thinking-v2-001915",
+      "audioref": "mental-accounting.mp3#t=1645.940,1655.390"
+    }
+  ]
+}

@@ -1,0 +1,332 @@
+{
+  "version": 2,
+  "book": "思考，快与慢",
+  "chapter": "ch44",
+  "title": "第38章 思考生活",
+  "audio": "thinking-about-life.mp3",
+  "duration": 1493.51,
+  "guided": [
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thinking-about-life.html#p-thinking-v2-002155",
+      "audioref": "thinking-about-life.mp3#t=0.000,2.240"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thinking-about-life.html#p-thinking-v2-002156",
+      "audioref": "thinking-about-life.mp3#t=2.590,25.900"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thinking-about-life.html#p-thinking-v2-002157",
+      "audioref": "thinking-about-life.mp3#t=26.250,27.050"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thinking-about-life.html#p-thinking-v2-002158",
+      "audioref": "thinking-about-life.mp3#t=27.400,31.120"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thinking-about-life.html#p-thinking-v2-002159",
+      "audioref": "thinking-about-life.mp3#t=31.470,58.740"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thinking-about-life.html#p-thinking-v2-002160",
+      "audioref": "thinking-about-life.mp3#t=59.090,69.040"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thinking-about-life.html#p-thinking-v2-002161",
+      "audioref": "thinking-about-life.mp3#t=69.390,145.990"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thinking-about-life.html#p-thinking-v2-002162",
+      "audioref": "thinking-about-life.mp3#t=146.340,197.010"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thinking-about-life.html#p-thinking-v2-002163",
+      "audioref": "thinking-about-life.mp3#t=197.360,248.480"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thinking-about-life.html#p-thinking-v2-002164",
+      "audioref": "thinking-about-life.mp3#t=248.830,286.100"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thinking-about-life.html#p-thinking-v2-002165",
+      "audioref": "thinking-about-life.mp3#t=286.450,343.650"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thinking-about-life.html#p-thinking-v2-002166",
+      "audioref": "thinking-about-life.mp3#t=344.000,394.220"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thinking-about-life.html#p-thinking-v2-002167",
+      "audioref": "thinking-about-life.mp3#t=394.570,446.290"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thinking-about-life.html#p-thinking-v2-002168",
+      "audioref": "thinking-about-life.mp3#t=446.640,486.350"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thinking-about-life.html#p-thinking-v2-002169",
+      "audioref": "thinking-about-life.mp3#t=486.700,525.200"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thinking-about-life.html#p-thinking-v2-002170",
+      "audioref": "thinking-about-life.mp3#t=525.550,592.060"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thinking-about-life.html#p-thinking-v2-002171",
+      "audioref": "thinking-about-life.mp3#t=592.410,625.000"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thinking-about-life.html#p-thinking-v2-002172",
+      "audioref": "thinking-about-life.mp3#t=625.350,627.230"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thinking-about-life.html#p-thinking-v2-002173",
+      "audioref": "thinking-about-life.mp3#t=627.580,672.900"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thinking-about-life.html#p-thinking-v2-002174",
+      "audioref": "thinking-about-life.mp3#t=673.250,678.640"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thinking-about-life.html#p-thinking-v2-002175",
+      "audioref": "thinking-about-life.mp3#t=678.990,708.710"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thinking-about-life.html#p-thinking-v2-002176",
+      "audioref": "thinking-about-life.mp3#t=709.060,751.550"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thinking-about-life.html#p-thinking-v2-002177",
+      "audioref": "thinking-about-life.mp3#t=751.900,774.330"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thinking-about-life.html#p-thinking-v2-002178",
+      "audioref": "thinking-about-life.mp3#t=774.680,814.810"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thinking-about-life.html#p-thinking-v2-002179",
+      "audioref": "thinking-about-life.mp3#t=815.160,829.630"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thinking-about-life.html#p-thinking-v2-002180",
+      "audioref": "thinking-about-life.mp3#t=829.980,832.980"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thinking-about-life.html#p-thinking-v2-002181",
+      "audioref": "thinking-about-life.mp3#t=833.330,897.850"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thinking-about-life.html#p-thinking-v2-002182",
+      "audioref": "thinking-about-life.mp3#t=898.200,943.110"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thinking-about-life.html#p-thinking-v2-002183",
+      "audioref": "thinking-about-life.mp3#t=943.460,991.110"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thinking-about-life.html#p-thinking-v2-002184",
+      "audioref": "thinking-about-life.mp3#t=991.460,995.340"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thinking-about-life.html#p-thinking-v2-002185",
+      "audioref": "thinking-about-life.mp3#t=995.690,1092.200"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thinking-about-life.html#p-thinking-v2-002186",
+      "audioref": "thinking-about-life.mp3#t=1092.550,1183.930"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thinking-about-life.html#p-thinking-v2-002187",
+      "audioref": "thinking-about-life.mp3#t=1184.280,1244.990"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thinking-about-life.html#p-thinking-v2-002188",
+      "audioref": "thinking-about-life.mp3#t=1245.340,1273.980"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thinking-about-life.html#p-thinking-v2-002189",
+      "audioref": "thinking-about-life.mp3#t=1274.330,1337.660"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thinking-about-life.html#p-thinking-v2-002190",
+      "audioref": "thinking-about-life.mp3#t=1338.010,1340.090"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thinking-about-life.html#p-thinking-v2-002191",
+      "audioref": "thinking-about-life.mp3#t=1340.440,1386.220"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thinking-about-life.html#p-thinking-v2-002192",
+      "audioref": "thinking-about-life.mp3#t=1386.570,1432.330"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thinking-about-life.html#p-thinking-v2-002193",
+      "audioref": "thinking-about-life.mp3#t=1432.680,1447.210"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thinking-about-life.html#p-thinking-v2-002194",
+      "audioref": "thinking-about-life.mp3#t=1447.560,1449.430"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thinking-about-life.html#p-thinking-v2-002195",
+      "audioref": "thinking-about-life.mp3#t=1449.780,1456.740"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thinking-about-life.html#p-thinking-v2-002196",
+      "audioref": "thinking-about-life.mp3#t=1457.090,1466.870"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thinking-about-life.html#p-thinking-v2-002197",
+      "audioref": "thinking-about-life.mp3#t=1467.220,1473.380"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thinking-about-life.html#p-thinking-v2-002198",
+      "audioref": "thinking-about-life.mp3#t=1473.730,1477.970"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thinking-about-life.html#p-thinking-v2-002199",
+      "audioref": "thinking-about-life.mp3#t=1478.320,1487.440"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thinking-about-life.html#p-thinking-v2-002200",
+      "audioref": "thinking-about-life.mp3#t=1487.790,1493.510"
+    }
+  ]
+}

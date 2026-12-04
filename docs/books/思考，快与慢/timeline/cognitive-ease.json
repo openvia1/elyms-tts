@@ -1,0 +1,514 @@
+{
+  "version": 2,
+  "book": "思考，快与慢",
+  "chapter": "ch07",
+  "title": "第5章 你的直觉有可能只是错觉",
+  "audio": "cognitive-ease.mp3",
+  "duration": 1740.92,
+  "guided": [
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "cognitive-ease.html#p-thinking-v2-000340",
+      "audioref": "cognitive-ease.mp3#t=0.000,3.320"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "cognitive-ease.html#p-thinking-v2-000341",
+      "audioref": "cognitive-ease.mp3#t=3.670,40.840"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "cognitive-ease.html#p-thinking-v2-000342",
+      "audioref": "cognitive-ease.mp3#t=41.190,79.520"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "cognitive-ease.html#p-thinking-v2-000343",
+      "audioref": "cognitive-ease.mp3#t=79.870,110.210"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "cognitive-ease.html#p-thinking-v2-000344",
+      "audioref": "cognitive-ease.mp3#t=110.560,144.990"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "cognitive-ease.html#p-thinking-v2-000345",
+      "audioref": "cognitive-ease.mp3#t=145.340,147.180"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "cognitive-ease.html#p-thinking-v2-000346",
+      "audioref": "cognitive-ease.mp3#t=147.530,162.510"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "cognitive-ease.html#p-thinking-v2-000347",
+      "audioref": "cognitive-ease.mp3#t=162.860,251.170"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "cognitive-ease.html#p-thinking-v2-000348",
+      "audioref": "cognitive-ease.mp3#t=251.520,301.380"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "cognitive-ease.html#p-thinking-v2-000349",
+      "audioref": "cognitive-ease.mp3#t=301.730,359.170"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "cognitive-ease.html#p-thinking-v2-000350",
+      "audioref": "cognitive-ease.mp3#t=359.520,362.520"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "cognitive-ease.html#p-thinking-v2-000351",
+      "audioref": "cognitive-ease.mp3#t=362.870,416.320"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "cognitive-ease.html#p-thinking-v2-000352",
+      "audioref": "cognitive-ease.mp3#t=416.670,467.010"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "cognitive-ease.html#p-thinking-v2-000353",
+      "audioref": "cognitive-ease.mp3#t=467.360,533.090"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "cognitive-ease.html#p-thinking-v2-000354",
+      "audioref": "cognitive-ease.mp3#t=533.440,551.450"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "cognitive-ease.html#p-thinking-v2-000355",
+      "audioref": "cognitive-ease.mp3#t=551.800,563.920"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "cognitive-ease.html#p-thinking-v2-000356",
+      "audioref": "cognitive-ease.mp3#t=564.270,567.070"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "cognitive-ease.html#p-thinking-v2-000357",
+      "audioref": "cognitive-ease.mp3#t=567.420,570.220"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "cognitive-ease.html#p-thinking-v2-000358",
+      "audioref": "cognitive-ease.mp3#t=570.570,596.700"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "cognitive-ease.html#p-thinking-v2-000359",
+      "audioref": "cognitive-ease.mp3#t=597.050,635.120"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "cognitive-ease.html#p-thinking-v2-000360",
+      "audioref": "cognitive-ease.mp3#t=635.470,652.840"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "cognitive-ease.html#p-thinking-v2-000361",
+      "audioref": "cognitive-ease.mp3#t=653.190,655.750"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "cognitive-ease.html#p-thinking-v2-000362",
+      "audioref": "cognitive-ease.mp3#t=656.100,658.820"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "cognitive-ease.html#p-thinking-v2-000363",
+      "audioref": "cognitive-ease.mp3#t=659.170,661.490"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "cognitive-ease.html#p-thinking-v2-000364",
+      "audioref": "cognitive-ease.mp3#t=661.840,665.720"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "cognitive-ease.html#p-thinking-v2-000365",
+      "audioref": "cognitive-ease.mp3#t=666.070,668.350"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "cognitive-ease.html#p-thinking-v2-000366",
+      "audioref": "cognitive-ease.mp3#t=668.700,671.260"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "cognitive-ease.html#p-thinking-v2-000367",
+      "audioref": "cognitive-ease.mp3#t=671.610,674.690"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "cognitive-ease.html#p-thinking-v2-000368",
+      "audioref": "cognitive-ease.mp3#t=675.040,680.080"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "cognitive-ease.html#p-thinking-v2-000369",
+      "audioref": "cognitive-ease.mp3#t=680.430,732.500"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "cognitive-ease.html#p-thinking-v2-000370",
+      "audioref": "cognitive-ease.mp3#t=732.850,806.520"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "cognitive-ease.html#p-thinking-v2-000371",
+      "audioref": "cognitive-ease.mp3#t=806.870,810.390"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "cognitive-ease.html#p-thinking-v2-000372",
+      "audioref": "cognitive-ease.mp3#t=810.740,852.880"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "cognitive-ease.html#p-thinking-v2-000373",
+      "audioref": "cognitive-ease.mp3#t=853.230,878.560"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "cognitive-ease.html#p-thinking-v2-000374",
+      "audioref": "cognitive-ease.mp3#t=878.910,888.600"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "cognitive-ease.html#p-thinking-v2-000375",
+      "audioref": "cognitive-ease.mp3#t=888.950,902.050"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "cognitive-ease.html#p-thinking-v2-000376",
+      "audioref": "cognitive-ease.mp3#t=902.400,904.520"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "cognitive-ease.html#p-thinking-v2-000377",
+      "audioref": "cognitive-ease.mp3#t=904.870,907.790"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "cognitive-ease.html#p-thinking-v2-000378",
+      "audioref": "cognitive-ease.mp3#t=908.140,951.130"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "cognitive-ease.html#p-thinking-v2-000379",
+      "audioref": "cognitive-ease.mp3#t=951.480,997.810"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "cognitive-ease.html#p-thinking-v2-000380",
+      "audioref": "cognitive-ease.mp3#t=998.160,1040.970"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "cognitive-ease.html#p-thinking-v2-000381",
+      "audioref": "cognitive-ease.mp3#t=1041.320,1105.880"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "cognitive-ease.html#p-thinking-v2-000382",
+      "audioref": "cognitive-ease.mp3#t=1106.230,1131.870"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "cognitive-ease.html#p-thinking-v2-000383",
+      "audioref": "cognitive-ease.mp3#t=1132.220,1162.810"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "cognitive-ease.html#p-thinking-v2-000384",
+      "audioref": "cognitive-ease.mp3#t=1163.160,1225.730"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "cognitive-ease.html#p-thinking-v2-000385",
+      "audioref": "cognitive-ease.mp3#t=1226.080,1230.040"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "cognitive-ease.html#p-thinking-v2-000386",
+      "audioref": "cognitive-ease.mp3#t=1230.390,1253.420"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "cognitive-ease.html#p-thinking-v2-000387",
+      "audioref": "cognitive-ease.mp3#t=1253.770,1258.170"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "cognitive-ease.html#p-thinking-v2-000388",
+      "audioref": "cognitive-ease.mp3#t=1258.520,1262.280"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "cognitive-ease.html#p-thinking-v2-000389",
+      "audioref": "cognitive-ease.mp3#t=1262.630,1287.070"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "cognitive-ease.html#p-thinking-v2-000390",
+      "audioref": "cognitive-ease.mp3#t=1287.420,1290.640"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "cognitive-ease.html#p-thinking-v2-000391",
+      "audioref": "cognitive-ease.mp3#t=1290.990,1293.030"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "cognitive-ease.html#p-thinking-v2-000392",
+      "audioref": "cognitive-ease.mp3#t=1293.380,1301.920"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "cognitive-ease.html#p-thinking-v2-000393",
+      "audioref": "cognitive-ease.mp3#t=1302.270,1303.870"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "cognitive-ease.html#p-thinking-v2-000394",
+      "audioref": "cognitive-ease.mp3#t=1304.220,1330.930"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "cognitive-ease.html#p-thinking-v2-000395",
+      "audioref": "cognitive-ease.mp3#t=1331.280,1403.060"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "cognitive-ease.html#p-thinking-v2-000396",
+      "audioref": "cognitive-ease.mp3#t=1403.410,1446.030"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "cognitive-ease.html#p-thinking-v2-000397",
+      "audioref": "cognitive-ease.mp3#t=1446.380,1483.080"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "cognitive-ease.html#p-thinking-v2-000398",
+      "audioref": "cognitive-ease.mp3#t=1483.430,1531.450"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "cognitive-ease.html#p-thinking-v2-000399",
+      "audioref": "cognitive-ease.mp3#t=1531.800,1540.860"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "cognitive-ease.html#p-thinking-v2-000400",
+      "audioref": "cognitive-ease.mp3#t=1541.210,1542.850"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "cognitive-ease.html#p-thinking-v2-000401",
+      "audioref": "cognitive-ease.mp3#t=1543.200,1544.049"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "cognitive-ease.html#p-thinking-v2-000401-part2",
+      "audioref": "cognitive-ease.mp3#t=1544.049,1583.080"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "cognitive-ease.html#p-thinking-v2-000403",
+      "audioref": "cognitive-ease.mp3#t=1583.430,1653.390"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "cognitive-ease.html#p-thinking-v2-000404",
+      "audioref": "cognitive-ease.mp3#t=1653.740,1695.120"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "cognitive-ease.html#p-thinking-v2-000405",
+      "audioref": "cognitive-ease.mp3#t=1695.470,1697.550"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "cognitive-ease.html#p-thinking-v2-000406",
+      "audioref": "cognitive-ease.mp3#t=1697.900,1701.780"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "cognitive-ease.html#p-thinking-v2-000407",
+      "audioref": "cognitive-ease.mp3#t=1702.130,1708.330"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "cognitive-ease.html#p-thinking-v2-000408",
+      "audioref": "cognitive-ease.mp3#t=1708.680,1713.280"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "cognitive-ease.html#p-thinking-v2-000409",
+      "audioref": "cognitive-ease.mp3#t=1713.630,1719.710"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "cognitive-ease.html#p-thinking-v2-000410",
+      "audioref": "cognitive-ease.mp3#t=1720.060,1724.820"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "cognitive-ease.html#p-thinking-v2-000411",
+      "audioref": "cognitive-ease.mp3#t=1725.170,1740.920"
+    }
+  ]
+}

@@ -1,0 +1,402 @@
+{
+  "version": 2,
+  "book": "思考，快与慢",
+  "chapter": "ch14",
+  "title": "第11章 锚定效应在生活中随处可见",
+  "audio": "anchors.mp3",
+  "duration": 1497.04,
+  "guided": [
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "anchors.html#p-thinking-v2-000663",
+      "audioref": "anchors.mp3#t=0.000,4.120"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "anchors.html#p-thinking-v2-000664",
+      "audioref": "anchors.mp3#t=4.470,33.540"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "anchors.html#p-thinking-v2-000665",
+      "audioref": "anchors.mp3#t=33.890,40.010"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "anchors.html#p-thinking-v2-000666",
+      "audioref": "anchors.mp3#t=40.360,45.000"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "anchors.html#p-thinking-v2-000667",
+      "audioref": "anchors.mp3#t=45.350,63.390"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "anchors.html#p-thinking-v2-000668",
+      "audioref": "anchors.mp3#t=63.740,125.090"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "anchors.html#p-thinking-v2-000669",
+      "audioref": "anchors.mp3#t=125.440,152.070"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "anchors.html#p-thinking-v2-000670",
+      "audioref": "anchors.mp3#t=152.420,193.400"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "anchors.html#p-thinking-v2-000671",
+      "audioref": "anchors.mp3#t=193.750,196.350"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "anchors.html#p-thinking-v2-000672",
+      "audioref": "anchors.mp3#t=196.700,244.210"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "anchors.html#p-thinking-v2-000673",
+      "audioref": "anchors.mp3#t=244.560,337.060"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "anchors.html#p-thinking-v2-000674",
+      "audioref": "anchors.mp3#t=337.410,338.650"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "anchors.html#p-thinking-v2-000675",
+      "audioref": "anchors.mp3#t=339.000,341.680"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "anchors.html#p-thinking-v2-000676",
+      "audioref": "anchors.mp3#t=342.030,344.750"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "anchors.html#p-thinking-v2-000677",
+      "audioref": "anchors.mp3#t=345.100,378.700"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "anchors.html#p-thinking-v2-000678",
+      "audioref": "anchors.mp3#t=379.050,416.270"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "anchors.html#p-thinking-v2-000679",
+      "audioref": "anchors.mp3#t=416.620,426.620"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "anchors.html#p-thinking-v2-000680",
+      "audioref": "anchors.mp3#t=426.970,429.250"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "anchors.html#p-thinking-v2-000681",
+      "audioref": "anchors.mp3#t=429.600,446.890"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "anchors.html#p-thinking-v2-000682",
+      "audioref": "anchors.mp3#t=447.240,451.120"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "anchors.html#p-thinking-v2-000683",
+      "audioref": "anchors.mp3#t=451.470,453.230"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "anchors.html#p-thinking-v2-000684",
+      "audioref": "anchors.mp3#t=453.580,486.770"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "anchors.html#p-thinking-v2-000685",
+      "audioref": "anchors.mp3#t=487.120,514.080"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "anchors.html#p-thinking-v2-000686",
+      "audioref": "anchors.mp3#t=514.430,564.450"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "anchors.html#p-thinking-v2-000687",
+      "audioref": "anchors.mp3#t=564.800,578.700"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "anchors.html#p-thinking-v2-000688",
+      "audioref": "anchors.mp3#t=579.050,604.100"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "anchors.html#p-thinking-v2-000689",
+      "audioref": "anchors.mp3#t=604.450,682.790"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "anchors.html#p-thinking-v2-000690",
+      "audioref": "anchors.mp3#t=683.140,687.660"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "anchors.html#p-thinking-v2-000691",
+      "audioref": "anchors.mp3#t=688.010,705.970"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "anchors.html#p-thinking-v2-000692",
+      "audioref": "anchors.mp3#t=706.320,711.800"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "anchors.html#p-thinking-v2-000693",
+      "audioref": "anchors.mp3#t=712.150,716.110"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "anchors.html#p-thinking-v2-000694",
+      "audioref": "anchors.mp3#t=716.460,729.350"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "anchors.html#p-thinking-v2-000695",
+      "audioref": "anchors.mp3#t=729.700,770.640"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "anchors.html#p-thinking-v2-000696",
+      "audioref": "anchors.mp3#t=770.990,851.000"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "anchors.html#p-thinking-v2-000697",
+      "audioref": "anchors.mp3#t=851.350,904.850"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "anchors.html#p-thinking-v2-000698",
+      "audioref": "anchors.mp3#t=905.200,925.140"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "anchors.html#p-thinking-v2-000699",
+      "audioref": "anchors.mp3#t=925.490,937.750"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "anchors.html#p-thinking-v2-000700",
+      "audioref": "anchors.mp3#t=938.100,969.920"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "anchors.html#p-thinking-v2-000701",
+      "audioref": "anchors.mp3#t=970.270,1041.600"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "anchors.html#p-thinking-v2-000702",
+      "audioref": "anchors.mp3#t=1041.950,1089.900"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "anchors.html#p-thinking-v2-000703",
+      "audioref": "anchors.mp3#t=1090.250,1093.010"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "anchors.html#p-thinking-v2-000704",
+      "audioref": "anchors.mp3#t=1093.360,1111.120"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "anchors.html#p-thinking-v2-000705",
+      "audioref": "anchors.mp3#t=1111.470,1155.040"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "anchors.html#p-thinking-v2-000706",
+      "audioref": "anchors.mp3#t=1155.390,1200.960"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "anchors.html#p-thinking-v2-000707",
+      "audioref": "anchors.mp3#t=1201.310,1241.540"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "anchors.html#p-thinking-v2-000708",
+      "audioref": "anchors.mp3#t=1241.890,1262.610"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "anchors.html#p-thinking-v2-000709",
+      "audioref": "anchors.mp3#t=1262.960,1287.890"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "anchors.html#p-thinking-v2-000710",
+      "audioref": "anchors.mp3#t=1288.240,1332.750"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "anchors.html#p-thinking-v2-000711",
+      "audioref": "anchors.mp3#t=1333.100,1381.680"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "anchors.html#p-thinking-v2-000712",
+      "audioref": "anchors.mp3#t=1382.030,1451.950"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "anchors.html#p-thinking-v2-000713",
+      "audioref": "anchors.mp3#t=1452.300,1453.151"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "anchors.html#p-thinking-v2-000713-part2",
+      "audioref": "anchors.mp3#t=1453.151,1465.490"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "anchors.html#p-thinking-v2-000715",
+      "audioref": "anchors.mp3#t=1465.840,1476.420"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "anchors.html#p-thinking-v2-000716",
+      "audioref": "anchors.mp3#t=1476.770,1479.930"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "anchors.html#p-thinking-v2-000717",
+      "audioref": "anchors.mp3#t=1480.280,1486.770"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "anchors.html#p-thinking-v2-000718",
+      "audioref": "anchors.mp3#t=1487.120,1497.040"
+    }
+  ]
+}

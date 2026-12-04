@@ -1,0 +1,528 @@
+{
+  "version": 2,
+  "book": "思考，快与慢",
+  "chapter": "ch39",
+  "title": "第34章 善用框架效应，让生活更美好",
+  "audio": "frames-and-reality.mp3",
+  "duration": 1661.89,
+  "guided": [
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "frames-and-reality.html#p-thinking-v2-001980",
+      "audioref": "frames-and-reality.mp3#t=0.000,4.600"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "frames-and-reality.html#p-thinking-v2-001981",
+      "audioref": "frames-and-reality.mp3#t=4.950,20.600"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "frames-and-reality.html#p-thinking-v2-001982",
+      "audioref": "frames-and-reality.mp3#t=20.950,48.750"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "frames-and-reality.html#p-thinking-v2-001983",
+      "audioref": "frames-and-reality.mp3#t=49.100,95.900"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "frames-and-reality.html#p-thinking-v2-001984",
+      "audioref": "frames-and-reality.mp3#t=96.250,98.930"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "frames-and-reality.html#p-thinking-v2-001985",
+      "audioref": "frames-and-reality.mp3#t=99.280,109.550"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "frames-and-reality.html#p-thinking-v2-001986",
+      "audioref": "frames-and-reality.mp3#t=109.900,118.090"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "frames-and-reality.html#p-thinking-v2-001987",
+      "audioref": "frames-and-reality.mp3#t=118.440,127.040"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "frames-and-reality.html#p-thinking-v2-001988",
+      "audioref": "frames-and-reality.mp3#t=127.390,172.320"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "frames-and-reality.html#p-thinking-v2-001989",
+      "audioref": "frames-and-reality.mp3#t=172.670,220.030"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "frames-and-reality.html#p-thinking-v2-001990",
+      "audioref": "frames-and-reality.mp3#t=220.380,236.410"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "frames-and-reality.html#p-thinking-v2-001991",
+      "audioref": "frames-and-reality.mp3#t=236.760,237.537"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "frames-and-reality.html#p-thinking-v2-001991-part2",
+      "audioref": "frames-and-reality.mp3#t=237.537,244.530"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "frames-and-reality.html#p-thinking-v2-001993",
+      "audioref": "frames-and-reality.mp3#t=244.880,264.290"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "frames-and-reality.html#p-thinking-v2-001994",
+      "audioref": "frames-and-reality.mp3#t=264.640,303.510"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "frames-and-reality.html#p-thinking-v2-001995",
+      "audioref": "frames-and-reality.mp3#t=303.860,343.340"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "frames-and-reality.html#p-thinking-v2-001996",
+      "audioref": "frames-and-reality.mp3#t=343.690,351.830"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "frames-and-reality.html#p-thinking-v2-001997",
+      "audioref": "frames-and-reality.mp3#t=352.180,356.420"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "frames-and-reality.html#p-thinking-v2-001998",
+      "audioref": "frames-and-reality.mp3#t=356.770,359.490"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "frames-and-reality.html#p-thinking-v2-001999",
+      "audioref": "frames-and-reality.mp3#t=359.840,362.320"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "frames-and-reality.html#p-thinking-v2-002000",
+      "audioref": "frames-and-reality.mp3#t=362.670,366.790"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "frames-and-reality.html#p-thinking-v2-002001",
+      "audioref": "frames-and-reality.mp3#t=367.140,426.270"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "frames-and-reality.html#p-thinking-v2-002002",
+      "audioref": "frames-and-reality.mp3#t=426.620,458.280"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "frames-and-reality.html#p-thinking-v2-002003",
+      "audioref": "frames-and-reality.mp3#t=458.630,473.770"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "frames-and-reality.html#p-thinking-v2-002004",
+      "audioref": "frames-and-reality.mp3#t=474.120,498.460"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "frames-and-reality.html#p-thinking-v2-002005",
+      "audioref": "frames-and-reality.mp3#t=498.810,509.810"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "frames-and-reality.html#p-thinking-v2-002006",
+      "audioref": "frames-and-reality.mp3#t=510.160,544.440"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "frames-and-reality.html#p-thinking-v2-002007",
+      "audioref": "frames-and-reality.mp3#t=544.790,547.630"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "frames-and-reality.html#p-thinking-v2-002008",
+      "audioref": "frames-and-reality.mp3#t=547.980,551.180"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "frames-and-reality.html#p-thinking-v2-002009",
+      "audioref": "frames-and-reality.mp3#t=551.530,606.240"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "frames-and-reality.html#p-thinking-v2-002010",
+      "audioref": "frames-and-reality.mp3#t=606.590,665.610"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "frames-and-reality.html#p-thinking-v2-002011",
+      "audioref": "frames-and-reality.mp3#t=665.960,669.360"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "frames-and-reality.html#p-thinking-v2-002012",
+      "audioref": "frames-and-reality.mp3#t=669.710,678.470"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "frames-and-reality.html#p-thinking-v2-002013",
+      "audioref": "frames-and-reality.mp3#t=678.820,691.170"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "frames-and-reality.html#p-thinking-v2-002014",
+      "audioref": "frames-and-reality.mp3#t=691.520,695.040"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "frames-and-reality.html#p-thinking-v2-002015",
+      "audioref": "frames-and-reality.mp3#t=695.390,703.430"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "frames-and-reality.html#p-thinking-v2-002016",
+      "audioref": "frames-and-reality.mp3#t=703.780,709.570"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "frames-and-reality.html#p-thinking-v2-002017",
+      "audioref": "frames-and-reality.mp3#t=709.920,713.920"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "frames-and-reality.html#p-thinking-v2-002018",
+      "audioref": "frames-and-reality.mp3#t=714.270,717.990"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "frames-and-reality.html#p-thinking-v2-002019",
+      "audioref": "frames-and-reality.mp3#t=718.340,726.510"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "frames-and-reality.html#p-thinking-v2-002020",
+      "audioref": "frames-and-reality.mp3#t=726.860,737.850"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "frames-and-reality.html#p-thinking-v2-002021",
+      "audioref": "frames-and-reality.mp3#t=738.200,785.200"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "frames-and-reality.html#p-thinking-v2-002022",
+      "audioref": "frames-and-reality.mp3#t=785.550,826.310"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "frames-and-reality.html#p-thinking-v2-002023",
+      "audioref": "frames-and-reality.mp3#t=826.660,867.110"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "frames-and-reality.html#p-thinking-v2-002024",
+      "audioref": "frames-and-reality.mp3#t=867.460,906.190"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "frames-and-reality.html#p-thinking-v2-002025",
+      "audioref": "frames-and-reality.mp3#t=906.540,910.180"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "frames-and-reality.html#p-thinking-v2-002026",
+      "audioref": "frames-and-reality.mp3#t=910.530,947.170"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "frames-and-reality.html#p-thinking-v2-002027",
+      "audioref": "frames-and-reality.mp3#t=947.520,953.680"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "frames-and-reality.html#p-thinking-v2-002028",
+      "audioref": "frames-and-reality.mp3#t=954.030,999.330"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "frames-and-reality.html#p-thinking-v2-002029",
+      "audioref": "frames-and-reality.mp3#t=999.680,1034.880"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "frames-and-reality.html#p-thinking-v2-002030",
+      "audioref": "frames-and-reality.mp3#t=1035.230,1101.460"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "frames-and-reality.html#p-thinking-v2-002031",
+      "audioref": "frames-and-reality.mp3#t=1101.810,1111.620"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "frames-and-reality.html#p-thinking-v2-002032",
+      "audioref": "frames-and-reality.mp3#t=1111.970,1126.370"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "frames-and-reality.html#p-thinking-v2-002033",
+      "audioref": "frames-and-reality.mp3#t=1126.720,1144.200"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "frames-and-reality.html#p-thinking-v2-002034",
+      "audioref": "frames-and-reality.mp3#t=1144.550,1184.280"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "frames-and-reality.html#p-thinking-v2-002035",
+      "audioref": "frames-and-reality.mp3#t=1184.630,1223.160"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "frames-and-reality.html#p-thinking-v2-002036",
+      "audioref": "frames-and-reality.mp3#t=1223.510,1271.030"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "frames-and-reality.html#p-thinking-v2-002037",
+      "audioref": "frames-and-reality.mp3#t=1271.380,1280.070"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "frames-and-reality.html#p-thinking-v2-002038",
+      "audioref": "frames-and-reality.mp3#t=1280.420,1288.480"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "frames-and-reality.html#p-thinking-v2-002039",
+      "audioref": "frames-and-reality.mp3#t=1288.830,1352.080"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "frames-and-reality.html#p-thinking-v2-002040",
+      "audioref": "frames-and-reality.mp3#t=1352.430,1400.480"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "frames-and-reality.html#p-thinking-v2-002041",
+      "audioref": "frames-and-reality.mp3#t=1400.830,1446.030"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "frames-and-reality.html#p-thinking-v2-002042",
+      "audioref": "frames-and-reality.mp3#t=1446.380,1482.580"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "frames-and-reality.html#p-thinking-v2-002043",
+      "audioref": "frames-and-reality.mp3#t=1482.930,1517.200"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "frames-and-reality.html#p-thinking-v2-002044",
+      "audioref": "frames-and-reality.mp3#t=1517.550,1537.360"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "frames-and-reality.html#p-thinking-v2-002045",
+      "audioref": "frames-and-reality.mp3#t=1537.710,1557.400"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "frames-and-reality.html#p-thinking-v2-002046",
+      "audioref": "frames-and-reality.mp3#t=1557.750,1585.740"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "frames-and-reality.html#p-thinking-v2-002047",
+      "audioref": "frames-and-reality.mp3#t=1586.090,1610.390"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "frames-and-reality.html#p-thinking-v2-002048",
+      "audioref": "frames-and-reality.mp3#t=1610.740,1623.020"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "frames-and-reality.html#p-thinking-v2-002049",
+      "audioref": "frames-and-reality.mp3#t=1623.370,1626.490"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "frames-and-reality.html#p-thinking-v2-002050",
+      "audioref": "frames-and-reality.mp3#t=1626.840,1634.880"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "frames-and-reality.html#p-thinking-v2-002051",
+      "audioref": "frames-and-reality.mp3#t=1635.230,1643.830"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "frames-and-reality.html#p-thinking-v2-002052",
+      "audioref": "frames-and-reality.mp3#t=1644.180,1650.260"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "frames-and-reality.html#p-thinking-v2-002053",
+      "audioref": "frames-and-reality.mp3#t=1650.610,1661.890"
+    }
+  ]
+}

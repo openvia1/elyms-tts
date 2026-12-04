@@ -1,0 +1,717 @@
+{
+  "version": 2,
+  "book": "思考，快与慢",
+  "chapter": "ch47",
+  "title": "附录B 选择、价值以及框架",
+  "audio": "choices-values-and-frames.mp3",
+  "duration": 2763.38,
+  "guided": [
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "choices-values-and-frames.html#p-thinking-v2-002305",
+      "audioref": "choices-values-and-frames.mp3#t=0.000,3.320"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "choices-values-and-frames.html#p-thinking-v2-002306",
+      "audioref": "choices-values-and-frames.mp3#t=3.670,16.470"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "choices-values-and-frames.html#p-thinking-v2-002307",
+      "audioref": "choices-values-and-frames.mp3#t=16.820,68.190"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "choices-values-and-frames.html#p-thinking-v2-002308",
+      "audioref": "choices-values-and-frames.mp3#t=68.540,110.140"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "choices-values-and-frames.html#p-thinking-v2-002309",
+      "audioref": "choices-values-and-frames.mp3#t=110.490,138.770"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "choices-values-and-frames.html#p-thinking-v2-002310",
+      "audioref": "choices-values-and-frames.mp3#t=139.120,140.135"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "choices-values-and-frames.html#p-thinking-v2-002310-part2",
+      "audioref": "choices-values-and-frames.mp3#t=140.135,174.660"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "choices-values-and-frames.html#p-thinking-v2-002312",
+      "audioref": "choices-values-and-frames.mp3#t=175.010,265.600"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "choices-values-and-frames.html#p-thinking-v2-002313",
+      "audioref": "choices-values-and-frames.mp3#t=265.950,322.100"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "choices-values-and-frames.html#p-thinking-v2-002314",
+      "audioref": "choices-values-and-frames.mp3#t=322.450,404.380"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "choices-values-and-frames.html#p-thinking-v2-002315",
+      "audioref": "choices-values-and-frames.mp3#t=404.730,405.340"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "choices-values-and-frames.html#p-thinking-v2-002315-part2",
+      "audioref": "choices-values-and-frames.mp3#t=405.340,449.670"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "choices-values-and-frames.html#p-thinking-v2-002317",
+      "audioref": "choices-values-and-frames.mp3#t=450.020,525.830"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "choices-values-and-frames.html#p-thinking-v2-002318",
+      "audioref": "choices-values-and-frames.mp3#t=526.180,583.200"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "choices-values-and-frames.html#p-thinking-v2-002319",
+      "audioref": "choices-values-and-frames.mp3#t=583.550,624.590"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "choices-values-and-frames.html#p-thinking-v2-002320",
+      "audioref": "choices-values-and-frames.mp3#t=624.940,626.001"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "choices-values-and-frames.html#p-thinking-v2-002320-part2",
+      "audioref": "choices-values-and-frames.mp3#t=626.001,658.880"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "choices-values-and-frames.html#p-thinking-v2-002322",
+      "audioref": "choices-values-and-frames.mp3#t=659.230,674.150"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "choices-values-and-frames.html#p-thinking-v2-002323",
+      "audioref": "choices-values-and-frames.mp3#t=674.500,679.030"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "choices-values-and-frames.html#p-thinking-v2-002324",
+      "audioref": "choices-values-and-frames.mp3#t=679.380,687.490"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "choices-values-and-frames.html#p-thinking-v2-002325",
+      "audioref": "choices-values-and-frames.mp3#t=687.840,689.440"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "choices-values-and-frames.html#p-thinking-v2-002326",
+      "audioref": "choices-values-and-frames.mp3#t=689.790,720.600"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "choices-values-and-frames.html#p-thinking-v2-002327",
+      "audioref": "choices-values-and-frames.mp3#t=720.950,724.310"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "choices-values-and-frames.html#p-thinking-v2-002328",
+      "audioref": "choices-values-and-frames.mp3#t=724.660,729.210"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "choices-values-and-frames.html#p-thinking-v2-002329",
+      "audioref": "choices-values-and-frames.mp3#t=729.560,737.940"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "choices-values-and-frames.html#p-thinking-v2-002330",
+      "audioref": "choices-values-and-frames.mp3#t=738.290,775.650"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "choices-values-and-frames.html#p-thinking-v2-002331",
+      "audioref": "choices-values-and-frames.mp3#t=776.000,816.390"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "choices-values-and-frames.html#p-thinking-v2-002332",
+      "audioref": "choices-values-and-frames.mp3#t=816.740,821.140"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "choices-values-and-frames.html#p-thinking-v2-002333",
+      "audioref": "choices-values-and-frames.mp3#t=821.490,827.570"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "choices-values-and-frames.html#p-thinking-v2-002334",
+      "audioref": "choices-values-and-frames.mp3#t=827.920,835.680"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "choices-values-and-frames.html#p-thinking-v2-002335",
+      "audioref": "choices-values-and-frames.mp3#t=836.030,844.640"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "choices-values-and-frames.html#p-thinking-v2-002336",
+      "audioref": "choices-values-and-frames.mp3#t=844.990,851.590"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "choices-values-and-frames.html#p-thinking-v2-002337",
+      "audioref": "choices-values-and-frames.mp3#t=851.940,858.060"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "choices-values-and-frames.html#p-thinking-v2-002338",
+      "audioref": "choices-values-and-frames.mp3#t=858.410,862.560"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "choices-values-and-frames.html#p-thinking-v2-002339",
+      "audioref": "choices-values-and-frames.mp3#t=862.910,865.390"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "choices-values-and-frames.html#p-thinking-v2-002340",
+      "audioref": "choices-values-and-frames.mp3#t=865.740,870.350"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "choices-values-and-frames.html#p-thinking-v2-002341",
+      "audioref": "choices-values-and-frames.mp3#t=870.700,877.710"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "choices-values-and-frames.html#p-thinking-v2-002342",
+      "audioref": "choices-values-and-frames.mp3#t=878.060,880.540"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "choices-values-and-frames.html#p-thinking-v2-002343",
+      "audioref": "choices-values-and-frames.mp3#t=880.890,885.240"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "choices-values-and-frames.html#p-thinking-v2-002344",
+      "audioref": "choices-values-and-frames.mp3#t=885.590,893.130"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "choices-values-and-frames.html#p-thinking-v2-002345",
+      "audioref": "choices-values-and-frames.mp3#t=893.480,923.560"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "choices-values-and-frames.html#p-thinking-v2-002346",
+      "audioref": "choices-values-and-frames.mp3#t=923.910,973.460"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "choices-values-and-frames.html#p-thinking-v2-002347",
+      "audioref": "choices-values-and-frames.mp3#t=973.810,1054.010"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "choices-values-and-frames.html#p-thinking-v2-002348",
+      "audioref": "choices-values-and-frames.mp3#t=1054.360,1095.460"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "choices-values-and-frames.html#p-thinking-v2-002349",
+      "audioref": "choices-values-and-frames.mp3#t=1095.810,1097.530"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "choices-values-and-frames.html#p-thinking-v2-002350",
+      "audioref": "choices-values-and-frames.mp3#t=1097.880,1145.570"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "choices-values-and-frames.html#p-thinking-v2-002351",
+      "audioref": "choices-values-and-frames.mp3#t=1145.920,1203.170"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "choices-values-and-frames.html#p-thinking-v2-002352",
+      "audioref": "choices-values-and-frames.mp3#t=1203.520,1260.600"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "choices-values-and-frames.html#p-thinking-v2-002353",
+      "audioref": "choices-values-and-frames.mp3#t=1260.950,1261.707"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "choices-values-and-frames.html#p-thinking-v2-002353-part2",
+      "audioref": "choices-values-and-frames.mp3#t=1261.707,1269.020"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "choices-values-and-frames.html#p-thinking-v2-002355",
+      "audioref": "choices-values-and-frames.mp3#t=1269.370,1288.300"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "choices-values-and-frames.html#p-thinking-v2-002356",
+      "audioref": "choices-values-and-frames.mp3#t=1288.650,1292.530"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "choices-values-and-frames.html#p-thinking-v2-002357",
+      "audioref": "choices-values-and-frames.mp3#t=1292.880,1298.520"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "choices-values-and-frames.html#p-thinking-v2-002358",
+      "audioref": "choices-values-and-frames.mp3#t=1298.870,1305.490"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "choices-values-and-frames.html#p-thinking-v2-002359",
+      "audioref": "choices-values-and-frames.mp3#t=1305.840,1311.680"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "choices-values-and-frames.html#p-thinking-v2-002360",
+      "audioref": "choices-values-and-frames.mp3#t=1312.030,1317.790"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "choices-values-and-frames.html#p-thinking-v2-002361",
+      "audioref": "choices-values-and-frames.mp3#t=1318.140,1322.700"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "choices-values-and-frames.html#p-thinking-v2-002362",
+      "audioref": "choices-values-and-frames.mp3#t=1323.050,1366.120"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "choices-values-and-frames.html#p-thinking-v2-002363",
+      "audioref": "choices-values-and-frames.mp3#t=1366.470,1430.860"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "choices-values-and-frames.html#p-thinking-v2-002364",
+      "audioref": "choices-values-and-frames.mp3#t=1431.210,1471.390"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "choices-values-and-frames.html#p-thinking-v2-002365",
+      "audioref": "choices-values-and-frames.mp3#t=1471.740,1523.110"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "choices-values-and-frames.html#p-thinking-v2-002366",
+      "audioref": "choices-values-and-frames.mp3#t=1523.460,1562.460"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "choices-values-and-frames.html#p-thinking-v2-002367",
+      "audioref": "choices-values-and-frames.mp3#t=1562.810,1563.908"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "choices-values-and-frames.html#p-thinking-v2-002367-part2",
+      "audioref": "choices-values-and-frames.mp3#t=1563.908,1620.130"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "choices-values-and-frames.html#p-thinking-v2-002369",
+      "audioref": "choices-values-and-frames.mp3#t=1620.480,1678.120"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "choices-values-and-frames.html#p-thinking-v2-002370",
+      "audioref": "choices-values-and-frames.mp3#t=1678.470,1726.940"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "choices-values-and-frames.html#p-thinking-v2-002371",
+      "audioref": "choices-values-and-frames.mp3#t=1727.290,1728.380"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "choices-values-and-frames.html#p-thinking-v2-002371-part2",
+      "audioref": "choices-values-and-frames.mp3#t=1728.380,1781.780"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "choices-values-and-frames.html#p-thinking-v2-002373",
+      "audioref": "choices-values-and-frames.mp3#t=1782.130,1802.550"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "choices-values-and-frames.html#p-thinking-v2-002374",
+      "audioref": "choices-values-and-frames.mp3#t=1802.900,1822.400"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "choices-values-and-frames.html#p-thinking-v2-002375",
+      "audioref": "choices-values-and-frames.mp3#t=1822.750,1882.480"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "choices-values-and-frames.html#p-thinking-v2-002376",
+      "audioref": "choices-values-and-frames.mp3#t=1882.830,1987.920"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "choices-values-and-frames.html#p-thinking-v2-002377",
+      "audioref": "choices-values-and-frames.mp3#t=1988.270,2020.870"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "choices-values-and-frames.html#p-thinking-v2-002378",
+      "audioref": "choices-values-and-frames.mp3#t=2021.220,2028.630"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "choices-values-and-frames.html#p-thinking-v2-002379",
+      "audioref": "choices-values-and-frames.mp3#t=2028.980,2042.270"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "choices-values-and-frames.html#p-thinking-v2-002380",
+      "audioref": "choices-values-and-frames.mp3#t=2042.620,2045.540"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "choices-values-and-frames.html#p-thinking-v2-002381",
+      "audioref": "choices-values-and-frames.mp3#t=2045.890,2048.280"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "choices-values-and-frames.html#p-thinking-v2-002382",
+      "audioref": "choices-values-and-frames.mp3#t=2048.630,2050.930"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "choices-values-and-frames.html#p-thinking-v2-002383",
+      "audioref": "choices-values-and-frames.mp3#t=2051.280,2060.350"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "choices-values-and-frames.html#p-thinking-v2-002384",
+      "audioref": "choices-values-and-frames.mp3#t=2060.700,2062.260"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "choices-values-and-frames.html#p-thinking-v2-002385",
+      "audioref": "choices-values-and-frames.mp3#t=2062.610,2065.610"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "choices-values-and-frames.html#p-thinking-v2-002386",
+      "audioref": "choices-values-and-frames.mp3#t=2065.960,2067.910"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "choices-values-and-frames.html#p-thinking-v2-002387",
+      "audioref": "choices-values-and-frames.mp3#t=2068.260,2070.390"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "choices-values-and-frames.html#p-thinking-v2-002388",
+      "audioref": "choices-values-and-frames.mp3#t=2070.740,2106.480"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "choices-values-and-frames.html#p-thinking-v2-002389",
+      "audioref": "choices-values-and-frames.mp3#t=2106.830,2132.060"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "choices-values-and-frames.html#p-thinking-v2-002390",
+      "audioref": "choices-values-and-frames.mp3#t=2132.410,2208.420"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "choices-values-and-frames.html#p-thinking-v2-002391",
+      "audioref": "choices-values-and-frames.mp3#t=2208.770,2209.819"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "choices-values-and-frames.html#p-thinking-v2-002391-part2",
+      "audioref": "choices-values-and-frames.mp3#t=2209.819,2242.550"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "choices-values-and-frames.html#p-thinking-v2-002393",
+      "audioref": "choices-values-and-frames.mp3#t=2242.900,2326.040"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "choices-values-and-frames.html#p-thinking-v2-002394",
+      "audioref": "choices-values-and-frames.mp3#t=2326.390,2370.370"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "choices-values-and-frames.html#p-thinking-v2-002395",
+      "audioref": "choices-values-and-frames.mp3#t=2370.720,2420.990"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "choices-values-and-frames.html#p-thinking-v2-002396",
+      "audioref": "choices-values-and-frames.mp3#t=2421.340,2486.090"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "choices-values-and-frames.html#p-thinking-v2-002397",
+      "audioref": "choices-values-and-frames.mp3#t=2486.440,2491.360"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "choices-values-and-frames.html#p-thinking-v2-002398",
+      "audioref": "choices-values-and-frames.mp3#t=2491.710,2499.920"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "choices-values-and-frames.html#p-thinking-v2-002399",
+      "audioref": "choices-values-and-frames.mp3#t=2500.270,2510.280"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "choices-values-and-frames.html#p-thinking-v2-002400",
+      "audioref": "choices-values-and-frames.mp3#t=2510.630,2550.860"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "choices-values-and-frames.html#p-thinking-v2-002401",
+      "audioref": "choices-values-and-frames.mp3#t=2551.210,2601.240"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "choices-values-and-frames.html#p-thinking-v2-002402",
+      "audioref": "choices-values-and-frames.mp3#t=2601.590,2601.998"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "choices-values-and-frames.html#p-thinking-v2-002402-part2",
+      "audioref": "choices-values-and-frames.mp3#t=2601.998,2651.600"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "choices-values-and-frames.html#p-thinking-v2-002404",
+      "audioref": "choices-values-and-frames.mp3#t=2651.950,2718.950"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "choices-values-and-frames.html#p-thinking-v2-002405",
+      "audioref": "choices-values-and-frames.mp3#t=2719.300,2763.380"
+    }
+  ]
+}

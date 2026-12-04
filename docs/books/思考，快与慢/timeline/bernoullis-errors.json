@@ -1,0 +1,416 @@
+{
+  "version": 2,
+  "book": "思考，快与慢",
+  "chapter": "ch30",
+  "title": "第25章 事关风险与财富的抉择",
+  "audio": "bernoullis-errors.mp3",
+  "duration": 1376.58,
+  "guided": [
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "bernoullis-errors.html#p-thinking-v2-001435",
+      "audioref": "bernoullis-errors.mp3#t=0.000,4.120"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "bernoullis-errors.html#p-thinking-v2-001436",
+      "audioref": "bernoullis-errors.mp3#t=4.470,16.760"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "bernoullis-errors.html#p-thinking-v2-001437",
+      "audioref": "bernoullis-errors.mp3#t=17.110,62.750"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "bernoullis-errors.html#p-thinking-v2-001438",
+      "audioref": "bernoullis-errors.mp3#t=63.100,95.560"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "bernoullis-errors.html#p-thinking-v2-001439",
+      "audioref": "bernoullis-errors.mp3#t=95.910,99.030"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "bernoullis-errors.html#p-thinking-v2-001440",
+      "audioref": "bernoullis-errors.mp3#t=99.380,125.720"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "bernoullis-errors.html#p-thinking-v2-001441",
+      "audioref": "bernoullis-errors.mp3#t=126.070,144.740"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "bernoullis-errors.html#p-thinking-v2-001442",
+      "audioref": "bernoullis-errors.mp3#t=145.090,206.370"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "bernoullis-errors.html#p-thinking-v2-001443",
+      "audioref": "bernoullis-errors.mp3#t=206.720,226.640"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "bernoullis-errors.html#p-thinking-v2-001444",
+      "audioref": "bernoullis-errors.mp3#t=226.990,228.390"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "bernoullis-errors.html#p-thinking-v2-001445",
+      "audioref": "bernoullis-errors.mp3#t=228.740,238.400"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "bernoullis-errors.html#p-thinking-v2-001446",
+      "audioref": "bernoullis-errors.mp3#t=238.750,280.030"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "bernoullis-errors.html#p-thinking-v2-001447",
+      "audioref": "bernoullis-errors.mp3#t=280.380,305.240"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "bernoullis-errors.html#p-thinking-v2-001448",
+      "audioref": "bernoullis-errors.mp3#t=305.590,307.030"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "bernoullis-errors.html#p-thinking-v2-001449",
+      "audioref": "bernoullis-errors.mp3#t=307.380,315.570"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "bernoullis-errors.html#p-thinking-v2-001450",
+      "audioref": "bernoullis-errors.mp3#t=315.920,318.420"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "bernoullis-errors.html#p-thinking-v2-001451",
+      "audioref": "bernoullis-errors.mp3#t=318.770,358.800"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "bernoullis-errors.html#p-thinking-v2-001452",
+      "audioref": "bernoullis-errors.mp3#t=359.150,441.370"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "bernoullis-errors.html#p-thinking-v2-001453",
+      "audioref": "bernoullis-errors.mp3#t=441.720,471.180"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "bernoullis-errors.html#p-thinking-v2-001454",
+      "audioref": "bernoullis-errors.mp3#t=471.530,542.870"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "bernoullis-errors.html#p-thinking-v2-001455",
+      "audioref": "bernoullis-errors.mp3#t=543.220,546.100"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "bernoullis-errors.html#p-thinking-v2-001456",
+      "audioref": "bernoullis-errors.mp3#t=546.450,618.930"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "bernoullis-errors.html#p-thinking-v2-001457",
+      "audioref": "bernoullis-errors.mp3#t=619.280,647.310"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "bernoullis-errors.html#p-thinking-v2-001458",
+      "audioref": "bernoullis-errors.mp3#t=647.660,658.510"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "bernoullis-errors.html#p-thinking-v2-001459",
+      "audioref": "bernoullis-errors.mp3#t=658.860,682.230"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "bernoullis-errors.html#p-thinking-v2-001460",
+      "audioref": "bernoullis-errors.mp3#t=682.580,735.740"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "bernoullis-errors.html#p-thinking-v2-001461",
+      "audioref": "bernoullis-errors.mp3#t=736.090,747.360"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "bernoullis-errors.html#p-thinking-v2-001462",
+      "audioref": "bernoullis-errors.mp3#t=747.710,758.150"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "bernoullis-errors.html#p-thinking-v2-001463",
+      "audioref": "bernoullis-errors.mp3#t=758.500,795.520"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "bernoullis-errors.html#p-thinking-v2-001464",
+      "audioref": "bernoullis-errors.mp3#t=795.870,804.730"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "bernoullis-errors.html#p-thinking-v2-001465",
+      "audioref": "bernoullis-errors.mp3#t=805.080,805.812"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "bernoullis-errors.html#p-thinking-v2-001465-part2",
+      "audioref": "bernoullis-errors.mp3#t=805.812,811.300"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "bernoullis-errors.html#p-thinking-v2-001467",
+      "audioref": "bernoullis-errors.mp3#t=811.650,861.600"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "bernoullis-errors.html#p-thinking-v2-001468",
+      "audioref": "bernoullis-errors.mp3#t=861.950,942.340"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "bernoullis-errors.html#p-thinking-v2-001469",
+      "audioref": "bernoullis-errors.mp3#t=942.690,959.850"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "bernoullis-errors.html#p-thinking-v2-001470",
+      "audioref": "bernoullis-errors.mp3#t=960.200,965.000"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "bernoullis-errors.html#p-thinking-v2-001471",
+      "audioref": "bernoullis-errors.mp3#t=965.350,970.670"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "bernoullis-errors.html#p-thinking-v2-001472",
+      "audioref": "bernoullis-errors.mp3#t=971.020,974.920"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "bernoullis-errors.html#p-thinking-v2-001473",
+      "audioref": "bernoullis-errors.mp3#t=975.270,1006.600"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "bernoullis-errors.html#p-thinking-v2-001474",
+      "audioref": "bernoullis-errors.mp3#t=1006.950,1056.440"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "bernoullis-errors.html#p-thinking-v2-001475",
+      "audioref": "bernoullis-errors.mp3#t=1056.790,1062.630"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "bernoullis-errors.html#p-thinking-v2-001476",
+      "audioref": "bernoullis-errors.mp3#t=1062.980,1065.700"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "bernoullis-errors.html#p-thinking-v2-001477",
+      "audioref": "bernoullis-errors.mp3#t=1066.050,1068.810"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "bernoullis-errors.html#p-thinking-v2-001478",
+      "audioref": "bernoullis-errors.mp3#t=1069.160,1074.770"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "bernoullis-errors.html#p-thinking-v2-001479",
+      "audioref": "bernoullis-errors.mp3#t=1075.120,1079.680"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "bernoullis-errors.html#p-thinking-v2-001480",
+      "audioref": "bernoullis-errors.mp3#t=1080.030,1080.471"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "bernoullis-errors.html#p-thinking-v2-001480-part2",
+      "audioref": "bernoullis-errors.mp3#t=1080.471,1083.780"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "bernoullis-errors.html#p-thinking-v2-001482",
+      "audioref": "bernoullis-errors.mp3#t=1084.130,1122.230"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "bernoullis-errors.html#p-thinking-v2-001483",
+      "audioref": "bernoullis-errors.mp3#t=1122.580,1138.200"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "bernoullis-errors.html#p-thinking-v2-001484",
+      "audioref": "bernoullis-errors.mp3#t=1138.550,1154.440"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "bernoullis-errors.html#p-thinking-v2-001485",
+      "audioref": "bernoullis-errors.mp3#t=1154.790,1208.030"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "bernoullis-errors.html#p-thinking-v2-001486",
+      "audioref": "bernoullis-errors.mp3#t=1208.380,1232.590"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "bernoullis-errors.html#p-thinking-v2-001487",
+      "audioref": "bernoullis-errors.mp3#t=1232.940,1261.800"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "bernoullis-errors.html#p-thinking-v2-001488",
+      "audioref": "bernoullis-errors.mp3#t=1262.150,1336.400"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "bernoullis-errors.html#p-thinking-v2-001489",
+      "audioref": "bernoullis-errors.mp3#t=1336.750,1339.110"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "bernoullis-errors.html#p-thinking-v2-001490",
+      "audioref": "bernoullis-errors.mp3#t=1339.460,1351.020"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "bernoullis-errors.html#p-thinking-v2-001491",
+      "audioref": "bernoullis-errors.mp3#t=1351.370,1360.570"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "bernoullis-errors.html#p-thinking-v2-001492",
+      "audioref": "bernoullis-errors.mp3#t=1360.920,1376.580"
+    }
+  ]
+}

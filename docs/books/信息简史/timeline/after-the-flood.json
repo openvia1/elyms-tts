@@ -1,0 +1,563 @@
+{
+  "version": 2,
+  "book": "信息简史",
+  "chapter": "ch15",
+  "title": "第14章 洪流过后（一本宏大的巴别相册）",
+  "audio": "after-the-flood.mp3",
+  "duration": 3791.74,
+  "guided": [
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "after-the-flood.html#p-info-history-v2-001448",
+      "audioref": "after-the-flood.mp3#t=0.000,26.160"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "after-the-flood.html#p-info-history-v2-001449",
+      "audioref": "after-the-flood.mp3#t=26.510,29.150"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "after-the-flood.html#p-info-history-v2-001450",
+      "audioref": "after-the-flood.mp3#t=29.500,32.180"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "after-the-flood.html#p-info-history-v2-001451",
+      "audioref": "after-the-flood.mp3#t=32.530,86.300"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "after-the-flood.html#p-info-history-v2-001452",
+      "audioref": "after-the-flood.mp3#t=86.650,172.240"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "after-the-flood.html#p-info-history-v2-001453",
+      "audioref": "after-the-flood.mp3#t=172.590,237.160"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "after-the-flood.html#p-info-history-v2-001454",
+      "audioref": "after-the-flood.mp3#t=237.510,250.060"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "after-the-flood.html#p-info-history-v2-001455",
+      "audioref": "after-the-flood.mp3#t=250.410,278.010"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "after-the-flood.html#p-info-history-v2-001456",
+      "audioref": "after-the-flood.mp3#t=278.360,324.400"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "after-the-flood.html#p-info-history-v2-001457",
+      "audioref": "after-the-flood.mp3#t=324.750,369.970"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "after-the-flood.html#p-info-history-v2-001458",
+      "audioref": "after-the-flood.mp3#t=370.320,382.980"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "after-the-flood.html#p-info-history-v2-001459",
+      "audioref": "after-the-flood.mp3#t=383.330,494.220"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "after-the-flood.html#p-info-history-v2-001460",
+      "audioref": "after-the-flood.mp3#t=494.570,547.370"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "after-the-flood.html#p-info-history-v2-001461",
+      "audioref": "after-the-flood.mp3#t=547.720,592.850"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "after-the-flood.html#p-info-history-v2-001462",
+      "audioref": "after-the-flood.mp3#t=593.200,625.860"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "after-the-flood.html#p-info-history-v2-001463",
+      "audioref": "after-the-flood.mp3#t=626.210,650.050"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "after-the-flood.html#p-info-history-v2-001464",
+      "audioref": "after-the-flood.mp3#t=650.400,654.000"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "after-the-flood.html#p-info-history-v2-001465",
+      "audioref": "after-the-flood.mp3#t=654.350,674.240"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "after-the-flood.html#p-info-history-v2-001466",
+      "audioref": "after-the-flood.mp3#t=674.590,691.150"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "after-the-flood.html#p-info-history-v2-001467",
+      "audioref": "after-the-flood.mp3#t=691.500,719.510"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "after-the-flood.html#p-info-history-v2-001468",
+      "audioref": "after-the-flood.mp3#t=719.860,793.250"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "after-the-flood.html#p-info-history-v2-001469",
+      "audioref": "after-the-flood.mp3#t=793.600,851.180"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "after-the-flood.html#p-info-history-v2-001470",
+      "audioref": "after-the-flood.mp3#t=851.530,872.230"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "after-the-flood.html#p-info-history-v2-001471",
+      "audioref": "after-the-flood.mp3#t=872.580,884.000"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "after-the-flood.html#p-info-history-v2-001472",
+      "audioref": "after-the-flood.mp3#t=884.350,916.900"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "after-the-flood.html#p-info-history-v2-001473",
+      "audioref": "after-the-flood.mp3#t=917.250,924.290"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "after-the-flood.html#p-info-history-v2-001474",
+      "audioref": "after-the-flood.mp3#t=924.640,1009.860"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "after-the-flood.html#p-info-history-v2-001475",
+      "audioref": "after-the-flood.mp3#t=1010.210,1121.840"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "after-the-flood.html#p-info-history-v2-001476",
+      "audioref": "after-the-flood.mp3#t=1122.190,1191.570"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "after-the-flood.html#p-info-history-v2-001477",
+      "audioref": "after-the-flood.mp3#t=1191.920,1196.880"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "after-the-flood.html#p-info-history-v2-001478",
+      "audioref": "after-the-flood.mp3#t=1197.230,1197.637"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "after-the-flood.html#p-info-history-v2-001478-part2",
+      "audioref": "after-the-flood.mp3#t=1197.637,1202.110"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "after-the-flood.html#p-info-history-v2-001480",
+      "audioref": "after-the-flood.mp3#t=1202.460,1227.700"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "after-the-flood.html#p-info-history-v2-001481",
+      "audioref": "after-the-flood.mp3#t=1228.050,1301.280"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "after-the-flood.html#p-info-history-v2-001482",
+      "audioref": "after-the-flood.mp3#t=1301.630,1323.210"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "after-the-flood.html#p-info-history-v2-001483",
+      "audioref": "after-the-flood.mp3#t=1323.560,1411.610"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "after-the-flood.html#p-info-history-v2-001484",
+      "audioref": "after-the-flood.mp3#t=1411.960,1487.840"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "after-the-flood.html#p-info-history-v2-001485",
+      "audioref": "after-the-flood.mp3#t=1488.190,1542.610"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "after-the-flood.html#p-info-history-v2-001486",
+      "audioref": "after-the-flood.mp3#t=1542.960,1550.640"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "after-the-flood.html#p-info-history-v2-001487",
+      "audioref": "after-the-flood.mp3#t=1550.990,1603.060"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "after-the-flood.html#p-info-history-v2-001488",
+      "audioref": "after-the-flood.mp3#t=1603.410,1608.090"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "after-the-flood.html#p-info-history-v2-001489",
+      "audioref": "after-the-flood.mp3#t=1608.440,1628.990"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "after-the-flood.html#p-info-history-v2-001490",
+      "audioref": "after-the-flood.mp3#t=1629.340,1674.630"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "after-the-flood.html#p-info-history-v2-001491",
+      "audioref": "after-the-flood.mp3#t=1674.980,1753.800"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "after-the-flood.html#p-info-history-v2-001492",
+      "audioref": "after-the-flood.mp3#t=1754.150,1899.910"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "after-the-flood.html#p-info-history-v2-001493",
+      "audioref": "after-the-flood.mp3#t=1900.260,1961.760"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "after-the-flood.html#p-info-history-v2-001494",
+      "audioref": "after-the-flood.mp3#t=1962.110,1989.140"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "after-the-flood.html#p-info-history-v2-001495",
+      "audioref": "after-the-flood.mp3#t=1989.490,2000.920"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "after-the-flood.html#p-info-history-v2-001496",
+      "audioref": "after-the-flood.mp3#t=2001.270,2011.400"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "after-the-flood.html#p-info-history-v2-001497",
+      "audioref": "after-the-flood.mp3#t=2011.750,2059.300"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "after-the-flood.html#p-info-history-v2-001498",
+      "audioref": "after-the-flood.mp3#t=2059.650,2082.590"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "after-the-flood.html#p-info-history-v2-001499",
+      "audioref": "after-the-flood.mp3#t=2082.940,2147.570"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "after-the-flood.html#p-info-history-v2-001500",
+      "audioref": "after-the-flood.mp3#t=2147.920,2175.500"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "after-the-flood.html#p-info-history-v2-001501",
+      "audioref": "after-the-flood.mp3#t=2175.850,2214.730"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "after-the-flood.html#p-info-history-v2-001502",
+      "audioref": "after-the-flood.mp3#t=2215.080,2255.870"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "after-the-flood.html#p-info-history-v2-001503",
+      "audioref": "after-the-flood.mp3#t=2256.220,2299.550"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "after-the-flood.html#p-info-history-v2-001504",
+      "audioref": "after-the-flood.mp3#t=2299.900,2364.150"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "after-the-flood.html#p-info-history-v2-001505",
+      "audioref": "after-the-flood.mp3#t=2364.500,2440.790"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "after-the-flood.html#p-info-history-v2-001506",
+      "audioref": "after-the-flood.mp3#t=2441.140,2474.120"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "after-the-flood.html#p-info-history-v2-001507",
+      "audioref": "after-the-flood.mp3#t=2474.470,2536.070"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "after-the-flood.html#p-info-history-v2-001508",
+      "audioref": "after-the-flood.mp3#t=2536.420,2614.980"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "after-the-flood.html#p-info-history-v2-001509",
+      "audioref": "after-the-flood.mp3#t=2615.330,2665.430"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "after-the-flood.html#p-info-history-v2-001510",
+      "audioref": "after-the-flood.mp3#t=2665.780,2700.840"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "after-the-flood.html#p-info-history-v2-001511",
+      "audioref": "after-the-flood.mp3#t=2701.190,2757.570"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "after-the-flood.html#p-info-history-v2-001512",
+      "audioref": "after-the-flood.mp3#t=2757.920,2848.850"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "after-the-flood.html#p-info-history-v2-001513",
+      "audioref": "after-the-flood.mp3#t=2849.200,2955.600"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "after-the-flood.html#p-info-history-v2-001514",
+      "audioref": "after-the-flood.mp3#t=2955.950,3087.700"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "after-the-flood.html#p-info-history-v2-001515",
+      "audioref": "after-the-flood.mp3#t=3088.050,3125.840"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "after-the-flood.html#p-info-history-v2-001516",
+      "audioref": "after-the-flood.mp3#t=3126.190,3145.420"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "after-the-flood.html#p-info-history-v2-001517",
+      "audioref": "after-the-flood.mp3#t=3145.770,3177.290"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "after-the-flood.html#p-info-history-v2-001518",
+      "audioref": "after-the-flood.mp3#t=3177.640,3249.450"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "after-the-flood.html#p-info-history-v2-001519",
+      "audioref": "after-the-flood.mp3#t=3249.800,3331.570"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "after-the-flood.html#p-info-history-v2-001520",
+      "audioref": "after-the-flood.mp3#t=3331.920,3435.320"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "after-the-flood.html#p-info-history-v2-001521",
+      "audioref": "after-the-flood.mp3#t=3435.670,3468.900"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "after-the-flood.html#p-info-history-v2-001522",
+      "audioref": "after-the-flood.mp3#t=3469.250,3513.210"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "after-the-flood.html#p-info-history-v2-001523",
+      "audioref": "after-the-flood.mp3#t=3513.560,3568.620"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "after-the-flood.html#p-info-history-v2-001524",
+      "audioref": "after-the-flood.mp3#t=3568.970,3607.120"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "after-the-flood.html#p-info-history-v2-001525",
+      "audioref": "after-the-flood.mp3#t=3607.470,3700.730"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "after-the-flood.html#p-info-history-v2-001526",
+      "audioref": "after-the-flood.mp3#t=3701.080,3791.390"
+    }
+  ]
+}

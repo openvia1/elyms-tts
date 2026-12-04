@@ -1,0 +1,402 @@
+{
+  "version": 2,
+  "book": "信息简史",
+  "chapter": "ch02",
+  "title": "第1章 会说话的鼓（似是而非的编码）",
+  "audio": "talking-drums.mp3",
+  "duration": 2018.19,
+  "guided": [
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "talking-drums.html#p-info-history-v2-000078",
+      "audioref": "talking-drums.mp3#t=0.000,3.400"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "talking-drums.html#p-info-history-v2-000079",
+      "audioref": "talking-drums.mp3#t=3.750,7.030"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "talking-drums.html#p-info-history-v2-000080",
+      "audioref": "talking-drums.mp3#t=7.380,11.500"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "talking-drums.html#p-info-history-v2-000081",
+      "audioref": "talking-drums.mp3#t=11.850,14.010"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "talking-drums.html#p-info-history-v2-000082",
+      "audioref": "talking-drums.mp3#t=14.360,21.730"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "talking-drums.html#p-info-history-v2-000083",
+      "audioref": "talking-drums.mp3#t=22.080,24.920"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "talking-drums.html#p-info-history-v2-000084",
+      "audioref": "talking-drums.mp3#t=25.270,28.150"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "talking-drums.html#p-info-history-v2-000085",
+      "audioref": "talking-drums.mp3#t=28.500,30.410"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "talking-drums.html#p-info-history-v2-000085-part2",
+      "audioref": "talking-drums.mp3#t=30.410,32.320"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "talking-drums.html#p-info-history-v2-000087",
+      "audioref": "talking-drums.mp3#t=32.670,56.270"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "talking-drums.html#p-info-history-v2-000088",
+      "audioref": "talking-drums.mp3#t=56.620,145.290"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "talking-drums.html#p-info-history-v2-000089",
+      "audioref": "talking-drums.mp3#t=145.640,160.800"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "talking-drums.html#p-info-history-v2-000090",
+      "audioref": "talking-drums.mp3#t=161.150,182.260"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "talking-drums.html#p-info-history-v2-000091",
+      "audioref": "talking-drums.mp3#t=182.610,232.430"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "talking-drums.html#p-info-history-v2-000092",
+      "audioref": "talking-drums.mp3#t=232.780,238.060"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "talking-drums.html#p-info-history-v2-000094",
+      "audioref": "talking-drums.mp3#t=238.410,249.020"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "talking-drums.html#p-info-history-v2-000095",
+      "audioref": "talking-drums.mp3#t=249.370,255.290"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "talking-drums.html#p-info-history-v2-000097",
+      "audioref": "talking-drums.mp3#t=255.640,267.900"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "talking-drums.html#p-info-history-v2-000098",
+      "audioref": "talking-drums.mp3#t=268.250,306.710"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "talking-drums.html#p-info-history-v2-000099",
+      "audioref": "talking-drums.mp3#t=307.060,382.490"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "talking-drums.html#p-info-history-v2-000100",
+      "audioref": "talking-drums.mp3#t=382.840,498.060"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "talking-drums.html#p-info-history-v2-000101",
+      "audioref": "talking-drums.mp3#t=498.410,563.500"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "talking-drums.html#p-info-history-v2-000102",
+      "audioref": "talking-drums.mp3#t=563.850,584.310"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "talking-drums.html#p-info-history-v2-000103",
+      "audioref": "talking-drums.mp3#t=584.660,600.890"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "talking-drums.html#p-info-history-v2-000104",
+      "audioref": "talking-drums.mp3#t=601.240,631.560"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "talking-drums.html#p-info-history-v2-000105",
+      "audioref": "talking-drums.mp3#t=631.910,685.030"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "talking-drums.html#p-info-history-v2-000106",
+      "audioref": "talking-drums.mp3#t=685.380,704.440"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "talking-drums.html#p-info-history-v2-000107",
+      "audioref": "talking-drums.mp3#t=704.790,724.010"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "talking-drums.html#p-info-history-v2-000108",
+      "audioref": "talking-drums.mp3#t=724.360,761.440"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "talking-drums.html#p-info-history-v2-000110",
+      "audioref": "talking-drums.mp3#t=761.790,819.320"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "talking-drums.html#p-info-history-v2-000111",
+      "audioref": "talking-drums.mp3#t=819.670,860.240"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "talking-drums.html#p-info-history-v2-000112",
+      "audioref": "talking-drums.mp3#t=860.590,876.280"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "talking-drums.html#p-info-history-v2-000113",
+      "audioref": "talking-drums.mp3#t=876.630,912.500"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "talking-drums.html#p-info-history-v2-000114",
+      "audioref": "talking-drums.mp3#t=912.850,996.190"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "talking-drums.html#p-info-history-v2-000115",
+      "audioref": "talking-drums.mp3#t=996.540,1024.370"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "talking-drums.html#p-info-history-v2-000116",
+      "audioref": "talking-drums.mp3#t=1024.720,1081.110"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "talking-drums.html#p-info-history-v2-000117",
+      "audioref": "talking-drums.mp3#t=1081.460,1138.600"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "talking-drums.html#p-info-history-v2-000118",
+      "audioref": "talking-drums.mp3#t=1138.950,1186.790"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "talking-drums.html#p-info-history-v2-000119",
+      "audioref": "talking-drums.mp3#t=1187.140,1245.200"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "talking-drums.html#p-info-history-v2-000120",
+      "audioref": "talking-drums.mp3#t=1245.550,1319.870"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "talking-drums.html#p-info-history-v2-000121",
+      "audioref": "talking-drums.mp3#t=1320.220,1375.360"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "talking-drums.html#p-info-history-v2-000122",
+      "audioref": "talking-drums.mp3#t=1375.710,1424.190"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "talking-drums.html#p-info-history-v2-000123",
+      "audioref": "talking-drums.mp3#t=1424.540,1429.820"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "talking-drums.html#p-info-history-v2-000124",
+      "audioref": "talking-drums.mp3#t=1430.170,1438.290"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "talking-drums.html#p-info-history-v2-000125",
+      "audioref": "talking-drums.mp3#t=1438.640,1499.510"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "talking-drums.html#p-info-history-v2-000126",
+      "audioref": "talking-drums.mp3#t=1499.860,1532.750"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "talking-drums.html#p-info-history-v2-000127",
+      "audioref": "talking-drums.mp3#t=1533.100,1655.160"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "talking-drums.html#p-info-history-v2-000128",
+      "audioref": "talking-drums.mp3#t=1655.510,1710.480"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "talking-drums.html#p-info-history-v2-000130",
+      "audioref": "talking-drums.mp3#t=1710.830,1748.610"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "talking-drums.html#p-info-history-v2-000131",
+      "audioref": "talking-drums.mp3#t=1748.960,1750.800"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "talking-drums.html#p-info-history-v2-000132",
+      "audioref": "talking-drums.mp3#t=1751.150,1753.390"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "talking-drums.html#p-info-history-v2-000133",
+      "audioref": "talking-drums.mp3#t=1753.740,1821.820"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "talking-drums.html#p-info-history-v2-000134",
+      "audioref": "talking-drums.mp3#t=1822.170,1888.650"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "talking-drums.html#p-info-history-v2-000135",
+      "audioref": "talking-drums.mp3#t=1889.000,1951.960"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "talking-drums.html#p-info-history-v2-000136",
+      "audioref": "talking-drums.mp3#t=1952.310,2008.090"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "talking-drums.html#p-info-history-v2-000137",
+      "audioref": "talking-drums.mp3#t=2008.440,2017.840"
+    }
+  ]
+}

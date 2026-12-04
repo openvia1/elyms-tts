@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "book": "思考，快与慢",
+  "chapter": "ch22",
+  "title": "第三部分 过度自信与决策失误",
+  "audio": "overconfidence.mp3",
+  "duration": 2.88,
+  "guided": [
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "overconfidence.html#p-thinking-v2-001139",
+      "audioref": "overconfidence.mp3#t=0.000,2.880"
+    }
+  ]
+}

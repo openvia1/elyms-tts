@@ -1,0 +1,1165 @@
+{
+  "version": 2,
+  "book": "信息简史",
+  "chapter": "ch05",
+  "title": "第4章 将思想的力量注入齿轮机械（喔，欣喜若狂的算术家啊！）",
+  "audio": "thought-and-wheelwork.mp3",
+  "duration": 6177.83,
+  "guided": [
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000326",
+      "audioref": "thought-and-wheelwork.mp3#t=0.000,5.140"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000327",
+      "audioref": "thought-and-wheelwork.mp3#t=5.490,24.460"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000328",
+      "audioref": "thought-and-wheelwork.mp3#t=24.810,27.730"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000329",
+      "audioref": "thought-and-wheelwork.mp3#t=28.080,157.700"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000330",
+      "audioref": "thought-and-wheelwork.mp3#t=158.050,167.300"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000331",
+      "audioref": "thought-and-wheelwork.mp3#t=167.650,185.470"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000332",
+      "audioref": "thought-and-wheelwork.mp3#t=185.820,192.750"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000333",
+      "audioref": "thought-and-wheelwork.mp3#t=193.100,197.100"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000334",
+      "audioref": "thought-and-wheelwork.mp3#t=197.450,291.780"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000335",
+      "audioref": "thought-and-wheelwork.mp3#t=292.130,364.500"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000336",
+      "audioref": "thought-and-wheelwork.mp3#t=364.850,405.380"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000337",
+      "audioref": "thought-and-wheelwork.mp3#t=405.730,469.230"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000338",
+      "audioref": "thought-and-wheelwork.mp3#t=469.580,489.110"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000339",
+      "audioref": "thought-and-wheelwork.mp3#t=489.460,504.010"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000340",
+      "audioref": "thought-and-wheelwork.mp3#t=504.360,578.570"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000341",
+      "audioref": "thought-and-wheelwork.mp3#t=578.920,652.740"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000342",
+      "audioref": "thought-and-wheelwork.mp3#t=653.090,751.640"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000343",
+      "audioref": "thought-and-wheelwork.mp3#t=751.990,811.350"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000344",
+      "audioref": "thought-and-wheelwork.mp3#t=811.700,842.800"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000345",
+      "audioref": "thought-and-wheelwork.mp3#t=843.150,912.360"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000346",
+      "audioref": "thought-and-wheelwork.mp3#t=912.710,925.190"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000347",
+      "audioref": "thought-and-wheelwork.mp3#t=925.540,944.910"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000348",
+      "audioref": "thought-and-wheelwork.mp3#t=945.260,970.950"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000349",
+      "audioref": "thought-and-wheelwork.mp3#t=971.300,988.620"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000350",
+      "audioref": "thought-and-wheelwork.mp3#t=988.970,1040.600"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000351",
+      "audioref": "thought-and-wheelwork.mp3#t=1040.950,1071.420"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000352",
+      "audioref": "thought-and-wheelwork.mp3#t=1071.770,1098.030"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000353",
+      "audioref": "thought-and-wheelwork.mp3#t=1098.380,1106.700"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000354",
+      "audioref": "thought-and-wheelwork.mp3#t=1107.050,1112.370"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000355",
+      "audioref": "thought-and-wheelwork.mp3#t=1112.720,1144.100"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000356",
+      "audioref": "thought-and-wheelwork.mp3#t=1144.450,1148.490"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000357",
+      "audioref": "thought-and-wheelwork.mp3#t=1148.840,1153.440"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000358",
+      "audioref": "thought-and-wheelwork.mp3#t=1153.790,1168.110"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000359",
+      "audioref": "thought-and-wheelwork.mp3#t=1168.460,1221.800"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000360",
+      "audioref": "thought-and-wheelwork.mp3#t=1222.150,1300.220"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000361",
+      "audioref": "thought-and-wheelwork.mp3#t=1300.570,1383.140"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000362",
+      "audioref": "thought-and-wheelwork.mp3#t=1383.490,1488.720"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000363",
+      "audioref": "thought-and-wheelwork.mp3#t=1489.070,1536.910"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000364",
+      "audioref": "thought-and-wheelwork.mp3#t=1537.260,1637.800"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000365",
+      "audioref": "thought-and-wheelwork.mp3#t=1638.150,1739.650"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000366",
+      "audioref": "thought-and-wheelwork.mp3#t=1740.000,1800.200"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000367",
+      "audioref": "thought-and-wheelwork.mp3#t=1800.550,1839.860"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000368",
+      "audioref": "thought-and-wheelwork.mp3#t=1840.210,1862.520"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000369",
+      "audioref": "thought-and-wheelwork.mp3#t=1862.870,1868.590"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000370",
+      "audioref": "thought-and-wheelwork.mp3#t=1868.940,1876.900"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000371",
+      "audioref": "thought-and-wheelwork.mp3#t=1877.250,1886.410"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000372",
+      "audioref": "thought-and-wheelwork.mp3#t=1886.760,1896.530"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000373",
+      "audioref": "thought-and-wheelwork.mp3#t=1896.880,1926.470"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000374",
+      "audioref": "thought-and-wheelwork.mp3#t=1926.820,1931.060"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000375",
+      "audioref": "thought-and-wheelwork.mp3#t=1931.410,1973.650"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000376",
+      "audioref": "thought-and-wheelwork.mp3#t=1974.000,2030.010"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000377",
+      "audioref": "thought-and-wheelwork.mp3#t=2030.360,2049.900"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000378",
+      "audioref": "thought-and-wheelwork.mp3#t=2050.250,2160.110"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000379",
+      "audioref": "thought-and-wheelwork.mp3#t=2160.460,2198.260"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000380",
+      "audioref": "thought-and-wheelwork.mp3#t=2198.610,2235.710"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000381",
+      "audioref": "thought-and-wheelwork.mp3#t=2236.060,2257.350"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000382",
+      "audioref": "thought-and-wheelwork.mp3#t=2257.700,2303.940"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000383",
+      "audioref": "thought-and-wheelwork.mp3#t=2304.290,2337.100"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000384",
+      "audioref": "thought-and-wheelwork.mp3#t=2337.450,2367.360"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000385",
+      "audioref": "thought-and-wheelwork.mp3#t=2367.710,2384.470"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000386",
+      "audioref": "thought-and-wheelwork.mp3#t=2384.820,2389.420"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000387",
+      "audioref": "thought-and-wheelwork.mp3#t=2389.770,2395.570"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000388",
+      "audioref": "thought-and-wheelwork.mp3#t=2395.920,2447.490"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000389",
+      "audioref": "thought-and-wheelwork.mp3#t=2447.840,2470.010"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000390",
+      "audioref": "thought-and-wheelwork.mp3#t=2470.360,2533.520"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000391",
+      "audioref": "thought-and-wheelwork.mp3#t=2533.870,2624.900"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000392",
+      "audioref": "thought-and-wheelwork.mp3#t=2625.250,2626.911"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000392-part2",
+      "audioref": "thought-and-wheelwork.mp3#t=2626.911,2696.680"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000394",
+      "audioref": "thought-and-wheelwork.mp3#t=2697.030,2756.140"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000395",
+      "audioref": "thought-and-wheelwork.mp3#t=2756.490,2819.720"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000396",
+      "audioref": "thought-and-wheelwork.mp3#t=2820.070,2886.140"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000397",
+      "audioref": "thought-and-wheelwork.mp3#t=2886.490,2974.210"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000398",
+      "audioref": "thought-and-wheelwork.mp3#t=2974.560,3010.100"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000399",
+      "audioref": "thought-and-wheelwork.mp3#t=3010.450,3013.730"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000400",
+      "audioref": "thought-and-wheelwork.mp3#t=3014.080,3037.230"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000401",
+      "audioref": "thought-and-wheelwork.mp3#t=3037.580,3043.620"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000402",
+      "audioref": "thought-and-wheelwork.mp3#t=3043.970,3079.180"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000403",
+      "audioref": "thought-and-wheelwork.mp3#t=3079.530,3099.350"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000404",
+      "audioref": "thought-and-wheelwork.mp3#t=3099.700,3218.580"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000405",
+      "audioref": "thought-and-wheelwork.mp3#t=3218.930,3312.870"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000406",
+      "audioref": "thought-and-wheelwork.mp3#t=3313.220,3346.950"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000407",
+      "audioref": "thought-and-wheelwork.mp3#t=3347.300,3374.450"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000408",
+      "audioref": "thought-and-wheelwork.mp3#t=3374.800,3377.560"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000409",
+      "audioref": "thought-and-wheelwork.mp3#t=3377.910,3428.940"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000410",
+      "audioref": "thought-and-wheelwork.mp3#t=3429.290,3487.340"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000411",
+      "audioref": "thought-and-wheelwork.mp3#t=3487.690,3536.350"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000412",
+      "audioref": "thought-and-wheelwork.mp3#t=3536.700,3596.740"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000413",
+      "audioref": "thought-and-wheelwork.mp3#t=3597.090,3663.800"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000414",
+      "audioref": "thought-and-wheelwork.mp3#t=3664.150,3709.780"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000415",
+      "audioref": "thought-and-wheelwork.mp3#t=3710.130,3733.560"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000416",
+      "audioref": "thought-and-wheelwork.mp3#t=3733.910,3799.790"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000417",
+      "audioref": "thought-and-wheelwork.mp3#t=3800.140,3807.850"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000418",
+      "audioref": "thought-and-wheelwork.mp3#t=3808.200,3894.230"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000419",
+      "audioref": "thought-and-wheelwork.mp3#t=3894.580,3942.700"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000420",
+      "audioref": "thought-and-wheelwork.mp3#t=3943.050,3975.560"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000421",
+      "audioref": "thought-and-wheelwork.mp3#t=3975.910,3994.690"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000422",
+      "audioref": "thought-and-wheelwork.mp3#t=3995.040,4005.940"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000423",
+      "audioref": "thought-and-wheelwork.mp3#t=4006.290,4067.420"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000424",
+      "audioref": "thought-and-wheelwork.mp3#t=4067.770,4086.020"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000425",
+      "audioref": "thought-and-wheelwork.mp3#t=4086.370,4104.450"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000426",
+      "audioref": "thought-and-wheelwork.mp3#t=4104.800,4185.020"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000427",
+      "audioref": "thought-and-wheelwork.mp3#t=4185.370,4219.650"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000428",
+      "audioref": "thought-and-wheelwork.mp3#t=4220.000,4263.320"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000429",
+      "audioref": "thought-and-wheelwork.mp3#t=4263.670,4290.430"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000430",
+      "audioref": "thought-and-wheelwork.mp3#t=4290.780,4347.510"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000431",
+      "audioref": "thought-and-wheelwork.mp3#t=4347.860,4377.850"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000432",
+      "audioref": "thought-and-wheelwork.mp3#t=4378.200,4397.920"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000433",
+      "audioref": "thought-and-wheelwork.mp3#t=4398.270,4410.990"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000434",
+      "audioref": "thought-and-wheelwork.mp3#t=4411.340,4454.150"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000435",
+      "audioref": "thought-and-wheelwork.mp3#t=4454.500,4468.340"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000436",
+      "audioref": "thought-and-wheelwork.mp3#t=4468.690,4494.600"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000437",
+      "audioref": "thought-and-wheelwork.mp3#t=4494.950,4513.560"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000438",
+      "audioref": "thought-and-wheelwork.mp3#t=4513.910,4528.710"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000439",
+      "audioref": "thought-and-wheelwork.mp3#t=4529.060,4530.978"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000439-part2",
+      "audioref": "thought-and-wheelwork.mp3#t=4530.978,4549.950"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000441",
+      "audioref": "thought-and-wheelwork.mp3#t=4550.300,4552.860"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000442",
+      "audioref": "thought-and-wheelwork.mp3#t=4553.210,4573.650"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000443",
+      "audioref": "thought-and-wheelwork.mp3#t=4574.000,4603.640"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000445",
+      "audioref": "thought-and-wheelwork.mp3#t=4603.990,4676.690"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000446",
+      "audioref": "thought-and-wheelwork.mp3#t=4677.040,4731.220"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000447",
+      "audioref": "thought-and-wheelwork.mp3#t=4731.570,4739.440"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000448",
+      "audioref": "thought-and-wheelwork.mp3#t=4739.790,4807.140"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000449",
+      "audioref": "thought-and-wheelwork.mp3#t=4807.490,4822.120"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000450",
+      "audioref": "thought-and-wheelwork.mp3#t=4822.470,4887.280"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000451",
+      "audioref": "thought-and-wheelwork.mp3#t=4887.630,4924.250"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000452",
+      "audioref": "thought-and-wheelwork.mp3#t=4924.600,4949.420"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000453",
+      "audioref": "thought-and-wheelwork.mp3#t=4949.770,4987.630"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000454",
+      "audioref": "thought-and-wheelwork.mp3#t=4987.980,5004.600"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000455",
+      "audioref": "thought-and-wheelwork.mp3#t=5004.950,5029.840"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000456",
+      "audioref": "thought-and-wheelwork.mp3#t=5030.190,5037.780"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000457",
+      "audioref": "thought-and-wheelwork.mp3#t=5038.130,5056.040"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000458",
+      "audioref": "thought-and-wheelwork.mp3#t=5056.390,5092.260"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000459",
+      "audioref": "thought-and-wheelwork.mp3#t=5092.610,5095.490"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000460",
+      "audioref": "thought-and-wheelwork.mp3#t=5095.840,5098.880"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000461",
+      "audioref": "thought-and-wheelwork.mp3#t=5099.230,5102.270"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000462",
+      "audioref": "thought-and-wheelwork.mp3#t=5102.620,5110.140"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000463",
+      "audioref": "thought-and-wheelwork.mp3#t=5110.490,5164.060"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000464",
+      "audioref": "thought-and-wheelwork.mp3#t=5164.410,5244.130"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000465",
+      "audioref": "thought-and-wheelwork.mp3#t=5244.480,5253.450"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000466",
+      "audioref": "thought-and-wheelwork.mp3#t=5253.800,5267.720"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000467",
+      "audioref": "thought-and-wheelwork.mp3#t=5268.070,5293.010"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000468",
+      "audioref": "thought-and-wheelwork.mp3#t=5293.360,5306.890"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000469",
+      "audioref": "thought-and-wheelwork.mp3#t=5307.240,5335.210"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000470",
+      "audioref": "thought-and-wheelwork.mp3#t=5335.560,5386.520"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000471",
+      "audioref": "thought-and-wheelwork.mp3#t=5386.870,5427.570"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000472",
+      "audioref": "thought-and-wheelwork.mp3#t=5427.920,5460.270"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000473",
+      "audioref": "thought-and-wheelwork.mp3#t=5460.620,5478.010"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000474",
+      "audioref": "thought-and-wheelwork.mp3#t=5478.360,5519.140"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000475",
+      "audioref": "thought-and-wheelwork.mp3#t=5519.490,5528.850"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000476",
+      "audioref": "thought-and-wheelwork.mp3#t=5529.200,5549.230"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000477",
+      "audioref": "thought-and-wheelwork.mp3#t=5549.580,5573.120"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000478",
+      "audioref": "thought-and-wheelwork.mp3#t=5573.470,5619.450"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000479",
+      "audioref": "thought-and-wheelwork.mp3#t=5619.800,5644.860"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000480",
+      "audioref": "thought-and-wheelwork.mp3#t=5645.210,5736.180"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000481",
+      "audioref": "thought-and-wheelwork.mp3#t=5736.530,5804.240"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000482",
+      "audioref": "thought-and-wheelwork.mp3#t=5804.590,5824.120"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000483",
+      "audioref": "thought-and-wheelwork.mp3#t=5824.470,5854.010"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000484",
+      "audioref": "thought-and-wheelwork.mp3#t=5854.360,5887.360"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000485",
+      "audioref": "thought-and-wheelwork.mp3#t=5887.710,5939.380"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000486",
+      "audioref": "thought-and-wheelwork.mp3#t=5939.730,5964.210"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000487",
+      "audioref": "thought-and-wheelwork.mp3#t=5964.560,5979.290"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000488",
+      "audioref": "thought-and-wheelwork.mp3#t=5979.640,5989.890"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000489",
+      "audioref": "thought-and-wheelwork.mp3#t=5990.240,6025.470"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000490",
+      "audioref": "thought-and-wheelwork.mp3#t=6025.820,6070.440"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "thought-and-wheelwork.html#p-info-history-v2-000491",
+      "audioref": "thought-and-wheelwork.mp3#t=6070.790,6177.480"
+    }
+  ]
+}

@@ -1,0 +1,458 @@
+{
+  "version": 2,
+  "book": "思考，快与慢",
+  "chapter": "ch38",
+  "title": "第33章 评估结果的逆转",
+  "audio": "reversals.mp3",
+  "duration": 1297.73,
+  "guided": [
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "reversals.html#p-thinking-v2-001916",
+      "audioref": "reversals.mp3#t=0.000,2.800"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "reversals.html#p-thinking-v2-001917",
+      "audioref": "reversals.mp3#t=3.150,17.620"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "reversals.html#p-thinking-v2-001918",
+      "audioref": "reversals.mp3#t=17.970,25.180"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "reversals.html#p-thinking-v2-001919",
+      "audioref": "reversals.mp3#t=25.530,28.770"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "reversals.html#p-thinking-v2-001920",
+      "audioref": "reversals.mp3#t=29.120,39.380"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "reversals.html#p-thinking-v2-001921",
+      "audioref": "reversals.mp3#t=39.730,43.490"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "reversals.html#p-thinking-v2-001922",
+      "audioref": "reversals.mp3#t=43.840,58.900"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "reversals.html#p-thinking-v2-001923",
+      "audioref": "reversals.mp3#t=59.250,87.830"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "reversals.html#p-thinking-v2-001924",
+      "audioref": "reversals.mp3#t=88.180,138.320"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "reversals.html#p-thinking-v2-001925",
+      "audioref": "reversals.mp3#t=138.670,181.510"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "reversals.html#p-thinking-v2-001926",
+      "audioref": "reversals.mp3#t=181.860,197.690"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "reversals.html#p-thinking-v2-001927",
+      "audioref": "reversals.mp3#t=198.040,200.960"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "reversals.html#p-thinking-v2-001928",
+      "audioref": "reversals.mp3#t=201.310,224.460"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "reversals.html#p-thinking-v2-001929",
+      "audioref": "reversals.mp3#t=224.810,229.610"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "reversals.html#p-thinking-v2-001930",
+      "audioref": "reversals.mp3#t=229.960,238.400"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "reversals.html#p-thinking-v2-001931",
+      "audioref": "reversals.mp3#t=238.750,246.070"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "reversals.html#p-thinking-v2-001932",
+      "audioref": "reversals.mp3#t=246.420,257.940"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "reversals.html#p-thinking-v2-001933",
+      "audioref": "reversals.mp3#t=258.290,344.740"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "reversals.html#p-thinking-v2-001934",
+      "audioref": "reversals.mp3#t=345.090,384.690"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "reversals.html#p-thinking-v2-001935",
+      "audioref": "reversals.mp3#t=385.040,426.190"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "reversals.html#p-thinking-v2-001936",
+      "audioref": "reversals.mp3#t=426.540,453.640"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "reversals.html#p-thinking-v2-001937",
+      "audioref": "reversals.mp3#t=453.990,490.710"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "reversals.html#p-thinking-v2-001938",
+      "audioref": "reversals.mp3#t=491.060,530.210"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "reversals.html#p-thinking-v2-001939",
+      "audioref": "reversals.mp3#t=530.560,533.120"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "reversals.html#p-thinking-v2-001940",
+      "audioref": "reversals.mp3#t=533.470,568.390"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "reversals.html#p-thinking-v2-001941",
+      "audioref": "reversals.mp3#t=568.740,571.260"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "reversals.html#p-thinking-v2-001942",
+      "audioref": "reversals.mp3#t=571.610,574.490"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "reversals.html#p-thinking-v2-001943",
+      "audioref": "reversals.mp3#t=574.840,578.390"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "reversals.html#p-thinking-v2-001944",
+      "audioref": "reversals.mp3#t=578.740,606.440"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "reversals.html#p-thinking-v2-001945",
+      "audioref": "reversals.mp3#t=606.790,632.040"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "reversals.html#p-thinking-v2-001946",
+      "audioref": "reversals.mp3#t=632.390,633.950"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "reversals.html#p-thinking-v2-001947",
+      "audioref": "reversals.mp3#t=634.300,636.420"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "reversals.html#p-thinking-v2-001948",
+      "audioref": "reversals.mp3#t=636.770,638.850"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "reversals.html#p-thinking-v2-001949",
+      "audioref": "reversals.mp3#t=639.200,672.620"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "reversals.html#p-thinking-v2-001950",
+      "audioref": "reversals.mp3#t=672.970,692.430"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "reversals.html#p-thinking-v2-001951",
+      "audioref": "reversals.mp3#t=692.780,699.340"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "reversals.html#p-thinking-v2-001952",
+      "audioref": "reversals.mp3#t=699.690,711.390"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "reversals.html#p-thinking-v2-001953",
+      "audioref": "reversals.mp3#t=711.740,739.380"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "reversals.html#p-thinking-v2-001954",
+      "audioref": "reversals.mp3#t=739.730,755.410"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "reversals.html#p-thinking-v2-001955",
+      "audioref": "reversals.mp3#t=755.760,809.150"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "reversals.html#p-thinking-v2-001956",
+      "audioref": "reversals.mp3#t=809.500,812.940"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "reversals.html#p-thinking-v2-001957",
+      "audioref": "reversals.mp3#t=813.290,826.530"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "reversals.html#p-thinking-v2-001958",
+      "audioref": "reversals.mp3#t=826.880,863.390"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "reversals.html#p-thinking-v2-001959",
+      "audioref": "reversals.mp3#t=863.740,937.570"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "reversals.html#p-thinking-v2-001960",
+      "audioref": "reversals.mp3#t=937.920,947.520"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "reversals.html#p-thinking-v2-001961",
+      "audioref": "reversals.mp3#t=947.870,951.070"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "reversals.html#p-thinking-v2-001962",
+      "audioref": "reversals.mp3#t=951.420,957.460"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "reversals.html#p-thinking-v2-001963",
+      "audioref": "reversals.mp3#t=957.810,961.910"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "reversals.html#p-thinking-v2-001964",
+      "audioref": "reversals.mp3#t=962.260,968.330"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "reversals.html#p-thinking-v2-001965",
+      "audioref": "reversals.mp3#t=968.680,995.270"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "reversals.html#p-thinking-v2-001966",
+      "audioref": "reversals.mp3#t=995.620,998.340"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "reversals.html#p-thinking-v2-001967",
+      "audioref": "reversals.mp3#t=998.690,1013.820"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "reversals.html#p-thinking-v2-001968",
+      "audioref": "reversals.mp3#t=1014.170,1041.010"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "reversals.html#p-thinking-v2-001969",
+      "audioref": "reversals.mp3#t=1041.360,1053.370"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "reversals.html#p-thinking-v2-001970",
+      "audioref": "reversals.mp3#t=1053.720,1059.790"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "reversals.html#p-thinking-v2-001971",
+      "audioref": "reversals.mp3#t=1060.140,1082.140"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "reversals.html#p-thinking-v2-001972",
+      "audioref": "reversals.mp3#t=1082.490,1130.370"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "reversals.html#p-thinking-v2-001973",
+      "audioref": "reversals.mp3#t=1130.720,1184.910"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "reversals.html#p-thinking-v2-001974",
+      "audioref": "reversals.mp3#t=1185.260,1264.790"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "reversals.html#p-thinking-v2-001975",
+      "audioref": "reversals.mp3#t=1265.140,1266.041"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "reversals.html#p-thinking-v2-001975-part2",
+      "audioref": "reversals.mp3#t=1266.041,1275.950"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "reversals.html#p-thinking-v2-001977",
+      "audioref": "reversals.mp3#t=1276.300,1286.770"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "reversals.html#p-thinking-v2-001978",
+      "audioref": "reversals.mp3#t=1287.120,1292.570"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "reversals.html#p-thinking-v2-001979",
+      "audioref": "reversals.mp3#t=1292.920,1297.730"
+    }
+  ]
+}

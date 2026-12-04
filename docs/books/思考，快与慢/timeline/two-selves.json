@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "book": "思考，快与慢",
+  "chapter": "ch40",
+  "title": "第五部分 两个自我",
+  "audio": "two-selves.mp3",
+  "duration": 1.88,
+  "guided": [
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "two-selves.html#p-thinking-v2-002054",
+      "audioref": "two-selves.mp3#t=0.000,1.880"
+    }
+  ]
+}

@@ -1,0 +1,353 @@
+{
+  "version": 2,
+  "book": "思考，快与慢",
+  "chapter": "ch26",
+  "title": "第22章 什么时候可以相信专家的直觉？",
+  "audio": "expert-intuition.mp3",
+  "duration": 1584.0,
+  "guided": [
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "expert-intuition.html#p-thinking-v2-001285",
+      "audioref": "expert-intuition.mp3#t=0.000,3.640"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "expert-intuition.html#p-thinking-v2-001286",
+      "audioref": "expert-intuition.mp3#t=3.990,76.830"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "expert-intuition.html#p-thinking-v2-001287",
+      "audioref": "expert-intuition.mp3#t=77.180,123.220"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "expert-intuition.html#p-thinking-v2-001288",
+      "audioref": "expert-intuition.mp3#t=123.570,163.890"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "expert-intuition.html#p-thinking-v2-001289",
+      "audioref": "expert-intuition.mp3#t=164.240,210.810"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "expert-intuition.html#p-thinking-v2-001290",
+      "audioref": "expert-intuition.mp3#t=211.160,213.640"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "expert-intuition.html#p-thinking-v2-001291",
+      "audioref": "expert-intuition.mp3#t=213.990,275.080"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "expert-intuition.html#p-thinking-v2-001292",
+      "audioref": "expert-intuition.mp3#t=275.430,320.110"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "expert-intuition.html#p-thinking-v2-001293",
+      "audioref": "expert-intuition.mp3#t=320.460,352.040"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "expert-intuition.html#p-thinking-v2-001294",
+      "audioref": "expert-intuition.mp3#t=352.390,408.770"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "expert-intuition.html#p-thinking-v2-001295",
+      "audioref": "expert-intuition.mp3#t=409.120,475.660"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "expert-intuition.html#p-thinking-v2-001296",
+      "audioref": "expert-intuition.mp3#t=476.010,508.420"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "expert-intuition.html#p-thinking-v2-001297",
+      "audioref": "expert-intuition.mp3#t=508.770,510.770"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "expert-intuition.html#p-thinking-v2-001298",
+      "audioref": "expert-intuition.mp3#t=511.120,566.380"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "expert-intuition.html#p-thinking-v2-001299",
+      "audioref": "expert-intuition.mp3#t=566.730,608.720"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "expert-intuition.html#p-thinking-v2-001300",
+      "audioref": "expert-intuition.mp3#t=609.070,641.610"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "expert-intuition.html#p-thinking-v2-001301",
+      "audioref": "expert-intuition.mp3#t=641.960,690.790"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "expert-intuition.html#p-thinking-v2-001302",
+      "audioref": "expert-intuition.mp3#t=691.140,719.060"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "expert-intuition.html#p-thinking-v2-001303",
+      "audioref": "expert-intuition.mp3#t=719.410,730.780"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "expert-intuition.html#p-thinking-v2-001304",
+      "audioref": "expert-intuition.mp3#t=731.130,737.090"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "expert-intuition.html#p-thinking-v2-001305",
+      "audioref": "expert-intuition.mp3#t=737.440,742.840"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "expert-intuition.html#p-thinking-v2-001306",
+      "audioref": "expert-intuition.mp3#t=743.190,772.360"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "expert-intuition.html#p-thinking-v2-001307",
+      "audioref": "expert-intuition.mp3#t=772.710,775.910"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "expert-intuition.html#p-thinking-v2-001308",
+      "audioref": "expert-intuition.mp3#t=776.260,789.240"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "expert-intuition.html#p-thinking-v2-001309",
+      "audioref": "expert-intuition.mp3#t=789.590,835.780"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "expert-intuition.html#p-thinking-v2-001310",
+      "audioref": "expert-intuition.mp3#t=836.130,892.250"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "expert-intuition.html#p-thinking-v2-001311",
+      "audioref": "expert-intuition.mp3#t=892.600,908.850"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "expert-intuition.html#p-thinking-v2-001312",
+      "audioref": "expert-intuition.mp3#t=909.200,912.680"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "expert-intuition.html#p-thinking-v2-001313",
+      "audioref": "expert-intuition.mp3#t=913.030,916.350"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "expert-intuition.html#p-thinking-v2-001314",
+      "audioref": "expert-intuition.mp3#t=916.700,959.240"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "expert-intuition.html#p-thinking-v2-001315",
+      "audioref": "expert-intuition.mp3#t=959.590,1001.710"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "expert-intuition.html#p-thinking-v2-001316",
+      "audioref": "expert-intuition.mp3#t=1002.060,1066.230"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "expert-intuition.html#p-thinking-v2-001317",
+      "audioref": "expert-intuition.mp3#t=1066.580,1102.080"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "expert-intuition.html#p-thinking-v2-001318",
+      "audioref": "expert-intuition.mp3#t=1102.430,1165.640"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "expert-intuition.html#p-thinking-v2-001319",
+      "audioref": "expert-intuition.mp3#t=1165.990,1229.550"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "expert-intuition.html#p-thinking-v2-001320",
+      "audioref": "expert-intuition.mp3#t=1229.900,1255.680"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "expert-intuition.html#p-thinking-v2-001321",
+      "audioref": "expert-intuition.mp3#t=1256.030,1313.160"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "expert-intuition.html#p-thinking-v2-001322",
+      "audioref": "expert-intuition.mp3#t=1313.510,1315.030"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "expert-intuition.html#p-thinking-v2-001323",
+      "audioref": "expert-intuition.mp3#t=1315.380,1356.210"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "expert-intuition.html#p-thinking-v2-001324",
+      "audioref": "expert-intuition.mp3#t=1356.560,1387.280"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "expert-intuition.html#p-thinking-v2-001325",
+      "audioref": "expert-intuition.mp3#t=1387.630,1442.880"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "expert-intuition.html#p-thinking-v2-001326",
+      "audioref": "expert-intuition.mp3#t=1443.230,1472.020"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "expert-intuition.html#p-thinking-v2-001327",
+      "audioref": "expert-intuition.mp3#t=1472.370,1495.570"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "expert-intuition.html#p-thinking-v2-001328",
+      "audioref": "expert-intuition.mp3#t=1495.920,1558.440"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "expert-intuition.html#p-thinking-v2-001329",
+      "audioref": "expert-intuition.mp3#t=1558.790,1560.900"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "expert-intuition.html#p-thinking-v2-001330",
+      "audioref": "expert-intuition.mp3#t=1561.250,1565.550"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "expert-intuition.html#p-thinking-v2-001331",
+      "audioref": "expert-intuition.mp3#t=1565.900,1572.580"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "expert-intuition.html#p-thinking-v2-001332",
+      "audioref": "expert-intuition.mp3#t=1572.930,1578.430"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "expert-intuition.html#p-thinking-v2-001333",
+      "audioref": "expert-intuition.mp3#t=1578.780,1584.000"
+    }
+  ]
+}

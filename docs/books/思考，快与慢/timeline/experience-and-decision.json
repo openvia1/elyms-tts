@@ -1,0 +1,290 @@
+{
+  "version": 2,
+  "book": "思考，快与慢",
+  "chapter": "ch41",
+  "title": "第35章 体验效用与决策效用的不一致",
+  "audio": "experience-and-decision.mp3",
+  "duration": 1185.83,
+  "guided": [
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "experience-and-decision.html#p-thinking-v2-002055",
+      "audioref": "experience-and-decision.mp3#t=0.000,3.840"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "experience-and-decision.html#p-thinking-v2-002056",
+      "audioref": "experience-and-decision.mp3#t=4.190,40.630"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "experience-and-decision.html#p-thinking-v2-002057",
+      "audioref": "experience-and-decision.mp3#t=40.980,90.830"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "experience-and-decision.html#p-thinking-v2-002058",
+      "audioref": "experience-and-decision.mp3#t=91.180,92.900"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "experience-and-decision.html#p-thinking-v2-002059",
+      "audioref": "experience-and-decision.mp3#t=93.250,117.380"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "experience-and-decision.html#p-thinking-v2-002060",
+      "audioref": "experience-and-decision.mp3#t=117.730,120.200"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "experience-and-decision.html#p-thinking-v2-002061",
+      "audioref": "experience-and-decision.mp3#t=120.550,197.550"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "experience-and-decision.html#p-thinking-v2-002062",
+      "audioref": "experience-and-decision.mp3#t=197.900,223.350"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "experience-and-decision.html#p-thinking-v2-002063",
+      "audioref": "experience-and-decision.mp3#t=223.700,260.810"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "experience-and-decision.html#p-thinking-v2-002064",
+      "audioref": "experience-and-decision.mp3#t=261.160,322.180"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "experience-and-decision.html#p-thinking-v2-002065",
+      "audioref": "experience-and-decision.mp3#t=322.530,323.201"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "experience-and-decision.html#p-thinking-v2-002065-part2",
+      "audioref": "experience-and-decision.mp3#t=323.201,357.650"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "experience-and-decision.html#p-thinking-v2-002067",
+      "audioref": "experience-and-decision.mp3#t=358.000,380.370"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "experience-and-decision.html#p-thinking-v2-002068",
+      "audioref": "experience-and-decision.mp3#t=380.720,389.320"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "experience-and-decision.html#p-thinking-v2-002069",
+      "audioref": "experience-and-decision.mp3#t=389.670,395.830"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "experience-and-decision.html#p-thinking-v2-002070",
+      "audioref": "experience-and-decision.mp3#t=396.180,429.830"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "experience-and-decision.html#p-thinking-v2-002071",
+      "audioref": "experience-and-decision.mp3#t=430.180,483.160"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "experience-and-decision.html#p-thinking-v2-002072",
+      "audioref": "experience-and-decision.mp3#t=483.510,504.480"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "experience-and-decision.html#p-thinking-v2-002073",
+      "audioref": "experience-and-decision.mp3#t=504.830,515.330"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "experience-and-decision.html#p-thinking-v2-002074",
+      "audioref": "experience-and-decision.mp3#t=515.680,548.510"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "experience-and-decision.html#p-thinking-v2-002075",
+      "audioref": "experience-and-decision.mp3#t=548.860,590.470"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "experience-and-decision.html#p-thinking-v2-002076",
+      "audioref": "experience-and-decision.mp3#t=590.820,621.080"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "experience-and-decision.html#p-thinking-v2-002077",
+      "audioref": "experience-and-decision.mp3#t=621.430,624.310"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "experience-and-decision.html#p-thinking-v2-002078",
+      "audioref": "experience-and-decision.mp3#t=624.660,669.540"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "experience-and-decision.html#p-thinking-v2-002079",
+      "audioref": "experience-and-decision.mp3#t=669.890,672.770"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "experience-and-decision.html#p-thinking-v2-002080",
+      "audioref": "experience-and-decision.mp3#t=673.120,687.920"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "experience-and-decision.html#p-thinking-v2-002081",
+      "audioref": "experience-and-decision.mp3#t=688.270,707.920"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "experience-and-decision.html#p-thinking-v2-002082",
+      "audioref": "experience-and-decision.mp3#t=708.270,742.390"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "experience-and-decision.html#p-thinking-v2-002083",
+      "audioref": "experience-and-decision.mp3#t=742.740,789.920"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "experience-and-decision.html#p-thinking-v2-002084",
+      "audioref": "experience-and-decision.mp3#t=790.270,844.910"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "experience-and-decision.html#p-thinking-v2-002085",
+      "audioref": "experience-and-decision.mp3#t=845.260,912.070"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "experience-and-decision.html#p-thinking-v2-002086",
+      "audioref": "experience-and-decision.mp3#t=912.420,958.480"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "experience-and-decision.html#p-thinking-v2-002087",
+      "audioref": "experience-and-decision.mp3#t=958.830,999.010"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "experience-and-decision.html#p-thinking-v2-002088",
+      "audioref": "experience-and-decision.mp3#t=999.360,1000.920"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "experience-and-decision.html#p-thinking-v2-002089",
+      "audioref": "experience-and-decision.mp3#t=1001.270,1075.760"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "experience-and-decision.html#p-thinking-v2-002090",
+      "audioref": "experience-and-decision.mp3#t=1076.110,1138.000"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "experience-and-decision.html#p-thinking-v2-002091",
+      "audioref": "experience-and-decision.mp3#t=1138.350,1140.470"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "experience-and-decision.html#p-thinking-v2-002092",
+      "audioref": "experience-and-decision.mp3#t=1140.820,1154.520"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "experience-and-decision.html#p-thinking-v2-002093",
+      "audioref": "experience-and-decision.mp3#t=1154.870,1166.280"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "experience-and-decision.html#p-thinking-v2-002094",
+      "audioref": "experience-and-decision.mp3#t=1166.630,1185.830"
+    }
+  ]
+}

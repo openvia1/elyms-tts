@@ -1,0 +1,388 @@
+{
+  "version": 2,
+  "book": "信息简史",
+  "chapter": "ch16",
+  "title": "第15章 每天都有新消息（或者诸如此类）",
+  "audio": "new-news-every-day.mp3",
+  "duration": 2062.67,
+  "guided": [
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-news-every-day.html#p-info-history-v2-001528",
+      "audioref": "new-news-every-day.mp3#t=0.000,13.190"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-news-every-day.html#p-info-history-v2-001529",
+      "audioref": "new-news-every-day.mp3#t=13.540,16.340"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-news-every-day.html#p-info-history-v2-001530",
+      "audioref": "new-news-every-day.mp3#t=16.690,88.290"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-news-every-day.html#p-info-history-v2-001531",
+      "audioref": "new-news-every-day.mp3#t=88.640,97.050"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-news-every-day.html#p-info-history-v2-001532",
+      "audioref": "new-news-every-day.mp3#t=97.400,129.650"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-news-every-day.html#p-info-history-v2-001533",
+      "audioref": "new-news-every-day.mp3#t=130.000,224.690"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-news-every-day.html#p-info-history-v2-001534",
+      "audioref": "new-news-every-day.mp3#t=225.040,306.700"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-news-every-day.html#p-info-history-v2-001535",
+      "audioref": "new-news-every-day.mp3#t=307.050,385.940"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-news-every-day.html#p-info-history-v2-001536",
+      "audioref": "new-news-every-day.mp3#t=386.290,437.020"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-news-every-day.html#p-info-history-v2-001537",
+      "audioref": "new-news-every-day.mp3#t=437.370,454.640"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-news-every-day.html#p-info-history-v2-001538",
+      "audioref": "new-news-every-day.mp3#t=454.990,463.160"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-news-every-day.html#p-info-history-v2-001539",
+      "audioref": "new-news-every-day.mp3#t=463.510,505.640"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-news-every-day.html#p-info-history-v2-001540",
+      "audioref": "new-news-every-day.mp3#t=505.990,627.950"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-news-every-day.html#p-info-history-v2-001541",
+      "audioref": "new-news-every-day.mp3#t=628.300,674.790"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-news-every-day.html#p-info-history-v2-001542",
+      "audioref": "new-news-every-day.mp3#t=675.140,702.280"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-news-every-day.html#p-info-history-v2-001543",
+      "audioref": "new-news-every-day.mp3#t=702.630,706.270"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-news-every-day.html#p-info-history-v2-001544",
+      "audioref": "new-news-every-day.mp3#t=706.620,709.550"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-news-every-day.html#p-info-history-v2-001545",
+      "audioref": "new-news-every-day.mp3#t=709.900,713.460"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-news-every-day.html#p-info-history-v2-001546",
+      "audioref": "new-news-every-day.mp3#t=713.810,717.050"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-news-every-day.html#p-info-history-v2-001547",
+      "audioref": "new-news-every-day.mp3#t=717.400,720.560"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-news-every-day.html#p-info-history-v2-001548",
+      "audioref": "new-news-every-day.mp3#t=720.910,724.560"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-news-every-day.html#p-info-history-v2-001549",
+      "audioref": "new-news-every-day.mp3#t=724.910,741.350"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-news-every-day.html#p-info-history-v2-001550",
+      "audioref": "new-news-every-day.mp3#t=741.700,799.070"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-news-every-day.html#p-info-history-v2-001551",
+      "audioref": "new-news-every-day.mp3#t=799.420,892.280"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-news-every-day.html#p-info-history-v2-001552",
+      "audioref": "new-news-every-day.mp3#t=892.630,937.310"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-news-every-day.html#p-info-history-v2-001553",
+      "audioref": "new-news-every-day.mp3#t=937.660,983.000"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-news-every-day.html#p-info-history-v2-001554",
+      "audioref": "new-news-every-day.mp3#t=983.350,1001.050"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-news-every-day.html#p-info-history-v2-001555",
+      "audioref": "new-news-every-day.mp3#t=1001.400,1012.180"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-news-every-day.html#p-info-history-v2-001556",
+      "audioref": "new-news-every-day.mp3#t=1012.530,1023.670"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-news-every-day.html#p-info-history-v2-001557",
+      "audioref": "new-news-every-day.mp3#t=1024.020,1041.370"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-news-every-day.html#p-info-history-v2-001558",
+      "audioref": "new-news-every-day.mp3#t=1041.720,1087.410"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-news-every-day.html#p-info-history-v2-001559",
+      "audioref": "new-news-every-day.mp3#t=1087.760,1118.410"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-news-every-day.html#p-info-history-v2-001560",
+      "audioref": "new-news-every-day.mp3#t=1118.760,1131.710"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-news-every-day.html#p-info-history-v2-001561",
+      "audioref": "new-news-every-day.mp3#t=1132.060,1133.680"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-news-every-day.html#p-info-history-v2-001561-part2",
+      "audioref": "new-news-every-day.mp3#t=1133.680,1135.300"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-news-every-day.html#p-info-history-v2-001563",
+      "audioref": "new-news-every-day.mp3#t=1135.650,1137.650"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-news-every-day.html#p-info-history-v2-001563-part2",
+      "audioref": "new-news-every-day.mp3#t=1137.650,1139.250"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-news-every-day.html#p-info-history-v2-001565",
+      "audioref": "new-news-every-day.mp3#t=1139.600,1141.406"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-news-every-day.html#p-info-history-v2-001565-part2",
+      "audioref": "new-news-every-day.mp3#t=1141.406,1171.890"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-news-every-day.html#p-info-history-v2-001567",
+      "audioref": "new-news-every-day.mp3#t=1172.240,1254.500"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-news-every-day.html#p-info-history-v2-001568",
+      "audioref": "new-news-every-day.mp3#t=1254.850,1292.630"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-news-every-day.html#p-info-history-v2-001569",
+      "audioref": "new-news-every-day.mp3#t=1292.980,1369.720"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-news-every-day.html#p-info-history-v2-001570",
+      "audioref": "new-news-every-day.mp3#t=1370.070,1402.840"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-news-every-day.html#p-info-history-v2-001571",
+      "audioref": "new-news-every-day.mp3#t=1403.190,1486.480"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-news-every-day.html#p-info-history-v2-001572",
+      "audioref": "new-news-every-day.mp3#t=1486.830,1549.290"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-news-every-day.html#p-info-history-v2-001573",
+      "audioref": "new-news-every-day.mp3#t=1549.640,1554.360"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-news-every-day.html#p-info-history-v2-001574",
+      "audioref": "new-news-every-day.mp3#t=1554.710,1557.760"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-news-every-day.html#p-info-history-v2-001575",
+      "audioref": "new-news-every-day.mp3#t=1558.110,1569.540"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-news-every-day.html#p-info-history-v2-001576",
+      "audioref": "new-news-every-day.mp3#t=1569.890,1682.920"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-news-every-day.html#p-info-history-v2-001577",
+      "audioref": "new-news-every-day.mp3#t=1683.270,1755.160"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-news-every-day.html#p-info-history-v2-001578",
+      "audioref": "new-news-every-day.mp3#t=1755.510,1827.750"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-news-every-day.html#p-info-history-v2-001579",
+      "audioref": "new-news-every-day.mp3#t=1828.100,1863.530"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-news-every-day.html#p-info-history-v2-001580",
+      "audioref": "new-news-every-day.mp3#t=1863.880,1993.820"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-news-every-day.html#p-info-history-v2-001581",
+      "audioref": "new-news-every-day.mp3#t=1994.170,2062.320"
+    }
+  ]
+}

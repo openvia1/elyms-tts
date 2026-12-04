@@ -1,0 +1,304 @@
+{
+  "version": 2,
+  "book": "思考，快与慢",
+  "chapter": "ch23",
+  "title": "第19章 “知道”的错觉",
+  "audio": "illusion-of-understanding.mp3",
+  "duration": 1554.5,
+  "guided": [
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "illusion-of-understanding.html#p-thinking-v2-001140",
+      "audioref": "illusion-of-understanding.mp3#t=0.000,2.720"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "illusion-of-understanding.html#p-thinking-v2-001141",
+      "audioref": "illusion-of-understanding.mp3#t=3.070,59.440"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "illusion-of-understanding.html#p-thinking-v2-001142",
+      "audioref": "illusion-of-understanding.mp3#t=59.790,129.560"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "illusion-of-understanding.html#p-thinking-v2-001143",
+      "audioref": "illusion-of-understanding.mp3#t=129.910,175.250"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "illusion-of-understanding.html#p-thinking-v2-001144",
+      "audioref": "illusion-of-understanding.mp3#t=175.600,201.310"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "illusion-of-understanding.html#p-thinking-v2-001145",
+      "audioref": "illusion-of-understanding.mp3#t=201.660,279.000"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "illusion-of-understanding.html#p-thinking-v2-001146",
+      "audioref": "illusion-of-understanding.mp3#t=279.350,336.200"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "illusion-of-understanding.html#p-thinking-v2-001147",
+      "audioref": "illusion-of-understanding.mp3#t=336.550,371.260"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "illusion-of-understanding.html#p-thinking-v2-001148",
+      "audioref": "illusion-of-understanding.mp3#t=371.610,455.940"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "illusion-of-understanding.html#p-thinking-v2-001149",
+      "audioref": "illusion-of-understanding.mp3#t=456.290,492.730"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "illusion-of-understanding.html#p-thinking-v2-001150",
+      "audioref": "illusion-of-understanding.mp3#t=493.080,494.960"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "illusion-of-understanding.html#p-thinking-v2-001151",
+      "audioref": "illusion-of-understanding.mp3#t=495.310,531.820"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "illusion-of-understanding.html#p-thinking-v2-001152",
+      "audioref": "illusion-of-understanding.mp3#t=532.170,549.060"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "illusion-of-understanding.html#p-thinking-v2-001153",
+      "audioref": "illusion-of-understanding.mp3#t=549.410,596.940"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "illusion-of-understanding.html#p-thinking-v2-001154",
+      "audioref": "illusion-of-understanding.mp3#t=597.290,643.140"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "illusion-of-understanding.html#p-thinking-v2-001155",
+      "audioref": "illusion-of-understanding.mp3#t=643.490,687.600"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "illusion-of-understanding.html#p-thinking-v2-001156",
+      "audioref": "illusion-of-understanding.mp3#t=687.950,725.480"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "illusion-of-understanding.html#p-thinking-v2-001157",
+      "audioref": "illusion-of-understanding.mp3#t=725.830,819.690"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "illusion-of-understanding.html#p-thinking-v2-001158",
+      "audioref": "illusion-of-understanding.mp3#t=820.040,880.060"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "illusion-of-understanding.html#p-thinking-v2-001159",
+      "audioref": "illusion-of-understanding.mp3#t=880.410,918.190"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "illusion-of-understanding.html#p-thinking-v2-001160",
+      "audioref": "illusion-of-understanding.mp3#t=918.540,960.380"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "illusion-of-understanding.html#p-thinking-v2-001161",
+      "audioref": "illusion-of-understanding.mp3#t=960.730,963.970"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "illusion-of-understanding.html#p-thinking-v2-001162",
+      "audioref": "illusion-of-understanding.mp3#t=964.320,1002.950"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "illusion-of-understanding.html#p-thinking-v2-001163",
+      "audioref": "illusion-of-understanding.mp3#t=1003.300,1041.390"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "illusion-of-understanding.html#p-thinking-v2-001164",
+      "audioref": "illusion-of-understanding.mp3#t=1041.740,1072.360"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "illusion-of-understanding.html#p-thinking-v2-001165",
+      "audioref": "illusion-of-understanding.mp3#t=1072.710,1087.410"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "illusion-of-understanding.html#p-thinking-v2-001166",
+      "audioref": "illusion-of-understanding.mp3#t=1087.760,1131.280"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "illusion-of-understanding.html#p-thinking-v2-001167",
+      "audioref": "illusion-of-understanding.mp3#t=1131.630,1189.270"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "illusion-of-understanding.html#p-thinking-v2-001168",
+      "audioref": "illusion-of-understanding.mp3#t=1189.620,1226.830"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "illusion-of-understanding.html#p-thinking-v2-001169",
+      "audioref": "illusion-of-understanding.mp3#t=1227.180,1280.740"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "illusion-of-understanding.html#p-thinking-v2-001170",
+      "audioref": "illusion-of-understanding.mp3#t=1281.090,1315.340"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "illusion-of-understanding.html#p-thinking-v2-001171",
+      "audioref": "illusion-of-understanding.mp3#t=1315.690,1363.960"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "illusion-of-understanding.html#p-thinking-v2-001172",
+      "audioref": "illusion-of-understanding.mp3#t=1364.310,1397.140"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "illusion-of-understanding.html#p-thinking-v2-001173",
+      "audioref": "illusion-of-understanding.mp3#t=1397.490,1450.330"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "illusion-of-understanding.html#p-thinking-v2-001174",
+      "audioref": "illusion-of-understanding.mp3#t=1450.680,1475.360"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "illusion-of-understanding.html#p-thinking-v2-001175",
+      "audioref": "illusion-of-understanding.mp3#t=1475.710,1501.550"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "illusion-of-understanding.html#p-thinking-v2-001176",
+      "audioref": "illusion-of-understanding.mp3#t=1501.900,1509.290"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "illusion-of-understanding.html#p-thinking-v2-001177",
+      "audioref": "illusion-of-understanding.mp3#t=1509.640,1517.840"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "illusion-of-understanding.html#p-thinking-v2-001178",
+      "audioref": "illusion-of-understanding.mp3#t=1518.190,1531.000"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "illusion-of-understanding.html#p-thinking-v2-001179",
+      "audioref": "illusion-of-understanding.mp3#t=1531.350,1538.360"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "illusion-of-understanding.html#p-thinking-v2-001180",
+      "audioref": "illusion-of-understanding.mp3#t=1538.710,1546.030"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "illusion-of-understanding.html#p-thinking-v2-001181",
+      "audioref": "illusion-of-understanding.mp3#t=1546.380,1554.500"
+    }
+  ]
+}

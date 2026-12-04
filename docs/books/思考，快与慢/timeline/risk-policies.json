@@ -1,0 +1,332 @@
+{
+  "version": 2,
+  "book": "思考，快与慢",
+  "chapter": "ch36",
+  "title": "第31章 能带来长远收益的风险政策",
+  "audio": "risk-policies.mp3",
+  "duration": 1067.45,
+  "guided": [
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "risk-policies.html#p-thinking-v2-001812",
+      "audioref": "risk-policies.mp3#t=0.000,3.510"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "risk-policies.html#p-thinking-v2-001813",
+      "audioref": "risk-policies.mp3#t=3.860,10.380"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "risk-policies.html#p-thinking-v2-001814",
+      "audioref": "risk-policies.mp3#t=10.730,14.650"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "risk-policies.html#p-thinking-v2-001815",
+      "audioref": "risk-policies.mp3#t=15.000,18.560"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "risk-policies.html#p-thinking-v2-001816",
+      "audioref": "risk-policies.mp3#t=18.910,26.990"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "risk-policies.html#p-thinking-v2-001817",
+      "audioref": "risk-policies.mp3#t=27.340,31.820"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "risk-policies.html#p-thinking-v2-001818",
+      "audioref": "risk-policies.mp3#t=32.170,35.590"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "risk-policies.html#p-thinking-v2-001819",
+      "audioref": "risk-policies.mp3#t=35.940,42.980"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "risk-policies.html#p-thinking-v2-001820",
+      "audioref": "risk-policies.mp3#t=43.330,113.710"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "risk-policies.html#p-thinking-v2-001821",
+      "audioref": "risk-policies.mp3#t=114.060,157.210"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "risk-policies.html#p-thinking-v2-001822",
+      "audioref": "risk-policies.mp3#t=157.560,165.680"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "risk-policies.html#p-thinking-v2-001823",
+      "audioref": "risk-policies.mp3#t=166.030,175.900"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "risk-policies.html#p-thinking-v2-001824",
+      "audioref": "risk-policies.mp3#t=176.250,204.200"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "risk-policies.html#p-thinking-v2-001825",
+      "audioref": "risk-policies.mp3#t=204.550,207.030"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "risk-policies.html#p-thinking-v2-001826",
+      "audioref": "risk-policies.mp3#t=207.380,240.930"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "risk-policies.html#p-thinking-v2-001827",
+      "audioref": "risk-policies.mp3#t=241.280,271.170"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "risk-policies.html#p-thinking-v2-001828",
+      "audioref": "risk-policies.mp3#t=271.520,274.480"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "risk-policies.html#p-thinking-v2-001829",
+      "audioref": "risk-policies.mp3#t=274.830,278.670"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "risk-policies.html#p-thinking-v2-001830",
+      "audioref": "risk-policies.mp3#t=279.020,283.020"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "risk-policies.html#p-thinking-v2-001831",
+      "audioref": "risk-policies.mp3#t=283.370,320.440"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "risk-policies.html#p-thinking-v2-001832",
+      "audioref": "risk-policies.mp3#t=320.790,349.060"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "risk-policies.html#p-thinking-v2-001833",
+      "audioref": "risk-policies.mp3#t=349.410,352.690"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "risk-policies.html#p-thinking-v2-001834",
+      "audioref": "risk-policies.mp3#t=353.040,402.770"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "risk-policies.html#p-thinking-v2-001835",
+      "audioref": "risk-policies.mp3#t=403.120,473.000"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "risk-policies.html#p-thinking-v2-001836",
+      "audioref": "risk-policies.mp3#t=473.350,498.540"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "risk-policies.html#p-thinking-v2-001837",
+      "audioref": "risk-policies.mp3#t=498.890,518.750"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "risk-policies.html#p-thinking-v2-001838",
+      "audioref": "risk-policies.mp3#t=519.100,565.920"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "risk-policies.html#p-thinking-v2-001839",
+      "audioref": "risk-policies.mp3#t=566.270,612.880"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "risk-policies.html#p-thinking-v2-001840",
+      "audioref": "risk-policies.mp3#t=613.230,625.960"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "risk-policies.html#p-thinking-v2-001841",
+      "audioref": "risk-policies.mp3#t=626.310,678.850"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "risk-policies.html#p-thinking-v2-001842",
+      "audioref": "risk-policies.mp3#t=679.200,690.630"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "risk-policies.html#p-thinking-v2-001843",
+      "audioref": "risk-policies.mp3#t=690.980,702.370"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "risk-policies.html#p-thinking-v2-001844",
+      "audioref": "risk-policies.mp3#t=702.720,709.880"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "risk-policies.html#p-thinking-v2-001845",
+      "audioref": "risk-policies.mp3#t=710.230,724.600"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "risk-policies.html#p-thinking-v2-001846",
+      "audioref": "risk-policies.mp3#t=724.950,798.950"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "risk-policies.html#p-thinking-v2-001847",
+      "audioref": "risk-policies.mp3#t=799.300,868.330"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "risk-policies.html#p-thinking-v2-001848",
+      "audioref": "risk-policies.mp3#t=868.680,871.600"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "risk-policies.html#p-thinking-v2-001849",
+      "audioref": "risk-policies.mp3#t=871.950,914.630"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "risk-policies.html#p-thinking-v2-001850",
+      "audioref": "risk-policies.mp3#t=914.980,933.400"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "risk-policies.html#p-thinking-v2-001851",
+      "audioref": "risk-policies.mp3#t=933.750,989.280"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "risk-policies.html#p-thinking-v2-001852",
+      "audioref": "risk-policies.mp3#t=989.630,1036.170"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "risk-policies.html#p-thinking-v2-001853",
+      "audioref": "risk-policies.mp3#t=1036.520,1038.560"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "risk-policies.html#p-thinking-v2-001854",
+      "audioref": "risk-policies.mp3#t=1038.910,1043.360"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "risk-policies.html#p-thinking-v2-001855",
+      "audioref": "risk-policies.mp3#t=1043.710,1053.520"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "risk-policies.html#p-thinking-v2-001856",
+      "audioref": "risk-policies.mp3#t=1053.870,1057.510"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "risk-policies.html#p-thinking-v2-001857",
+      "audioref": "risk-policies.mp3#t=1057.860,1067.450"
+    }
+  ]
+}

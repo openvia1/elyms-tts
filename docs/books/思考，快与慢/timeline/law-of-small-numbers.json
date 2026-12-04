@@ -1,0 +1,381 @@
+{
+  "version": 2,
+  "book": "思考，快与慢",
+  "chapter": "ch13",
+  "title": "第10章 大数法则与小数定律",
+  "audio": "law-of-small-numbers.mp3",
+  "duration": 1562.54,
+  "guided": [
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "law-of-small-numbers.html#p-thinking-v2-000610",
+      "audioref": "law-of-small-numbers.mp3#t=0.000,3.400"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "law-of-small-numbers.html#p-thinking-v2-000611",
+      "audioref": "law-of-small-numbers.mp3#t=3.750,23.340"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "law-of-small-numbers.html#p-thinking-v2-000612",
+      "audioref": "law-of-small-numbers.mp3#t=23.690,80.090"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "law-of-small-numbers.html#p-thinking-v2-000613",
+      "audioref": "law-of-small-numbers.mp3#t=80.440,116.100"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "law-of-small-numbers.html#p-thinking-v2-000614",
+      "audioref": "law-of-small-numbers.mp3#t=116.450,165.350"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "law-of-small-numbers.html#p-thinking-v2-000615",
+      "audioref": "law-of-small-numbers.mp3#t=165.700,227.520"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "law-of-small-numbers.html#p-thinking-v2-000616",
+      "audioref": "law-of-small-numbers.mp3#t=227.870,267.510"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "law-of-small-numbers.html#p-thinking-v2-000617",
+      "audioref": "law-of-small-numbers.mp3#t=267.860,297.800"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "law-of-small-numbers.html#p-thinking-v2-000618",
+      "audioref": "law-of-small-numbers.mp3#t=298.150,369.800"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "law-of-small-numbers.html#p-thinking-v2-000619",
+      "audioref": "law-of-small-numbers.mp3#t=370.150,390.050"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "law-of-small-numbers.html#p-thinking-v2-000620",
+      "audioref": "law-of-small-numbers.mp3#t=390.400,398.000"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "law-of-small-numbers.html#p-thinking-v2-000621",
+      "audioref": "law-of-small-numbers.mp3#t=398.350,405.270"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "law-of-small-numbers.html#p-thinking-v2-000622",
+      "audioref": "law-of-small-numbers.mp3#t=405.620,412.770"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "law-of-small-numbers.html#p-thinking-v2-000623",
+      "audioref": "law-of-small-numbers.mp3#t=413.120,415.520"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "law-of-small-numbers.html#p-thinking-v2-000624",
+      "audioref": "law-of-small-numbers.mp3#t=415.870,419.590"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "law-of-small-numbers.html#p-thinking-v2-000625",
+      "audioref": "law-of-small-numbers.mp3#t=419.940,426.350"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "law-of-small-numbers.html#p-thinking-v2-000626",
+      "audioref": "law-of-small-numbers.mp3#t=426.700,430.820"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "law-of-small-numbers.html#p-thinking-v2-000627",
+      "audioref": "law-of-small-numbers.mp3#t=431.170,452.220"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "law-of-small-numbers.html#p-thinking-v2-000628",
+      "audioref": "law-of-small-numbers.mp3#t=452.570,456.050"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "law-of-small-numbers.html#p-thinking-v2-000629",
+      "audioref": "law-of-small-numbers.mp3#t=456.400,486.540"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "law-of-small-numbers.html#p-thinking-v2-000630",
+      "audioref": "law-of-small-numbers.mp3#t=486.890,540.750"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "law-of-small-numbers.html#p-thinking-v2-000631",
+      "audioref": "law-of-small-numbers.mp3#t=541.100,594.890"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "law-of-small-numbers.html#p-thinking-v2-000632",
+      "audioref": "law-of-small-numbers.mp3#t=595.240,652.220"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "law-of-small-numbers.html#p-thinking-v2-000633",
+      "audioref": "law-of-small-numbers.mp3#t=652.570,704.150"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "law-of-small-numbers.html#p-thinking-v2-000634",
+      "audioref": "law-of-small-numbers.mp3#t=704.500,734.540"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "law-of-small-numbers.html#p-thinking-v2-000635",
+      "audioref": "law-of-small-numbers.mp3#t=734.890,737.970"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "law-of-small-numbers.html#p-thinking-v2-000636",
+      "audioref": "law-of-small-numbers.mp3#t=738.320,744.320"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "law-of-small-numbers.html#p-thinking-v2-000637",
+      "audioref": "law-of-small-numbers.mp3#t=744.670,792.510"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "law-of-small-numbers.html#p-thinking-v2-000638",
+      "audioref": "law-of-small-numbers.mp3#t=792.860,851.270"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "law-of-small-numbers.html#p-thinking-v2-000639",
+      "audioref": "law-of-small-numbers.mp3#t=851.620,889.230"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "law-of-small-numbers.html#p-thinking-v2-000640",
+      "audioref": "law-of-small-numbers.mp3#t=889.580,933.420"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "law-of-small-numbers.html#p-thinking-v2-000641",
+      "audioref": "law-of-small-numbers.mp3#t=933.770,937.210"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "law-of-small-numbers.html#p-thinking-v2-000642",
+      "audioref": "law-of-small-numbers.mp3#t=937.560,956.080"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "law-of-small-numbers.html#p-thinking-v2-000643",
+      "audioref": "law-of-small-numbers.mp3#t=956.430,980.620"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "law-of-small-numbers.html#p-thinking-v2-000644",
+      "audioref": "law-of-small-numbers.mp3#t=980.970,983.450"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "law-of-small-numbers.html#p-thinking-v2-000645",
+      "audioref": "law-of-small-numbers.mp3#t=983.800,986.440"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "law-of-small-numbers.html#p-thinking-v2-000646",
+      "audioref": "law-of-small-numbers.mp3#t=986.790,989.390"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "law-of-small-numbers.html#p-thinking-v2-000647",
+      "audioref": "law-of-small-numbers.mp3#t=989.740,1078.650"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "law-of-small-numbers.html#p-thinking-v2-000648",
+      "audioref": "law-of-small-numbers.mp3#t=1079.000,1128.660"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "law-of-small-numbers.html#p-thinking-v2-000649",
+      "audioref": "law-of-small-numbers.mp3#t=1129.010,1216.970"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "law-of-small-numbers.html#p-thinking-v2-000650",
+      "audioref": "law-of-small-numbers.mp3#t=1217.320,1289.160"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "law-of-small-numbers.html#p-thinking-v2-000651",
+      "audioref": "law-of-small-numbers.mp3#t=1289.510,1320.920"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "law-of-small-numbers.html#p-thinking-v2-000652",
+      "audioref": "law-of-small-numbers.mp3#t=1321.270,1348.860"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "law-of-small-numbers.html#p-thinking-v2-000653",
+      "audioref": "law-of-small-numbers.mp3#t=1349.210,1421.430"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "law-of-small-numbers.html#p-thinking-v2-000654",
+      "audioref": "law-of-small-numbers.mp3#t=1421.780,1473.690"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "law-of-small-numbers.html#p-thinking-v2-000655",
+      "audioref": "law-of-small-numbers.mp3#t=1474.040,1486.680"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "law-of-small-numbers.html#p-thinking-v2-000656",
+      "audioref": "law-of-small-numbers.mp3#t=1487.030,1508.420"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "law-of-small-numbers.html#p-thinking-v2-000657",
+      "audioref": "law-of-small-numbers.mp3#t=1508.770,1523.540"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "law-of-small-numbers.html#p-thinking-v2-000658",
+      "audioref": "law-of-small-numbers.mp3#t=1523.890,1525.970"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "law-of-small-numbers.html#p-thinking-v2-000659",
+      "audioref": "law-of-small-numbers.mp3#t=1526.320,1536.560"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "law-of-small-numbers.html#p-thinking-v2-000660",
+      "audioref": "law-of-small-numbers.mp3#t=1536.910,1547.690"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "law-of-small-numbers.html#p-thinking-v2-000661",
+      "audioref": "law-of-small-numbers.mp3#t=1548.040,1554.280"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "law-of-small-numbers.html#p-thinking-v2-000662",
+      "audioref": "law-of-small-numbers.mp3#t=1554.630,1562.540"
+    }
+  ]
+}

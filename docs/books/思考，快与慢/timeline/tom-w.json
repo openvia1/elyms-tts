@@ -1,0 +1,514 @@
+{
+  "version": 2,
+  "book": "思考，快与慢",
+  "chapter": "ch17",
+  "title": "第14章 猜一下，汤姆的专业是什么？",
+  "audio": "tom-w.mp3",
+  "duration": 1289.73,
+  "guided": [
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "tom-w.html#p-thinking-v2-000809",
+      "audioref": "tom-w.mp3#t=0.000,3.870"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "tom-w.html#p-thinking-v2-000810",
+      "audioref": "tom-w.mp3#t=4.220,6.620"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "tom-w.html#p-thinking-v2-000811",
+      "audioref": "tom-w.mp3#t=6.970,20.320"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "tom-w.html#p-thinking-v2-000812",
+      "audioref": "tom-w.mp3#t=20.670,21.897"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "tom-w.html#p-thinking-v2-000812-part2",
+      "audioref": "tom-w.mp3#t=21.897,23.430"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "tom-w.html#p-thinking-v2-000814",
+      "audioref": "tom-w.mp3#t=23.780,24.680"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "tom-w.html#p-thinking-v2-000814-part2",
+      "audioref": "tom-w.mp3#t=24.680,26.180"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "tom-w.html#p-thinking-v2-000816",
+      "audioref": "tom-w.mp3#t=26.530,27.310"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "tom-w.html#p-thinking-v2-000816-part2",
+      "audioref": "tom-w.mp3#t=27.310,28.090"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "tom-w.html#p-thinking-v2-000816-part3",
+      "audioref": "tom-w.mp3#t=28.090,29.650"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "tom-w.html#p-thinking-v2-000819",
+      "audioref": "tom-w.mp3#t=30.000,32.360"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "tom-w.html#p-thinking-v2-000820",
+      "audioref": "tom-w.mp3#t=32.710,34.910"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "tom-w.html#p-thinking-v2-000821",
+      "audioref": "tom-w.mp3#t=35.260,91.770"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "tom-w.html#p-thinking-v2-000822",
+      "audioref": "tom-w.mp3#t=92.120,95.520"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "tom-w.html#p-thinking-v2-000823",
+      "audioref": "tom-w.mp3#t=95.870,104.770"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "tom-w.html#p-thinking-v2-000824",
+      "audioref": "tom-w.mp3#t=105.120,136.270"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "tom-w.html#p-thinking-v2-000825",
+      "audioref": "tom-w.mp3#t=136.620,152.630"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "tom-w.html#p-thinking-v2-000826",
+      "audioref": "tom-w.mp3#t=152.980,163.970"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "tom-w.html#p-thinking-v2-000827",
+      "audioref": "tom-w.mp3#t=164.320,183.570"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "tom-w.html#p-thinking-v2-000828",
+      "audioref": "tom-w.mp3#t=183.920,185.670"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "tom-w.html#p-thinking-v2-000829",
+      "audioref": "tom-w.mp3#t=186.020,187.469"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "tom-w.html#p-thinking-v2-000829-part2",
+      "audioref": "tom-w.mp3#t=187.469,189.280"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "tom-w.html#p-thinking-v2-000831",
+      "audioref": "tom-w.mp3#t=189.630,193.070"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "tom-w.html#p-thinking-v2-000832",
+      "audioref": "tom-w.mp3#t=193.420,195.845"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "tom-w.html#p-thinking-v2-000832-part2",
+      "audioref": "tom-w.mp3#t=195.845,197.300"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "tom-w.html#p-thinking-v2-000834",
+      "audioref": "tom-w.mp3#t=197.650,199.240"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "tom-w.html#p-thinking-v2-000834-part2",
+      "audioref": "tom-w.mp3#t=199.240,202.420"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "tom-w.html#p-thinking-v2-000836",
+      "audioref": "tom-w.mp3#t=202.770,205.620"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "tom-w.html#p-thinking-v2-000837",
+      "audioref": "tom-w.mp3#t=205.970,240.800"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "tom-w.html#p-thinking-v2-000838",
+      "audioref": "tom-w.mp3#t=241.150,260.510"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "tom-w.html#p-thinking-v2-000839",
+      "audioref": "tom-w.mp3#t=260.860,292.780"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "tom-w.html#p-thinking-v2-000840",
+      "audioref": "tom-w.mp3#t=293.130,320.510"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "tom-w.html#p-thinking-v2-000841",
+      "audioref": "tom-w.mp3#t=320.860,323.980"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "tom-w.html#p-thinking-v2-000842",
+      "audioref": "tom-w.mp3#t=324.330,361.570"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "tom-w.html#p-thinking-v2-000843",
+      "audioref": "tom-w.mp3#t=361.920,436.660"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "tom-w.html#p-thinking-v2-000844",
+      "audioref": "tom-w.mp3#t=437.010,492.830"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "tom-w.html#p-thinking-v2-000845",
+      "audioref": "tom-w.mp3#t=493.180,526.690"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "tom-w.html#p-thinking-v2-000846",
+      "audioref": "tom-w.mp3#t=527.040,590.010"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "tom-w.html#p-thinking-v2-000847",
+      "audioref": "tom-w.mp3#t=590.360,655.700"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "tom-w.html#p-thinking-v2-000848",
+      "audioref": "tom-w.mp3#t=656.050,704.310"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "tom-w.html#p-thinking-v2-000849",
+      "audioref": "tom-w.mp3#t=704.660,706.500"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "tom-w.html#p-thinking-v2-000850",
+      "audioref": "tom-w.mp3#t=706.850,714.490"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "tom-w.html#p-thinking-v2-000851",
+      "audioref": "tom-w.mp3#t=714.840,720.040"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "tom-w.html#p-thinking-v2-000852",
+      "audioref": "tom-w.mp3#t=720.390,725.470"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "tom-w.html#p-thinking-v2-000853",
+      "audioref": "tom-w.mp3#t=725.820,731.220"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "tom-w.html#p-thinking-v2-000854",
+      "audioref": "tom-w.mp3#t=731.570,735.330"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "tom-w.html#p-thinking-v2-000855",
+      "audioref": "tom-w.mp3#t=735.680,768.270"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "tom-w.html#p-thinking-v2-000856",
+      "audioref": "tom-w.mp3#t=768.620,774.340"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "tom-w.html#p-thinking-v2-000857",
+      "audioref": "tom-w.mp3#t=774.690,783.380"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "tom-w.html#p-thinking-v2-000858",
+      "audioref": "tom-w.mp3#t=783.730,785.010"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "tom-w.html#p-thinking-v2-000859",
+      "audioref": "tom-w.mp3#t=785.360,786.880"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "tom-w.html#p-thinking-v2-000860",
+      "audioref": "tom-w.mp3#t=787.230,820.290"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "tom-w.html#p-thinking-v2-000861",
+      "audioref": "tom-w.mp3#t=820.640,844.700"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "tom-w.html#p-thinking-v2-000862",
+      "audioref": "tom-w.mp3#t=845.050,883.620"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "tom-w.html#p-thinking-v2-000863",
+      "audioref": "tom-w.mp3#t=883.970,930.060"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "tom-w.html#p-thinking-v2-000864",
+      "audioref": "tom-w.mp3#t=930.410,984.540"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "tom-w.html#p-thinking-v2-000865",
+      "audioref": "tom-w.mp3#t=984.890,1015.180"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "tom-w.html#p-thinking-v2-000866",
+      "audioref": "tom-w.mp3#t=1015.530,1049.010"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "tom-w.html#p-thinking-v2-000867",
+      "audioref": "tom-w.mp3#t=1049.360,1084.850"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "tom-w.html#p-thinking-v2-000868",
+      "audioref": "tom-w.mp3#t=1085.200,1088.080"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "tom-w.html#p-thinking-v2-000869",
+      "audioref": "tom-w.mp3#t=1088.430,1126.090"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "tom-w.html#p-thinking-v2-000870",
+      "audioref": "tom-w.mp3#t=1126.440,1189.940"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "tom-w.html#p-thinking-v2-000871",
+      "audioref": "tom-w.mp3#t=1190.290,1210.890"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "tom-w.html#p-thinking-v2-000872",
+      "audioref": "tom-w.mp3#t=1211.240,1219.590"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "tom-w.html#p-thinking-v2-000873",
+      "audioref": "tom-w.mp3#t=1219.940,1223.980"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "tom-w.html#p-thinking-v2-000874",
+      "audioref": "tom-w.mp3#t=1224.330,1226.130"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "tom-w.html#p-thinking-v2-000875",
+      "audioref": "tom-w.mp3#t=1226.480,1239.160"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "tom-w.html#p-thinking-v2-000876",
+      "audioref": "tom-w.mp3#t=1239.510,1242.550"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "tom-w.html#p-thinking-v2-000877",
+      "audioref": "tom-w.mp3#t=1242.900,1256.250"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "tom-w.html#p-thinking-v2-000878",
+      "audioref": "tom-w.mp3#t=1256.600,1267.700"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "tom-w.html#p-thinking-v2-000879",
+      "audioref": "tom-w.mp3#t=1268.050,1277.470"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "tom-w.html#p-thinking-v2-000880",
+      "audioref": "tom-w.mp3#t=1277.820,1289.730"
+    }
+  ]
+}

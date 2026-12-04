@@ -1,0 +1,269 @@
+{
+  "version": 2,
+  "book": "思考，快与慢",
+  "chapter": "ch16",
+  "title": "第13章 焦虑情绪与风险政策的设计",
+  "audio": "availability-emotion-risk.mp3",
+  "duration": 1314.34,
+  "guided": [
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "availability-emotion-risk.html#p-thinking-v2-000772",
+      "audioref": "availability-emotion-risk.mp3#t=0.000,3.800"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "availability-emotion-risk.html#p-thinking-v2-000773",
+      "audioref": "availability-emotion-risk.mp3#t=4.150,30.890"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "availability-emotion-risk.html#p-thinking-v2-000774",
+      "audioref": "availability-emotion-risk.mp3#t=31.240,85.550"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "availability-emotion-risk.html#p-thinking-v2-000775",
+      "audioref": "availability-emotion-risk.mp3#t=85.900,90.420"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "availability-emotion-risk.html#p-thinking-v2-000776",
+      "audioref": "availability-emotion-risk.mp3#t=90.770,124.280"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "availability-emotion-risk.html#p-thinking-v2-000777",
+      "audioref": "availability-emotion-risk.mp3#t=124.630,136.410"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "availability-emotion-risk.html#p-thinking-v2-000778",
+      "audioref": "availability-emotion-risk.mp3#t=136.760,146.540"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "availability-emotion-risk.html#p-thinking-v2-000779",
+      "audioref": "availability-emotion-risk.mp3#t=146.890,153.190"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "availability-emotion-risk.html#p-thinking-v2-000780",
+      "audioref": "availability-emotion-risk.mp3#t=153.540,162.130"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "availability-emotion-risk.html#p-thinking-v2-000781",
+      "audioref": "availability-emotion-risk.mp3#t=162.480,169.800"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "availability-emotion-risk.html#p-thinking-v2-000782",
+      "audioref": "availability-emotion-risk.mp3#t=170.150,176.090"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "availability-emotion-risk.html#p-thinking-v2-000783",
+      "audioref": "availability-emotion-risk.mp3#t=176.440,213.990"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "availability-emotion-risk.html#p-thinking-v2-000784",
+      "audioref": "availability-emotion-risk.mp3#t=214.340,240.540"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "availability-emotion-risk.html#p-thinking-v2-000785",
+      "audioref": "availability-emotion-risk.mp3#t=240.890,310.630"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "availability-emotion-risk.html#p-thinking-v2-000786",
+      "audioref": "availability-emotion-risk.mp3#t=310.980,379.500"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "availability-emotion-risk.html#p-thinking-v2-000787",
+      "audioref": "availability-emotion-risk.mp3#t=379.850,450.950"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "availability-emotion-risk.html#p-thinking-v2-000788",
+      "audioref": "availability-emotion-risk.mp3#t=451.300,455.060"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "availability-emotion-risk.html#p-thinking-v2-000789",
+      "audioref": "availability-emotion-risk.mp3#t=455.410,489.260"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "availability-emotion-risk.html#p-thinking-v2-000790",
+      "audioref": "availability-emotion-risk.mp3#t=489.610,547.180"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "availability-emotion-risk.html#p-thinking-v2-000791",
+      "audioref": "availability-emotion-risk.mp3#t=547.530,556.670"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "availability-emotion-risk.html#p-thinking-v2-000792",
+      "audioref": "availability-emotion-risk.mp3#t=557.020,575.950"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "availability-emotion-risk.html#p-thinking-v2-000793",
+      "audioref": "availability-emotion-risk.mp3#t=576.300,631.370"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "availability-emotion-risk.html#p-thinking-v2-000794",
+      "audioref": "availability-emotion-risk.mp3#t=631.720,716.840"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "availability-emotion-risk.html#p-thinking-v2-000795",
+      "audioref": "availability-emotion-risk.mp3#t=717.190,737.630"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "availability-emotion-risk.html#p-thinking-v2-000796",
+      "audioref": "availability-emotion-risk.mp3#t=737.980,773.260"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "availability-emotion-risk.html#p-thinking-v2-000797",
+      "audioref": "availability-emotion-risk.mp3#t=773.610,853.310"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "availability-emotion-risk.html#p-thinking-v2-000798",
+      "audioref": "availability-emotion-risk.mp3#t=853.660,959.150"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "availability-emotion-risk.html#p-thinking-v2-000799",
+      "audioref": "availability-emotion-risk.mp3#t=959.500,1041.630"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "availability-emotion-risk.html#p-thinking-v2-000800",
+      "audioref": "availability-emotion-risk.mp3#t=1041.980,1089.000"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "availability-emotion-risk.html#p-thinking-v2-000801",
+      "audioref": "availability-emotion-risk.mp3#t=1089.350,1131.950"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "availability-emotion-risk.html#p-thinking-v2-000802",
+      "audioref": "availability-emotion-risk.mp3#t=1132.300,1176.890"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "availability-emotion-risk.html#p-thinking-v2-000803",
+      "audioref": "availability-emotion-risk.mp3#t=1177.240,1209.030"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "availability-emotion-risk.html#p-thinking-v2-000804",
+      "audioref": "availability-emotion-risk.mp3#t=1209.380,1257.780"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "availability-emotion-risk.html#p-thinking-v2-000805",
+      "audioref": "availability-emotion-risk.mp3#t=1258.130,1260.210"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "availability-emotion-risk.html#p-thinking-v2-000806",
+      "audioref": "availability-emotion-risk.mp3#t=1260.560,1268.240"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "availability-emotion-risk.html#p-thinking-v2-000807",
+      "audioref": "availability-emotion-risk.mp3#t=1268.590,1278.520"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "availability-emotion-risk.html#p-thinking-v2-000808",
+      "audioref": "availability-emotion-risk.mp3#t=1278.870,1314.340"
+    }
+  ]
+}

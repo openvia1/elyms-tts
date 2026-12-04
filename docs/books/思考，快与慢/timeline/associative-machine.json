@@ -1,0 +1,276 @@
+{
+  "version": 2,
+  "book": "思考，快与慢",
+  "chapter": "ch06",
+  "title": "第4章 联想的神奇力量",
+  "audio": "associative-machine.mp3",
+  "duration": 1439.72,
+  "guided": [
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "associative-machine.html#p-thinking-v2-000302",
+      "audioref": "associative-machine.mp3#t=0.000,2.680"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "associative-machine.html#p-thinking-v2-000303",
+      "audioref": "associative-machine.mp3#t=3.030,9.510"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "associative-machine.html#p-thinking-v2-000304",
+      "audioref": "associative-machine.mp3#t=9.860,10.751"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "associative-machine.html#p-thinking-v2-000304-part2",
+      "audioref": "associative-machine.mp3#t=10.751,42.160"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "associative-machine.html#p-thinking-v2-000306",
+      "audioref": "associative-machine.mp3#t=42.510,83.290"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "associative-machine.html#p-thinking-v2-000307",
+      "audioref": "associative-machine.mp3#t=83.640,102.540"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "associative-machine.html#p-thinking-v2-000308",
+      "audioref": "associative-machine.mp3#t=102.890,168.780"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "associative-machine.html#p-thinking-v2-000309",
+      "audioref": "associative-machine.mp3#t=169.130,209.050"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "associative-machine.html#p-thinking-v2-000310",
+      "audioref": "associative-machine.mp3#t=209.400,237.020"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "associative-machine.html#p-thinking-v2-000311",
+      "audioref": "associative-machine.mp3#t=237.370,279.360"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "associative-machine.html#p-thinking-v2-000312",
+      "audioref": "associative-machine.mp3#t=279.710,363.510"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "associative-machine.html#p-thinking-v2-000313",
+      "audioref": "associative-machine.mp3#t=363.860,368.110"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "associative-machine.html#p-thinking-v2-000314",
+      "audioref": "associative-machine.mp3#t=368.460,427.420"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "associative-machine.html#p-thinking-v2-000315",
+      "audioref": "associative-machine.mp3#t=427.770,484.060"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "associative-machine.html#p-thinking-v2-000316",
+      "audioref": "associative-machine.mp3#t=484.410,557.650"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "associative-machine.html#p-thinking-v2-000317",
+      "audioref": "associative-machine.mp3#t=558.000,628.210"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "associative-machine.html#p-thinking-v2-000318",
+      "audioref": "associative-machine.mp3#t=628.560,675.460"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "associative-machine.html#p-thinking-v2-000319",
+      "audioref": "associative-machine.mp3#t=675.810,737.210"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "associative-machine.html#p-thinking-v2-000320",
+      "audioref": "associative-machine.mp3#t=737.560,795.180"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "associative-machine.html#p-thinking-v2-000321",
+      "audioref": "associative-machine.mp3#t=795.530,797.810"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "associative-machine.html#p-thinking-v2-000322",
+      "audioref": "associative-machine.mp3#t=798.160,872.020"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "associative-machine.html#p-thinking-v2-000323",
+      "audioref": "associative-machine.mp3#t=872.370,907.580"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "associative-machine.html#p-thinking-v2-000324",
+      "audioref": "associative-machine.mp3#t=907.930,970.130"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "associative-machine.html#p-thinking-v2-000325",
+      "audioref": "associative-machine.mp3#t=970.480,1031.900"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "associative-machine.html#p-thinking-v2-000326",
+      "audioref": "associative-machine.mp3#t=1032.250,1094.420"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "associative-machine.html#p-thinking-v2-000327",
+      "audioref": "associative-machine.mp3#t=1094.770,1118.570"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "associative-machine.html#p-thinking-v2-000328",
+      "audioref": "associative-machine.mp3#t=1118.920,1166.450"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "associative-machine.html#p-thinking-v2-000329",
+      "audioref": "associative-machine.mp3#t=1166.800,1211.670"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "associative-machine.html#p-thinking-v2-000330",
+      "audioref": "associative-machine.mp3#t=1212.020,1266.290"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "associative-machine.html#p-thinking-v2-000331",
+      "audioref": "associative-machine.mp3#t=1266.640,1310.730"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "associative-machine.html#p-thinking-v2-000332",
+      "audioref": "associative-machine.mp3#t=1311.080,1375.500"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "associative-machine.html#p-thinking-v2-000333",
+      "audioref": "associative-machine.mp3#t=1375.850,1378.050"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "associative-machine.html#p-thinking-v2-000334",
+      "audioref": "associative-machine.mp3#t=1378.400,1385.270"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "associative-machine.html#p-thinking-v2-000335",
+      "audioref": "associative-machine.mp3#t=1385.620,1392.480"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "associative-machine.html#p-thinking-v2-000336",
+      "audioref": "associative-machine.mp3#t=1392.830,1397.960"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "associative-machine.html#p-thinking-v2-000337",
+      "audioref": "associative-machine.mp3#t=1398.310,1406.350"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "associative-machine.html#p-thinking-v2-000338",
+      "audioref": "associative-machine.mp3#t=1406.700,1410.770"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "associative-machine.html#p-thinking-v2-000339",
+      "audioref": "associative-machine.mp3#t=1411.120,1439.720"
+    }
+  ]
+}

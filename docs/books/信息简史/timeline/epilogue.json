@@ -1,0 +1,423 @@
+{
+  "version": 2,
+  "book": "信息简史",
+  "chapter": "ch17",
+  "title": "尾声 （意义的回归）",
+  "audio": "epilogue.mp3",
+  "duration": 1839.84,
+  "guided": [
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "epilogue.html#p-info-history-v2-001583",
+      "audioref": "epilogue.mp3#t=0.000,2.840"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "epilogue.html#p-info-history-v2-001584",
+      "audioref": "epilogue.mp3#t=3.190,7.300"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "epilogue.html#p-info-history-v2-001585",
+      "audioref": "epilogue.mp3#t=7.650,20.930"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "epilogue.html#p-info-history-v2-001586",
+      "audioref": "epilogue.mp3#t=21.280,36.690"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "epilogue.html#p-info-history-v2-001587",
+      "audioref": "epilogue.mp3#t=37.040,51.400"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "epilogue.html#p-info-history-v2-001588",
+      "audioref": "epilogue.mp3#t=51.750,97.050"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "epilogue.html#p-info-history-v2-001589",
+      "audioref": "epilogue.mp3#t=97.400,103.940"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "epilogue.html#p-info-history-v2-001590",
+      "audioref": "epilogue.mp3#t=104.290,109.760"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "epilogue.html#p-info-history-v2-001591",
+      "audioref": "epilogue.mp3#t=110.110,134.490"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "epilogue.html#p-info-history-v2-001592",
+      "audioref": "epilogue.mp3#t=134.840,184.390"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "epilogue.html#p-info-history-v2-001593",
+      "audioref": "epilogue.mp3#t=184.740,216.860"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "epilogue.html#p-info-history-v2-001594",
+      "audioref": "epilogue.mp3#t=217.210,242.130"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "epilogue.html#p-info-history-v2-001595",
+      "audioref": "epilogue.mp3#t=242.480,382.170"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "epilogue.html#p-info-history-v2-001596",
+      "audioref": "epilogue.mp3#t=382.520,423.520"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "epilogue.html#p-info-history-v2-001597",
+      "audioref": "epilogue.mp3#t=423.870,441.750"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "epilogue.html#p-info-history-v2-001598",
+      "audioref": "epilogue.mp3#t=442.100,446.780"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "epilogue.html#p-info-history-v2-001599",
+      "audioref": "epilogue.mp3#t=447.130,492.040"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "epilogue.html#p-info-history-v2-001600",
+      "audioref": "epilogue.mp3#t=492.390,510.230"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "epilogue.html#p-info-history-v2-001601",
+      "audioref": "epilogue.mp3#t=510.580,575.500"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "epilogue.html#p-info-history-v2-001602",
+      "audioref": "epilogue.mp3#t=575.850,640.690"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "epilogue.html#p-info-history-v2-001603",
+      "audioref": "epilogue.mp3#t=641.040,672.180"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "epilogue.html#p-info-history-v2-001604",
+      "audioref": "epilogue.mp3#t=672.530,694.190"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "epilogue.html#p-info-history-v2-001605",
+      "audioref": "epilogue.mp3#t=694.540,714.710"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "epilogue.html#p-info-history-v2-001606",
+      "audioref": "epilogue.mp3#t=715.060,717.940"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "epilogue.html#p-info-history-v2-001607",
+      "audioref": "epilogue.mp3#t=718.290,764.340"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "epilogue.html#p-info-history-v2-001608",
+      "audioref": "epilogue.mp3#t=764.690,795.570"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "epilogue.html#p-info-history-v2-001609",
+      "audioref": "epilogue.mp3#t=795.920,809.660"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "epilogue.html#p-info-history-v2-001610",
+      "audioref": "epilogue.mp3#t=810.010,842.890"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "epilogue.html#p-info-history-v2-001611",
+      "audioref": "epilogue.mp3#t=843.240,880.280"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "epilogue.html#p-info-history-v2-001612",
+      "audioref": "epilogue.mp3#t=880.630,971.050"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "epilogue.html#p-info-history-v2-001613",
+      "audioref": "epilogue.mp3#t=971.400,988.350"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "epilogue.html#p-info-history-v2-001614",
+      "audioref": "epilogue.mp3#t=988.700,1004.140"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "epilogue.html#p-info-history-v2-001615",
+      "audioref": "epilogue.mp3#t=1004.490,1009.170"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "epilogue.html#p-info-history-v2-001616",
+      "audioref": "epilogue.mp3#t=1009.520,1168.440"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "epilogue.html#p-info-history-v2-001617",
+      "audioref": "epilogue.mp3#t=1168.790,1193.410"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "epilogue.html#p-info-history-v2-001618",
+      "audioref": "epilogue.mp3#t=1193.760,1203.120"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "epilogue.html#p-info-history-v2-001619",
+      "audioref": "epilogue.mp3#t=1203.470,1205.186"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "epilogue.html#p-info-history-v2-001619-part2",
+      "audioref": "epilogue.mp3#t=1205.186,1215.290"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "epilogue.html#p-info-history-v2-001621",
+      "audioref": "epilogue.mp3#t=1215.640,1238.330"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "epilogue.html#p-info-history-v2-001622",
+      "audioref": "epilogue.mp3#t=1238.680,1283.380"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "epilogue.html#p-info-history-v2-001623",
+      "audioref": "epilogue.mp3#t=1283.730,1295.680"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "epilogue.html#p-info-history-v2-001624",
+      "audioref": "epilogue.mp3#t=1296.030,1310.860"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "epilogue.html#p-info-history-v2-001625",
+      "audioref": "epilogue.mp3#t=1311.210,1317.490"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "epilogue.html#p-info-history-v2-001626",
+      "audioref": "epilogue.mp3#t=1317.840,1325.430"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "epilogue.html#p-info-history-v2-001627",
+      "audioref": "epilogue.mp3#t=1325.780,1342.640"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "epilogue.html#p-info-history-v2-001628",
+      "audioref": "epilogue.mp3#t=1342.990,1368.330"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "epilogue.html#p-info-history-v2-001629",
+      "audioref": "epilogue.mp3#t=1368.680,1431.830"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "epilogue.html#p-info-history-v2-001630",
+      "audioref": "epilogue.mp3#t=1432.180,1483.170"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "epilogue.html#p-info-history-v2-001631",
+      "audioref": "epilogue.mp3#t=1483.520,1492.680"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "epilogue.html#p-info-history-v2-001632",
+      "audioref": "epilogue.mp3#t=1493.030,1507.020"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "epilogue.html#p-info-history-v2-001633",
+      "audioref": "epilogue.mp3#t=1507.370,1564.160"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "epilogue.html#p-info-history-v2-001634",
+      "audioref": "epilogue.mp3#t=1564.510,1603.310"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "epilogue.html#p-info-history-v2-001635",
+      "audioref": "epilogue.mp3#t=1603.660,1647.690"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "epilogue.html#p-info-history-v2-001636",
+      "audioref": "epilogue.mp3#t=1648.040,1657.410"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "epilogue.html#p-info-history-v2-001637",
+      "audioref": "epilogue.mp3#t=1657.760,1661.560"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "epilogue.html#p-info-history-v2-001638",
+      "audioref": "epilogue.mp3#t=1661.910,1681.690"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "epilogue.html#p-info-history-v2-001639",
+      "audioref": "epilogue.mp3#t=1682.040,1747.520"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "epilogue.html#p-info-history-v2-001640",
+      "audioref": "epilogue.mp3#t=1747.870,1811.260"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "epilogue.html#p-info-history-v2-001641",
+      "audioref": "epilogue.mp3#t=1811.610,1839.490"
+    }
+  ]
+}

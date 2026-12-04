@@ -1,0 +1,500 @@
+{
+  "version": 2,
+  "book": "思考，快与慢",
+  "chapter": "ch21",
+  "title": "第18章 如何让直觉性预测更恰当有效？",
+  "audio": "intuitive-predictions.mp3",
+  "duration": 1491.58,
+  "guided": [
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "intuitive-predictions.html#p-thinking-v2-001069",
+      "audioref": "intuitive-predictions.mp3#t=0.000,4.640"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "intuitive-predictions.html#p-thinking-v2-001070",
+      "audioref": "intuitive-predictions.mp3#t=4.990,41.590"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "intuitive-predictions.html#p-thinking-v2-001071",
+      "audioref": "intuitive-predictions.mp3#t=41.940,80.160"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "intuitive-predictions.html#p-thinking-v2-001072",
+      "audioref": "intuitive-predictions.mp3#t=80.510,105.190"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "intuitive-predictions.html#p-thinking-v2-001073",
+      "audioref": "intuitive-predictions.mp3#t=105.540,107.420"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "intuitive-predictions.html#p-thinking-v2-001074",
+      "audioref": "intuitive-predictions.mp3#t=107.770,110.730"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "intuitive-predictions.html#p-thinking-v2-001075",
+      "audioref": "intuitive-predictions.mp3#t=111.080,120.260"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "intuitive-predictions.html#p-thinking-v2-001076",
+      "audioref": "intuitive-predictions.mp3#t=120.610,134.670"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "intuitive-predictions.html#p-thinking-v2-001077",
+      "audioref": "intuitive-predictions.mp3#t=135.020,188.200"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "intuitive-predictions.html#p-thinking-v2-001078",
+      "audioref": "intuitive-predictions.mp3#t=188.550,222.140"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "intuitive-predictions.html#p-thinking-v2-001079",
+      "audioref": "intuitive-predictions.mp3#t=222.490,239.680"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "intuitive-predictions.html#p-thinking-v2-001080",
+      "audioref": "intuitive-predictions.mp3#t=240.030,259.080"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "intuitive-predictions.html#p-thinking-v2-001081",
+      "audioref": "intuitive-predictions.mp3#t=259.430,268.360"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "intuitive-predictions.html#p-thinking-v2-001082",
+      "audioref": "intuitive-predictions.mp3#t=268.710,272.350"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "intuitive-predictions.html#p-thinking-v2-001083",
+      "audioref": "intuitive-predictions.mp3#t=272.700,275.140"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "intuitive-predictions.html#p-thinking-v2-001084",
+      "audioref": "intuitive-predictions.mp3#t=275.490,299.350"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "intuitive-predictions.html#p-thinking-v2-001085",
+      "audioref": "intuitive-predictions.mp3#t=299.700,315.920"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "intuitive-predictions.html#p-thinking-v2-001086",
+      "audioref": "intuitive-predictions.mp3#t=316.270,320.790"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "intuitive-predictions.html#p-thinking-v2-001087",
+      "audioref": "intuitive-predictions.mp3#t=321.140,323.140"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "intuitive-predictions.html#p-thinking-v2-001088",
+      "audioref": "intuitive-predictions.mp3#t=323.490,327.610"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "intuitive-predictions.html#p-thinking-v2-001089",
+      "audioref": "intuitive-predictions.mp3#t=327.960,333.680"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "intuitive-predictions.html#p-thinking-v2-001090",
+      "audioref": "intuitive-predictions.mp3#t=334.030,388.620"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "intuitive-predictions.html#p-thinking-v2-001091",
+      "audioref": "intuitive-predictions.mp3#t=388.970,391.930"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "intuitive-predictions.html#p-thinking-v2-001092",
+      "audioref": "intuitive-predictions.mp3#t=392.280,395.120"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "intuitive-predictions.html#p-thinking-v2-001093",
+      "audioref": "intuitive-predictions.mp3#t=395.470,399.510"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "intuitive-predictions.html#p-thinking-v2-001094",
+      "audioref": "intuitive-predictions.mp3#t=399.860,437.560"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "intuitive-predictions.html#p-thinking-v2-001095",
+      "audioref": "intuitive-predictions.mp3#t=437.910,495.240"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "intuitive-predictions.html#p-thinking-v2-001096",
+      "audioref": "intuitive-predictions.mp3#t=495.590,560.840"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "intuitive-predictions.html#p-thinking-v2-001097",
+      "audioref": "intuitive-predictions.mp3#t=561.190,572.260"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "intuitive-predictions.html#p-thinking-v2-001098",
+      "audioref": "intuitive-predictions.mp3#t=572.610,577.090"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "intuitive-predictions.html#p-thinking-v2-001099",
+      "audioref": "intuitive-predictions.mp3#t=577.440,582.600"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "intuitive-predictions.html#p-thinking-v2-001100",
+      "audioref": "intuitive-predictions.mp3#t=582.950,596.130"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "intuitive-predictions.html#p-thinking-v2-001101",
+      "audioref": "intuitive-predictions.mp3#t=596.480,599.480"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "intuitive-predictions.html#p-thinking-v2-001102",
+      "audioref": "intuitive-predictions.mp3#t=599.830,622.040"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "intuitive-predictions.html#p-thinking-v2-001103",
+      "audioref": "intuitive-predictions.mp3#t=622.390,628.430"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "intuitive-predictions.html#p-thinking-v2-001104",
+      "audioref": "intuitive-predictions.mp3#t=628.780,634.940"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "intuitive-predictions.html#p-thinking-v2-001105",
+      "audioref": "intuitive-predictions.mp3#t=635.290,670.980"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "intuitive-predictions.html#p-thinking-v2-001106",
+      "audioref": "intuitive-predictions.mp3#t=671.330,700.190"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "intuitive-predictions.html#p-thinking-v2-001107",
+      "audioref": "intuitive-predictions.mp3#t=700.540,704.820"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "intuitive-predictions.html#p-thinking-v2-001108",
+      "audioref": "intuitive-predictions.mp3#t=705.170,710.490"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "intuitive-predictions.html#p-thinking-v2-001109",
+      "audioref": "intuitive-predictions.mp3#t=710.840,715.280"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "intuitive-predictions.html#p-thinking-v2-001110",
+      "audioref": "intuitive-predictions.mp3#t=715.630,725.430"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "intuitive-predictions.html#p-thinking-v2-001111",
+      "audioref": "intuitive-predictions.mp3#t=725.780,769.670"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "intuitive-predictions.html#p-thinking-v2-001112",
+      "audioref": "intuitive-predictions.mp3#t=770.020,801.550"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "intuitive-predictions.html#p-thinking-v2-001113",
+      "audioref": "intuitive-predictions.mp3#t=801.900,837.930"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "intuitive-predictions.html#p-thinking-v2-001114",
+      "audioref": "intuitive-predictions.mp3#t=838.280,886.890"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "intuitive-predictions.html#p-thinking-v2-001115",
+      "audioref": "intuitive-predictions.mp3#t=887.240,890.280"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "intuitive-predictions.html#p-thinking-v2-001116",
+      "audioref": "intuitive-predictions.mp3#t=890.630,917.280"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "intuitive-predictions.html#p-thinking-v2-001117",
+      "audioref": "intuitive-predictions.mp3#t=917.630,934.900"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "intuitive-predictions.html#p-thinking-v2-001118",
+      "audioref": "intuitive-predictions.mp3#t=935.250,951.300"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "intuitive-predictions.html#p-thinking-v2-001119",
+      "audioref": "intuitive-predictions.mp3#t=951.650,960.620"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "intuitive-predictions.html#p-thinking-v2-001120",
+      "audioref": "intuitive-predictions.mp3#t=960.970,969.760"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "intuitive-predictions.html#p-thinking-v2-001121",
+      "audioref": "intuitive-predictions.mp3#t=970.110,974.510"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "intuitive-predictions.html#p-thinking-v2-001122",
+      "audioref": "intuitive-predictions.mp3#t=974.860,987.870"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "intuitive-predictions.html#p-thinking-v2-001123",
+      "audioref": "intuitive-predictions.mp3#t=988.220,999.280"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "intuitive-predictions.html#p-thinking-v2-001124",
+      "audioref": "intuitive-predictions.mp3#t=999.630,1022.520"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "intuitive-predictions.html#p-thinking-v2-001125",
+      "audioref": "intuitive-predictions.mp3#t=1022.870,1097.740"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "intuitive-predictions.html#p-thinking-v2-001126",
+      "audioref": "intuitive-predictions.mp3#t=1098.090,1161.080"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "intuitive-predictions.html#p-thinking-v2-001127",
+      "audioref": "intuitive-predictions.mp3#t=1161.430,1224.160"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "intuitive-predictions.html#p-thinking-v2-001128",
+      "audioref": "intuitive-predictions.mp3#t=1224.510,1254.530"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "intuitive-predictions.html#p-thinking-v2-001129",
+      "audioref": "intuitive-predictions.mp3#t=1254.880,1268.840"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "intuitive-predictions.html#p-thinking-v2-001130",
+      "audioref": "intuitive-predictions.mp3#t=1269.190,1279.580"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "intuitive-predictions.html#p-thinking-v2-001131",
+      "audioref": "intuitive-predictions.mp3#t=1279.930,1329.360"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "intuitive-predictions.html#p-thinking-v2-001132",
+      "audioref": "intuitive-predictions.mp3#t=1329.710,1397.680"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "intuitive-predictions.html#p-thinking-v2-001133",
+      "audioref": "intuitive-predictions.mp3#t=1398.030,1444.380"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "intuitive-predictions.html#p-thinking-v2-001134",
+      "audioref": "intuitive-predictions.mp3#t=1444.730,1447.170"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "intuitive-predictions.html#p-thinking-v2-001135",
+      "audioref": "intuitive-predictions.mp3#t=1447.520,1457.520"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "intuitive-predictions.html#p-thinking-v2-001136",
+      "audioref": "intuitive-predictions.mp3#t=1457.870,1468.170"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "intuitive-predictions.html#p-thinking-v2-001137",
+      "audioref": "intuitive-predictions.mp3#t=1468.520,1478.280"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "intuitive-predictions.html#p-thinking-v2-001138",
+      "audioref": "intuitive-predictions.mp3#t=1478.630,1491.580"
+    }
+  ]
+}

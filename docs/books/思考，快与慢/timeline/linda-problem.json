@@ -1,0 +1,584 @@
+{
+  "version": 2,
+  "book": "思考，快与慢",
+  "chapter": "ch18",
+  "title": "第15章 琳达问题的社会效应",
+  "audio": "linda-problem.mp3",
+  "duration": 1482.17,
+  "guided": [
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "linda-problem.html#p-thinking-v2-000881",
+      "audioref": "linda-problem.mp3#t=0.000,3.000"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "linda-problem.html#p-thinking-v2-000882",
+      "audioref": "linda-problem.mp3#t=3.350,20.080"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "linda-problem.html#p-thinking-v2-000883",
+      "audioref": "linda-problem.mp3#t=20.430,34.950"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "linda-problem.html#p-thinking-v2-000884",
+      "audioref": "linda-problem.mp3#t=35.300,48.500"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "linda-problem.html#p-thinking-v2-000885",
+      "audioref": "linda-problem.mp3#t=48.850,56.290"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "linda-problem.html#p-thinking-v2-000886",
+      "audioref": "linda-problem.mp3#t=56.640,67.630"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "linda-problem.html#p-thinking-v2-000887",
+      "audioref": "linda-problem.mp3#t=67.980,69.780"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "linda-problem.html#p-thinking-v2-000888",
+      "audioref": "linda-problem.mp3#t=70.130,73.430"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "linda-problem.html#p-thinking-v2-000889",
+      "audioref": "linda-problem.mp3#t=73.780,75.860"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "linda-problem.html#p-thinking-v2-000890",
+      "audioref": "linda-problem.mp3#t=76.210,78.850"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "linda-problem.html#p-thinking-v2-000891",
+      "audioref": "linda-problem.mp3#t=79.200,81.480"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "linda-problem.html#p-thinking-v2-000892",
+      "audioref": "linda-problem.mp3#t=81.830,84.430"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "linda-problem.html#p-thinking-v2-000893",
+      "audioref": "linda-problem.mp3#t=84.780,88.380"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "linda-problem.html#p-thinking-v2-000894",
+      "audioref": "linda-problem.mp3#t=88.730,124.110"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "linda-problem.html#p-thinking-v2-000895",
+      "audioref": "linda-problem.mp3#t=124.460,127.740"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "linda-problem.html#p-thinking-v2-000896",
+      "audioref": "linda-problem.mp3#t=128.090,153.370"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "linda-problem.html#p-thinking-v2-000897",
+      "audioref": "linda-problem.mp3#t=153.720,190.190"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "linda-problem.html#p-thinking-v2-000898",
+      "audioref": "linda-problem.mp3#t=190.540,221.490"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "linda-problem.html#p-thinking-v2-000899",
+      "audioref": "linda-problem.mp3#t=221.840,259.720"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "linda-problem.html#p-thinking-v2-000900",
+      "audioref": "linda-problem.mp3#t=260.070,295.160"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "linda-problem.html#p-thinking-v2-000901",
+      "audioref": "linda-problem.mp3#t=295.510,342.620"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "linda-problem.html#p-thinking-v2-000902",
+      "audioref": "linda-problem.mp3#t=342.970,353.960"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "linda-problem.html#p-thinking-v2-000903",
+      "audioref": "linda-problem.mp3#t=354.310,357.350"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "linda-problem.html#p-thinking-v2-000904",
+      "audioref": "linda-problem.mp3#t=357.700,359.980"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "linda-problem.html#p-thinking-v2-000905",
+      "audioref": "linda-problem.mp3#t=360.330,365.210"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "linda-problem.html#p-thinking-v2-000906",
+      "audioref": "linda-problem.mp3#t=365.560,400.030"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "linda-problem.html#p-thinking-v2-000907",
+      "audioref": "linda-problem.mp3#t=400.380,424.440"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "linda-problem.html#p-thinking-v2-000908",
+      "audioref": "linda-problem.mp3#t=424.790,459.640"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "linda-problem.html#p-thinking-v2-000909",
+      "audioref": "linda-problem.mp3#t=459.990,516.070"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "linda-problem.html#p-thinking-v2-000910",
+      "audioref": "linda-problem.mp3#t=516.420,548.400"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "linda-problem.html#p-thinking-v2-000911",
+      "audioref": "linda-problem.mp3#t=548.750,562.800"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "linda-problem.html#p-thinking-v2-000912",
+      "audioref": "linda-problem.mp3#t=563.150,568.540"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "linda-problem.html#p-thinking-v2-000913",
+      "audioref": "linda-problem.mp3#t=568.890,576.570"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "linda-problem.html#p-thinking-v2-000914",
+      "audioref": "linda-problem.mp3#t=576.920,600.230"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "linda-problem.html#p-thinking-v2-000915",
+      "audioref": "linda-problem.mp3#t=600.580,604.700"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "linda-problem.html#p-thinking-v2-000916",
+      "audioref": "linda-problem.mp3#t=605.050,608.370"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "linda-problem.html#p-thinking-v2-000917",
+      "audioref": "linda-problem.mp3#t=608.720,610.040"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "linda-problem.html#p-thinking-v2-000918",
+      "audioref": "linda-problem.mp3#t=610.390,612.230"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "linda-problem.html#p-thinking-v2-000919",
+      "audioref": "linda-problem.mp3#t=612.580,613.159"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "linda-problem.html#p-thinking-v2-000919-part2",
+      "audioref": "linda-problem.mp3#t=613.159,616.920"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "linda-problem.html#p-thinking-v2-000921",
+      "audioref": "linda-problem.mp3#t=617.270,618.429"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "linda-problem.html#p-thinking-v2-000921-part2",
+      "audioref": "linda-problem.mp3#t=618.429,620.980"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "linda-problem.html#p-thinking-v2-000923",
+      "audioref": "linda-problem.mp3#t=621.330,643.120"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "linda-problem.html#p-thinking-v2-000924",
+      "audioref": "linda-problem.mp3#t=643.470,646.350"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "linda-problem.html#p-thinking-v2-000925",
+      "audioref": "linda-problem.mp3#t=646.700,679.260"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "linda-problem.html#p-thinking-v2-000926",
+      "audioref": "linda-problem.mp3#t=679.610,707.450"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "linda-problem.html#p-thinking-v2-000927",
+      "audioref": "linda-problem.mp3#t=707.800,749.860"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "linda-problem.html#p-thinking-v2-000928",
+      "audioref": "linda-problem.mp3#t=750.210,789.040"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "linda-problem.html#p-thinking-v2-000929",
+      "audioref": "linda-problem.mp3#t=789.390,798.690"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "linda-problem.html#p-thinking-v2-000930",
+      "audioref": "linda-problem.mp3#t=799.040,806.800"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "linda-problem.html#p-thinking-v2-000931",
+      "audioref": "linda-problem.mp3#t=807.150,841.030"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "linda-problem.html#p-thinking-v2-000932",
+      "audioref": "linda-problem.mp3#t=841.380,863.900"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "linda-problem.html#p-thinking-v2-000933",
+      "audioref": "linda-problem.mp3#t=864.250,866.810"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "linda-problem.html#p-thinking-v2-000934",
+      "audioref": "linda-problem.mp3#t=867.160,869.530"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "linda-problem.html#p-thinking-v2-000935",
+      "audioref": "linda-problem.mp3#t=869.880,874.130"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "linda-problem.html#p-thinking-v2-000936",
+      "audioref": "linda-problem.mp3#t=874.480,877.680"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "linda-problem.html#p-thinking-v2-000937",
+      "audioref": "linda-problem.mp3#t=878.030,911.930"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "linda-problem.html#p-thinking-v2-000938",
+      "audioref": "linda-problem.mp3#t=912.280,949.650"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "linda-problem.html#p-thinking-v2-000939",
+      "audioref": "linda-problem.mp3#t=950.000,956.280"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "linda-problem.html#p-thinking-v2-000940",
+      "audioref": "linda-problem.mp3#t=956.630,960.710"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "linda-problem.html#p-thinking-v2-000941",
+      "audioref": "linda-problem.mp3#t=961.060,967.600"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "linda-problem.html#p-thinking-v2-000942",
+      "audioref": "linda-problem.mp3#t=967.950,1013.610"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "linda-problem.html#p-thinking-v2-000943",
+      "audioref": "linda-problem.mp3#t=1013.960,1024.410"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "linda-problem.html#p-thinking-v2-000944",
+      "audioref": "linda-problem.mp3#t=1024.760,1034.690"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "linda-problem.html#p-thinking-v2-000945",
+      "audioref": "linda-problem.mp3#t=1035.040,1041.000"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "linda-problem.html#p-thinking-v2-000946",
+      "audioref": "linda-problem.mp3#t=1041.350,1049.690"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "linda-problem.html#p-thinking-v2-000947",
+      "audioref": "linda-problem.mp3#t=1050.040,1061.240"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "linda-problem.html#p-thinking-v2-000948",
+      "audioref": "linda-problem.mp3#t=1061.590,1066.470"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "linda-problem.html#p-thinking-v2-000949",
+      "audioref": "linda-problem.mp3#t=1066.820,1073.540"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "linda-problem.html#p-thinking-v2-000950",
+      "audioref": "linda-problem.mp3#t=1073.890,1080.930"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "linda-problem.html#p-thinking-v2-000951",
+      "audioref": "linda-problem.mp3#t=1081.280,1147.020"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "linda-problem.html#p-thinking-v2-000952",
+      "audioref": "linda-problem.mp3#t=1147.370,1193.190"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "linda-problem.html#p-thinking-v2-000953",
+      "audioref": "linda-problem.mp3#t=1193.540,1233.680"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "linda-problem.html#p-thinking-v2-000954",
+      "audioref": "linda-problem.mp3#t=1234.030,1280.650"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "linda-problem.html#p-thinking-v2-000955",
+      "audioref": "linda-problem.mp3#t=1281.000,1308.690"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "linda-problem.html#p-thinking-v2-000956",
+      "audioref": "linda-problem.mp3#t=1309.040,1377.360"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "linda-problem.html#p-thinking-v2-000957",
+      "audioref": "linda-problem.mp3#t=1377.710,1415.070"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "linda-problem.html#p-thinking-v2-000958",
+      "audioref": "linda-problem.mp3#t=1415.420,1446.160"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "linda-problem.html#p-thinking-v2-000959",
+      "audioref": "linda-problem.mp3#t=1446.510,1448.610"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "linda-problem.html#p-thinking-v2-000960",
+      "audioref": "linda-problem.mp3#t=1448.960,1459.430"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "linda-problem.html#p-thinking-v2-000961",
+      "audioref": "linda-problem.mp3#t=1459.780,1469.430"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "linda-problem.html#p-thinking-v2-000962",
+      "audioref": "linda-problem.mp3#t=1469.780,1482.170"
+    }
+  ]
+}

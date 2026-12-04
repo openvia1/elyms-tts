@@ -1,0 +1,255 @@
+{
+  "version": 2,
+  "book": "思考，快与慢",
+  "chapter": "ch04",
+  "title": "第2章 电影的主角与配角",
+  "audio": "attention-and-effort.mp3",
+  "duration": 1184.49,
+  "guided": [
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "attention-and-effort.html#p-thinking-v2-000205",
+      "audioref": "attention-and-effort.mp3#t=0.000,3.480"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "attention-and-effort.html#p-thinking-v2-000206",
+      "audioref": "attention-and-effort.mp3#t=3.830,48.440"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "attention-and-effort.html#p-thinking-v2-000207",
+      "audioref": "attention-and-effort.mp3#t=48.790,51.950"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "attention-and-effort.html#p-thinking-v2-000208",
+      "audioref": "attention-and-effort.mp3#t=52.300,74.950"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "attention-and-effort.html#p-thinking-v2-000209",
+      "audioref": "attention-and-effort.mp3#t=75.300,103.680"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "attention-and-effort.html#p-thinking-v2-000210",
+      "audioref": "attention-and-effort.mp3#t=104.030,112.900"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "attention-and-effort.html#p-thinking-v2-000211",
+      "audioref": "attention-and-effort.mp3#t=113.250,138.950"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "attention-and-effort.html#p-thinking-v2-000212",
+      "audioref": "attention-and-effort.mp3#t=139.300,206.700"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "attention-and-effort.html#p-thinking-v2-000213",
+      "audioref": "attention-and-effort.mp3#t=207.050,242.030"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "attention-and-effort.html#p-thinking-v2-000214",
+      "audioref": "attention-and-effort.mp3#t=242.380,279.090"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "attention-and-effort.html#p-thinking-v2-000215",
+      "audioref": "attention-and-effort.mp3#t=279.440,375.080"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "attention-and-effort.html#p-thinking-v2-000216",
+      "audioref": "attention-and-effort.mp3#t=375.430,421.770"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "attention-and-effort.html#p-thinking-v2-000217",
+      "audioref": "attention-and-effort.mp3#t=422.120,430.210"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "attention-and-effort.html#p-thinking-v2-000218",
+      "audioref": "attention-and-effort.mp3#t=430.560,486.020"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "attention-and-effort.html#p-thinking-v2-000219",
+      "audioref": "attention-and-effort.mp3#t=486.370,494.820"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "attention-and-effort.html#p-thinking-v2-000220",
+      "audioref": "attention-and-effort.mp3#t=495.170,574.550"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "attention-and-effort.html#p-thinking-v2-000221",
+      "audioref": "attention-and-effort.mp3#t=574.900,617.000"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "attention-and-effort.html#p-thinking-v2-000222",
+      "audioref": "attention-and-effort.mp3#t=617.350,644.420"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "attention-and-effort.html#p-thinking-v2-000223",
+      "audioref": "attention-and-effort.mp3#t=644.770,670.460"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "attention-and-effort.html#p-thinking-v2-000224",
+      "audioref": "attention-and-effort.mp3#t=670.810,701.820"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "attention-and-effort.html#p-thinking-v2-000225",
+      "audioref": "attention-and-effort.mp3#t=702.170,736.340"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "attention-and-effort.html#p-thinking-v2-000226",
+      "audioref": "attention-and-effort.mp3#t=736.690,784.050"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "attention-and-effort.html#p-thinking-v2-000227",
+      "audioref": "attention-and-effort.mp3#t=784.400,853.370"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "attention-and-effort.html#p-thinking-v2-000228",
+      "audioref": "attention-and-effort.mp3#t=853.720,855.840"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "attention-and-effort.html#p-thinking-v2-000229",
+      "audioref": "attention-and-effort.mp3#t=856.190,872.930"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "attention-and-effort.html#p-thinking-v2-000230",
+      "audioref": "attention-and-effort.mp3#t=873.280,942.550"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "attention-and-effort.html#p-thinking-v2-000231",
+      "audioref": "attention-and-effort.mp3#t=942.900,994.270"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "attention-and-effort.html#p-thinking-v2-000232",
+      "audioref": "attention-and-effort.mp3#t=994.620,1077.550"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "attention-and-effort.html#p-thinking-v2-000233",
+      "audioref": "attention-and-effort.mp3#t=1077.900,1117.480"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "attention-and-effort.html#p-thinking-v2-000234",
+      "audioref": "attention-and-effort.mp3#t=1117.830,1153.460"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "attention-and-effort.html#p-thinking-v2-000235",
+      "audioref": "attention-and-effort.mp3#t=1153.810,1156.250"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "attention-and-effort.html#p-thinking-v2-000236",
+      "audioref": "attention-and-effort.mp3#t=1156.600,1163.770"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "attention-and-effort.html#p-thinking-v2-000237",
+      "audioref": "attention-and-effort.mp3#t=1164.120,1168.640"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "attention-and-effort.html#p-thinking-v2-000238",
+      "audioref": "attention-and-effort.mp3#t=1168.990,1176.370"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "attention-and-effort.html#p-thinking-v2-000239",
+      "audioref": "attention-and-effort.mp3#t=1176.720,1184.490"
+    }
+  ]
+}

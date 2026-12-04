@@ -1,0 +1,458 @@
+{
+  "version": 2,
+  "book": "信息简史",
+  "chapter": "ch10",
+  "title": "第9章 熵及其妖（你无法通过搅拌将果酱和布丁区分开来）",
+  "audio": "entropy-and-its-demons.mp3",
+  "duration": 2322.53,
+  "guided": [
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "entropy-and-its-demons.html#p-info-history-v2-001034",
+      "audioref": "entropy-and-its-demons.mp3#t=0.000,5.680"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "entropy-and-its-demons.html#p-info-history-v2-001035",
+      "audioref": "entropy-and-its-demons.mp3#t=6.030,9.350"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "entropy-and-its-demons.html#p-info-history-v2-001036",
+      "audioref": "entropy-and-its-demons.mp3#t=9.700,46.700"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "entropy-and-its-demons.html#p-info-history-v2-001037",
+      "audioref": "entropy-and-its-demons.mp3#t=47.050,53.010"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "entropy-and-its-demons.html#p-info-history-v2-001038",
+      "audioref": "entropy-and-its-demons.mp3#t=53.360,66.890"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "entropy-and-its-demons.html#p-info-history-v2-001039",
+      "audioref": "entropy-and-its-demons.mp3#t=67.240,132.260"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "entropy-and-its-demons.html#p-info-history-v2-001040",
+      "audioref": "entropy-and-its-demons.mp3#t=132.610,160.810"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "entropy-and-its-demons.html#p-info-history-v2-001041",
+      "audioref": "entropy-and-its-demons.mp3#t=161.160,165.960"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "entropy-and-its-demons.html#p-info-history-v2-001042",
+      "audioref": "entropy-and-its-demons.mp3#t=166.310,177.890"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "entropy-and-its-demons.html#p-info-history-v2-001043",
+      "audioref": "entropy-and-its-demons.mp3#t=178.240,200.550"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "entropy-and-its-demons.html#p-info-history-v2-001044",
+      "audioref": "entropy-and-its-demons.mp3#t=200.900,235.680"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "entropy-and-its-demons.html#p-info-history-v2-001045",
+      "audioref": "entropy-and-its-demons.mp3#t=236.030,242.330"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "entropy-and-its-demons.html#p-info-history-v2-001046",
+      "audioref": "entropy-and-its-demons.mp3#t=242.680,245.600"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "entropy-and-its-demons.html#p-info-history-v2-001047",
+      "audioref": "entropy-and-its-demons.mp3#t=245.950,248.710"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "entropy-and-its-demons.html#p-info-history-v2-001048",
+      "audioref": "entropy-and-its-demons.mp3#t=249.060,271.760"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "entropy-and-its-demons.html#p-info-history-v2-001049",
+      "audioref": "entropy-and-its-demons.mp3#t=272.110,335.270"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "entropy-and-its-demons.html#p-info-history-v2-001050",
+      "audioref": "entropy-and-its-demons.mp3#t=335.620,391.880"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "entropy-and-its-demons.html#p-info-history-v2-001051",
+      "audioref": "entropy-and-its-demons.mp3#t=392.230,428.450"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "entropy-and-its-demons.html#p-info-history-v2-001052",
+      "audioref": "entropy-and-its-demons.mp3#t=428.800,443.420"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "entropy-and-its-demons.html#p-info-history-v2-001053",
+      "audioref": "entropy-and-its-demons.mp3#t=443.770,487.510"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "entropy-and-its-demons.html#p-info-history-v2-001054",
+      "audioref": "entropy-and-its-demons.mp3#t=487.860,546.760"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "entropy-and-its-demons.html#p-info-history-v2-001055",
+      "audioref": "entropy-and-its-demons.mp3#t=547.110,566.060"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "entropy-and-its-demons.html#p-info-history-v2-001056",
+      "audioref": "entropy-and-its-demons.mp3#t=566.410,590.970"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "entropy-and-its-demons.html#p-info-history-v2-001057",
+      "audioref": "entropy-and-its-demons.mp3#t=591.320,670.770"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "entropy-and-its-demons.html#p-info-history-v2-001058",
+      "audioref": "entropy-and-its-demons.mp3#t=671.120,677.500"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "entropy-and-its-demons.html#p-info-history-v2-001059",
+      "audioref": "entropy-and-its-demons.mp3#t=677.850,688.670"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "entropy-and-its-demons.html#p-info-history-v2-001060",
+      "audioref": "entropy-and-its-demons.mp3#t=689.020,736.230"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "entropy-and-its-demons.html#p-info-history-v2-001061",
+      "audioref": "entropy-and-its-demons.mp3#t=736.580,771.170"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "entropy-and-its-demons.html#p-info-history-v2-001062",
+      "audioref": "entropy-and-its-demons.mp3#t=771.520,830.320"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "entropy-and-its-demons.html#p-info-history-v2-001063",
+      "audioref": "entropy-and-its-demons.mp3#t=830.670,863.150"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "entropy-and-its-demons.html#p-info-history-v2-001064",
+      "audioref": "entropy-and-its-demons.mp3#t=863.500,895.100"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "entropy-and-its-demons.html#p-info-history-v2-001065",
+      "audioref": "entropy-and-its-demons.mp3#t=895.450,939.730"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "entropy-and-its-demons.html#p-info-history-v2-001066",
+      "audioref": "entropy-and-its-demons.mp3#t=940.080,992.390"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "entropy-and-its-demons.html#p-info-history-v2-001067",
+      "audioref": "entropy-and-its-demons.mp3#t=992.740,1031.590"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "entropy-and-its-demons.html#p-info-history-v2-001068",
+      "audioref": "entropy-and-its-demons.mp3#t=1031.940,1098.600"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "entropy-and-its-demons.html#p-info-history-v2-001069",
+      "audioref": "entropy-and-its-demons.mp3#t=1098.950,1118.620"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "entropy-and-its-demons.html#p-info-history-v2-001070",
+      "audioref": "entropy-and-its-demons.mp3#t=1118.970,1126.410"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "entropy-and-its-demons.html#p-info-history-v2-001071",
+      "audioref": "entropy-and-its-demons.mp3#t=1126.760,1182.660"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "entropy-and-its-demons.html#p-info-history-v2-001072",
+      "audioref": "entropy-and-its-demons.mp3#t=1183.010,1269.110"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "entropy-and-its-demons.html#p-info-history-v2-001073",
+      "audioref": "entropy-and-its-demons.mp3#t=1269.460,1307.630"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "entropy-and-its-demons.html#p-info-history-v2-001074",
+      "audioref": "entropy-and-its-demons.mp3#t=1307.980,1367.610"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "entropy-and-its-demons.html#p-info-history-v2-001075",
+      "audioref": "entropy-and-its-demons.mp3#t=1367.960,1394.950"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "entropy-and-its-demons.html#p-info-history-v2-001076",
+      "audioref": "entropy-and-its-demons.mp3#t=1395.300,1413.970"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "entropy-and-its-demons.html#p-info-history-v2-001077",
+      "audioref": "entropy-and-its-demons.mp3#t=1414.320,1434.510"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "entropy-and-its-demons.html#p-info-history-v2-001078",
+      "audioref": "entropy-and-its-demons.mp3#t=1434.860,1460.260"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "entropy-and-its-demons.html#p-info-history-v2-001079",
+      "audioref": "entropy-and-its-demons.mp3#t=1460.610,1493.710"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "entropy-and-its-demons.html#p-info-history-v2-001080",
+      "audioref": "entropy-and-its-demons.mp3#t=1494.060,1512.510"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "entropy-and-its-demons.html#p-info-history-v2-001081",
+      "audioref": "entropy-and-its-demons.mp3#t=1512.860,1539.980"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "entropy-and-its-demons.html#p-info-history-v2-001082",
+      "audioref": "entropy-and-its-demons.mp3#t=1540.330,1635.670"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "entropy-and-its-demons.html#p-info-history-v2-001083",
+      "audioref": "entropy-and-its-demons.mp3#t=1636.020,1726.210"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "entropy-and-its-demons.html#p-info-history-v2-001084",
+      "audioref": "entropy-and-its-demons.mp3#t=1726.560,1752.800"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "entropy-and-its-demons.html#p-info-history-v2-001085",
+      "audioref": "entropy-and-its-demons.mp3#t=1753.150,1825.050"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "entropy-and-its-demons.html#p-info-history-v2-001086",
+      "audioref": "entropy-and-its-demons.mp3#t=1825.400,1868.080"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "entropy-and-its-demons.html#p-info-history-v2-001087",
+      "audioref": "entropy-and-its-demons.mp3#t=1868.430,1880.570"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "entropy-and-its-demons.html#p-info-history-v2-001088",
+      "audioref": "entropy-and-its-demons.mp3#t=1880.920,1920.910"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "entropy-and-its-demons.html#p-info-history-v2-001089",
+      "audioref": "entropy-and-its-demons.mp3#t=1921.260,1984.620"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "entropy-and-its-demons.html#p-info-history-v2-001090",
+      "audioref": "entropy-and-its-demons.mp3#t=1984.970,2067.040"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "entropy-and-its-demons.html#p-info-history-v2-001091",
+      "audioref": "entropy-and-its-demons.mp3#t=2067.390,2136.940"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "entropy-and-its-demons.html#p-info-history-v2-001092",
+      "audioref": "entropy-and-its-demons.mp3#t=2137.290,2157.620"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "entropy-and-its-demons.html#p-info-history-v2-001093",
+      "audioref": "entropy-and-its-demons.mp3#t=2157.970,2198.910"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "entropy-and-its-demons.html#p-info-history-v2-001094",
+      "audioref": "entropy-and-its-demons.mp3#t=2199.260,2225.380"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "entropy-and-its-demons.html#p-info-history-v2-001095",
+      "audioref": "entropy-and-its-demons.mp3#t=2225.730,2256.610"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "entropy-and-its-demons.html#p-info-history-v2-001096",
+      "audioref": "entropy-and-its-demons.mp3#t=2256.960,2289.500"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "entropy-and-its-demons.html#p-info-history-v2-001097",
+      "audioref": "entropy-and-its-demons.mp3#t=2289.850,2322.180"
+    }
+  ]
+}

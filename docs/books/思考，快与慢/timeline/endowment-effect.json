@@ -1,0 +1,395 @@
+{
+  "version": 2,
+  "book": "思考，快与慢",
+  "chapter": "ch32",
+  "title": "第27章 禀赋效应与市场交易",
+  "audio": "endowment-effect.mp3",
+  "duration": 1571.39,
+  "guided": [
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "endowment-effect.html#p-thinking-v2-001564",
+      "audioref": "endowment-effect.mp3#t=0.000,3.560"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "endowment-effect.html#p-thinking-v2-001565",
+      "audioref": "endowment-effect.mp3#t=3.910,4.551"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "endowment-effect.html#p-thinking-v2-001565-part2",
+      "audioref": "endowment-effect.mp3#t=4.551,13.740"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "endowment-effect.html#p-thinking-v2-001567",
+      "audioref": "endowment-effect.mp3#t=14.090,27.780"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "endowment-effect.html#p-thinking-v2-001568",
+      "audioref": "endowment-effect.mp3#t=28.130,82.230"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "endowment-effect.html#p-thinking-v2-001569",
+      "audioref": "endowment-effect.mp3#t=82.580,124.630"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "endowment-effect.html#p-thinking-v2-001570",
+      "audioref": "endowment-effect.mp3#t=124.980,176.410"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "endowment-effect.html#p-thinking-v2-001571",
+      "audioref": "endowment-effect.mp3#t=176.760,204.490"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "endowment-effect.html#p-thinking-v2-001572",
+      "audioref": "endowment-effect.mp3#t=204.840,242.610"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "endowment-effect.html#p-thinking-v2-001573",
+      "audioref": "endowment-effect.mp3#t=242.960,293.100"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "endowment-effect.html#p-thinking-v2-001574",
+      "audioref": "endowment-effect.mp3#t=293.450,318.650"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "endowment-effect.html#p-thinking-v2-001575",
+      "audioref": "endowment-effect.mp3#t=319.000,327.980"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "endowment-effect.html#p-thinking-v2-001576",
+      "audioref": "endowment-effect.mp3#t=328.330,331.010"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "endowment-effect.html#p-thinking-v2-001577",
+      "audioref": "endowment-effect.mp3#t=331.360,331.952"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "endowment-effect.html#p-thinking-v2-001577-part2",
+      "audioref": "endowment-effect.mp3#t=331.952,335.800"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "endowment-effect.html#p-thinking-v2-001579",
+      "audioref": "endowment-effect.mp3#t=336.150,343.550"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "endowment-effect.html#p-thinking-v2-001580",
+      "audioref": "endowment-effect.mp3#t=343.900,347.540"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "endowment-effect.html#p-thinking-v2-001581",
+      "audioref": "endowment-effect.mp3#t=347.890,352.720"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "endowment-effect.html#p-thinking-v2-001582",
+      "audioref": "endowment-effect.mp3#t=353.070,383.100"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "endowment-effect.html#p-thinking-v2-001583",
+      "audioref": "endowment-effect.mp3#t=383.450,421.230"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "endowment-effect.html#p-thinking-v2-001584",
+      "audioref": "endowment-effect.mp3#t=421.580,437.580"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "endowment-effect.html#p-thinking-v2-001585",
+      "audioref": "endowment-effect.mp3#t=437.930,441.170"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "endowment-effect.html#p-thinking-v2-001586",
+      "audioref": "endowment-effect.mp3#t=441.520,482.430"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "endowment-effect.html#p-thinking-v2-001587",
+      "audioref": "endowment-effect.mp3#t=482.780,555.400"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "endowment-effect.html#p-thinking-v2-001588",
+      "audioref": "endowment-effect.mp3#t=555.750,613.640"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "endowment-effect.html#p-thinking-v2-001589",
+      "audioref": "endowment-effect.mp3#t=613.990,694.620"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "endowment-effect.html#p-thinking-v2-001590",
+      "audioref": "endowment-effect.mp3#t=694.970,738.030"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "endowment-effect.html#p-thinking-v2-001591",
+      "audioref": "endowment-effect.mp3#t=738.380,784.200"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "endowment-effect.html#p-thinking-v2-001592",
+      "audioref": "endowment-effect.mp3#t=784.550,823.230"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "endowment-effect.html#p-thinking-v2-001593",
+      "audioref": "endowment-effect.mp3#t=823.580,873.340"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "endowment-effect.html#p-thinking-v2-001594",
+      "audioref": "endowment-effect.mp3#t=873.690,931.830"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "endowment-effect.html#p-thinking-v2-001595",
+      "audioref": "endowment-effect.mp3#t=932.180,1008.180"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "endowment-effect.html#p-thinking-v2-001596",
+      "audioref": "endowment-effect.mp3#t=1008.530,1035.270"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "endowment-effect.html#p-thinking-v2-001597",
+      "audioref": "endowment-effect.mp3#t=1035.620,1037.380"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "endowment-effect.html#p-thinking-v2-001598",
+      "audioref": "endowment-effect.mp3#t=1037.730,1040.290"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "endowment-effect.html#p-thinking-v2-001599",
+      "audioref": "endowment-effect.mp3#t=1040.640,1042.400"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "endowment-effect.html#p-thinking-v2-001600",
+      "audioref": "endowment-effect.mp3#t=1042.750,1121.680"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "endowment-effect.html#p-thinking-v2-001601",
+      "audioref": "endowment-effect.mp3#t=1122.030,1168.400"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "endowment-effect.html#p-thinking-v2-001602",
+      "audioref": "endowment-effect.mp3#t=1168.750,1214.150"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "endowment-effect.html#p-thinking-v2-001603",
+      "audioref": "endowment-effect.mp3#t=1214.500,1216.580"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "endowment-effect.html#p-thinking-v2-001604",
+      "audioref": "endowment-effect.mp3#t=1216.930,1269.690"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "endowment-effect.html#p-thinking-v2-001605",
+      "audioref": "endowment-effect.mp3#t=1270.040,1292.330"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "endowment-effect.html#p-thinking-v2-001606",
+      "audioref": "endowment-effect.mp3#t=1292.680,1327.390"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "endowment-effect.html#p-thinking-v2-001607",
+      "audioref": "endowment-effect.mp3#t=1327.740,1379.960"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "endowment-effect.html#p-thinking-v2-001608",
+      "audioref": "endowment-effect.mp3#t=1380.310,1419.990"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "endowment-effect.html#p-thinking-v2-001609",
+      "audioref": "endowment-effect.mp3#t=1420.340,1440.730"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "endowment-effect.html#p-thinking-v2-001610",
+      "audioref": "endowment-effect.mp3#t=1441.080,1473.710"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "endowment-effect.html#p-thinking-v2-001611",
+      "audioref": "endowment-effect.mp3#t=1474.060,1499.030"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "endowment-effect.html#p-thinking-v2-001612",
+      "audioref": "endowment-effect.mp3#t=1499.380,1535.550"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "endowment-effect.html#p-thinking-v2-001613",
+      "audioref": "endowment-effect.mp3#t=1535.900,1537.900"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "endowment-effect.html#p-thinking-v2-001614",
+      "audioref": "endowment-effect.mp3#t=1538.250,1546.000"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "endowment-effect.html#p-thinking-v2-001615",
+      "audioref": "endowment-effect.mp3#t=1546.350,1556.780"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "endowment-effect.html#p-thinking-v2-001616",
+      "audioref": "endowment-effect.mp3#t=1557.130,1559.970"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "endowment-effect.html#p-thinking-v2-001617",
+      "audioref": "endowment-effect.mp3#t=1560.320,1567.160"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "endowment-effect.html#p-thinking-v2-001618",
+      "audioref": "endowment-effect.mp3#t=1567.510,1571.390"
+    }
+  ]
+}

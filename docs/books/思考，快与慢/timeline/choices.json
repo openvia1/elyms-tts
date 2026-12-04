@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "book": "思考，快与慢",
+  "chapter": "ch29",
+  "title": "第四部分 选择与风险",
+  "audio": "choices.mp3",
+  "duration": 2.4,
+  "guided": [
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "choices.html#p-thinking-v2-001434",
+      "audioref": "choices.mp3#t=0.000,2.400"
+    }
+  ]
+}

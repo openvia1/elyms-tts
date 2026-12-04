@@ -1,0 +1,346 @@
+{
+  "version": 2,
+  "book": "思考，快与慢",
+  "chapter": "ch10",
+  "title": "第8章 我们究竟是如何作出判断的？",
+  "audio": "how-judgments-happen.mp3",
+  "duration": 1060.55,
+  "guided": [
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "how-judgments-happen.html#p-thinking-v2-000486",
+      "audioref": "how-judgments-happen.mp3#t=0.000,3.560"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "how-judgments-happen.html#p-thinking-v2-000487",
+      "audioref": "how-judgments-happen.mp3#t=3.910,99.600"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "how-judgments-happen.html#p-thinking-v2-000488",
+      "audioref": "how-judgments-happen.mp3#t=99.950,105.190"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "how-judgments-happen.html#p-thinking-v2-000489",
+      "audioref": "how-judgments-happen.mp3#t=105.540,149.070"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "how-judgments-happen.html#p-thinking-v2-000490",
+      "audioref": "how-judgments-happen.mp3#t=149.420,219.020"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "how-judgments-happen.html#p-thinking-v2-000491",
+      "audioref": "how-judgments-happen.mp3#t=219.370,300.630"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "how-judgments-happen.html#p-thinking-v2-000492",
+      "audioref": "how-judgments-happen.mp3#t=300.980,352.230"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "how-judgments-happen.html#p-thinking-v2-000493",
+      "audioref": "how-judgments-happen.mp3#t=352.580,396.690"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "how-judgments-happen.html#p-thinking-v2-000494",
+      "audioref": "how-judgments-happen.mp3#t=397.040,425.090"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "how-judgments-happen.html#p-thinking-v2-000495",
+      "audioref": "how-judgments-happen.mp3#t=425.440,433.080"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "how-judgments-happen.html#p-thinking-v2-000496",
+      "audioref": "how-judgments-happen.mp3#t=433.430,453.950"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "how-judgments-happen.html#p-thinking-v2-000497",
+      "audioref": "how-judgments-happen.mp3#t=454.300,466.300"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "how-judgments-happen.html#p-thinking-v2-000498",
+      "audioref": "how-judgments-happen.mp3#t=466.650,470.290"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "how-judgments-happen.html#p-thinking-v2-000499",
+      "audioref": "how-judgments-happen.mp3#t=470.640,476.150"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "how-judgments-happen.html#p-thinking-v2-000500",
+      "audioref": "how-judgments-happen.mp3#t=476.500,530.070"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "how-judgments-happen.html#p-thinking-v2-000501",
+      "audioref": "how-judgments-happen.mp3#t=530.420,551.620"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "how-judgments-happen.html#p-thinking-v2-000502",
+      "audioref": "how-judgments-happen.mp3#t=551.970,580.090"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "how-judgments-happen.html#p-thinking-v2-000503",
+      "audioref": "how-judgments-happen.mp3#t=580.440,643.490"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "how-judgments-happen.html#p-thinking-v2-000504",
+      "audioref": "how-judgments-happen.mp3#t=643.840,645.800"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "how-judgments-happen.html#p-thinking-v2-000505",
+      "audioref": "how-judgments-happen.mp3#t=646.150,680.300"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "how-judgments-happen.html#p-thinking-v2-000506",
+      "audioref": "how-judgments-happen.mp3#t=680.650,724.600"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "how-judgments-happen.html#p-thinking-v2-000507",
+      "audioref": "how-judgments-happen.mp3#t=724.950,728.510"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "how-judgments-happen.html#p-thinking-v2-000508",
+      "audioref": "how-judgments-happen.mp3#t=728.860,731.100"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "how-judgments-happen.html#p-thinking-v2-000509",
+      "audioref": "how-judgments-happen.mp3#t=731.450,736.650"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "how-judgments-happen.html#p-thinking-v2-000510",
+      "audioref": "how-judgments-happen.mp3#t=737.000,741.600"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "how-judgments-happen.html#p-thinking-v2-000511",
+      "audioref": "how-judgments-happen.mp3#t=741.950,759.880"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "how-judgments-happen.html#p-thinking-v2-000512",
+      "audioref": "how-judgments-happen.mp3#t=760.230,764.150"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "how-judgments-happen.html#p-thinking-v2-000513",
+      "audioref": "how-judgments-happen.mp3#t=764.500,768.860"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "how-judgments-happen.html#p-thinking-v2-000514",
+      "audioref": "how-judgments-happen.mp3#t=769.210,774.930"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "how-judgments-happen.html#p-thinking-v2-000515",
+      "audioref": "how-judgments-happen.mp3#t=775.280,814.580"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "how-judgments-happen.html#p-thinking-v2-000516",
+      "audioref": "how-judgments-happen.mp3#t=814.930,818.210"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "how-judgments-happen.html#p-thinking-v2-000517",
+      "audioref": "how-judgments-happen.mp3#t=818.560,861.910"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "how-judgments-happen.html#p-thinking-v2-000518",
+      "audioref": "how-judgments-happen.mp3#t=862.260,899.600"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "how-judgments-happen.html#p-thinking-v2-000519",
+      "audioref": "how-judgments-happen.mp3#t=899.950,908.890"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "how-judgments-happen.html#p-thinking-v2-000520",
+      "audioref": "how-judgments-happen.mp3#t=909.240,910.822"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "how-judgments-happen.html#p-thinking-v2-000520-part2",
+      "audioref": "how-judgments-happen.mp3#t=910.822,912.404"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "how-judgments-happen.html#p-thinking-v2-000520-part3",
+      "audioref": "how-judgments-happen.mp3#t=912.404,949.780"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "how-judgments-happen.html#p-thinking-v2-000523",
+      "audioref": "how-judgments-happen.mp3#t=950.130,963.470"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "how-judgments-happen.html#p-thinking-v2-000524",
+      "audioref": "how-judgments-happen.mp3#t=963.820,965.420"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "how-judgments-happen.html#p-thinking-v2-000525",
+      "audioref": "how-judgments-happen.mp3#t=965.770,967.410"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "how-judgments-happen.html#p-thinking-v2-000526",
+      "audioref": "how-judgments-happen.mp3#t=967.760,970.200"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "how-judgments-happen.html#p-thinking-v2-000527",
+      "audioref": "how-judgments-happen.mp3#t=970.550,1012.350"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "how-judgments-happen.html#p-thinking-v2-000528",
+      "audioref": "how-judgments-happen.mp3#t=1012.700,1014.340"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "how-judgments-happen.html#p-thinking-v2-000529",
+      "audioref": "how-judgments-happen.mp3#t=1014.690,1024.780"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "how-judgments-happen.html#p-thinking-v2-000530",
+      "audioref": "how-judgments-happen.mp3#t=1025.130,1033.920"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "how-judgments-happen.html#p-thinking-v2-000531",
+      "audioref": "how-judgments-happen.mp3#t=1034.270,1043.950"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "how-judgments-happen.html#p-thinking-v2-000532",
+      "audioref": "how-judgments-happen.mp3#t=1044.300,1055.390"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "how-judgments-happen.html#p-thinking-v2-000533",
+      "audioref": "how-judgments-happen.mp3#t=1055.740,1060.550"
+    }
+  ]
+}

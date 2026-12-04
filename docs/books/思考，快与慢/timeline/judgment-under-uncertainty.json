@@ -1,0 +1,507 @@
+{
+  "version": 2,
+  "book": "思考，快与慢",
+  "chapter": "ch46",
+  "title": "附录A 不确定性下的判断：启发法和偏见",
+  "audio": "judgment-under-uncertainty.mp3",
+  "duration": 2777.94,
+  "guided": [
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "judgment-under-uncertainty.html#p-thinking-v2-002234",
+      "audioref": "judgment-under-uncertainty.mp3#t=0.000,3.840"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "judgment-under-uncertainty.html#p-thinking-v2-002235",
+      "audioref": "judgment-under-uncertainty.mp3#t=4.190,28.000"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "judgment-under-uncertainty.html#p-thinking-v2-002236",
+      "audioref": "judgment-under-uncertainty.mp3#t=28.350,56.790"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "judgment-under-uncertainty.html#p-thinking-v2-002237",
+      "audioref": "judgment-under-uncertainty.mp3#t=57.140,80.600"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "judgment-under-uncertainty.html#p-thinking-v2-002238",
+      "audioref": "judgment-under-uncertainty.mp3#t=80.950,150.370"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "judgment-under-uncertainty.html#p-thinking-v2-002239",
+      "audioref": "judgment-under-uncertainty.mp3#t=150.720,151.350"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "judgment-under-uncertainty.html#p-thinking-v2-002239-part2",
+      "audioref": "judgment-under-uncertainty.mp3#t=151.350,187.030"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "judgment-under-uncertainty.html#p-thinking-v2-002241",
+      "audioref": "judgment-under-uncertainty.mp3#t=187.380,255.810"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "judgment-under-uncertainty.html#p-thinking-v2-002242",
+      "audioref": "judgment-under-uncertainty.mp3#t=256.160,376.780"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "judgment-under-uncertainty.html#p-thinking-v2-002243",
+      "audioref": "judgment-under-uncertainty.mp3#t=377.130,403.550"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "judgment-under-uncertainty.html#p-thinking-v2-002244",
+      "audioref": "judgment-under-uncertainty.mp3#t=403.900,415.000"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "judgment-under-uncertainty.html#p-thinking-v2-002245",
+      "audioref": "judgment-under-uncertainty.mp3#t=415.350,457.300"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "judgment-under-uncertainty.html#p-thinking-v2-002246",
+      "audioref": "judgment-under-uncertainty.mp3#t=457.650,528.540"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "judgment-under-uncertainty.html#p-thinking-v2-002247",
+      "audioref": "judgment-under-uncertainty.mp3#t=528.890,552.700"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "judgment-under-uncertainty.html#p-thinking-v2-002248",
+      "audioref": "judgment-under-uncertainty.mp3#t=553.050,563.040"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "judgment-under-uncertainty.html#p-thinking-v2-002249",
+      "audioref": "judgment-under-uncertainty.mp3#t=563.390,565.430"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "judgment-under-uncertainty.html#p-thinking-v2-002250",
+      "audioref": "judgment-under-uncertainty.mp3#t=565.780,567.820"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "judgment-under-uncertainty.html#p-thinking-v2-002251",
+      "audioref": "judgment-under-uncertainty.mp3#t=568.170,572.810"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "judgment-under-uncertainty.html#p-thinking-v2-002252",
+      "audioref": "judgment-under-uncertainty.mp3#t=573.160,577.080"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "judgment-under-uncertainty.html#p-thinking-v2-002253",
+      "audioref": "judgment-under-uncertainty.mp3#t=577.430,611.120"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "judgment-under-uncertainty.html#p-thinking-v2-002254",
+      "audioref": "judgment-under-uncertainty.mp3#t=611.470,620.390"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "judgment-under-uncertainty.html#p-thinking-v2-002255",
+      "audioref": "judgment-under-uncertainty.mp3#t=620.740,622.260"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "judgment-under-uncertainty.html#p-thinking-v2-002256",
+      "audioref": "judgment-under-uncertainty.mp3#t=622.610,651.900"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "judgment-under-uncertainty.html#p-thinking-v2-002257",
+      "audioref": "judgment-under-uncertainty.mp3#t=652.250,702.830"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "judgment-under-uncertainty.html#p-thinking-v2-002258",
+      "audioref": "judgment-under-uncertainty.mp3#t=703.180,783.680"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "judgment-under-uncertainty.html#p-thinking-v2-002259",
+      "audioref": "judgment-under-uncertainty.mp3#t=784.030,826.420"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "judgment-under-uncertainty.html#p-thinking-v2-002260",
+      "audioref": "judgment-under-uncertainty.mp3#t=826.770,877.530"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "judgment-under-uncertainty.html#p-thinking-v2-002261",
+      "audioref": "judgment-under-uncertainty.mp3#t=877.880,917.870"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "judgment-under-uncertainty.html#p-thinking-v2-002262",
+      "audioref": "judgment-under-uncertainty.mp3#t=918.220,972.380"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "judgment-under-uncertainty.html#p-thinking-v2-002263",
+      "audioref": "judgment-under-uncertainty.mp3#t=972.730,1044.570"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "judgment-under-uncertainty.html#p-thinking-v2-002264",
+      "audioref": "judgment-under-uncertainty.mp3#t=1044.920,1090.640"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "judgment-under-uncertainty.html#p-thinking-v2-002265",
+      "audioref": "judgment-under-uncertainty.mp3#t=1090.990,1139.320"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "judgment-under-uncertainty.html#p-thinking-v2-002266",
+      "audioref": "judgment-under-uncertainty.mp3#t=1139.670,1183.760"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "judgment-under-uncertainty.html#p-thinking-v2-002267",
+      "audioref": "judgment-under-uncertainty.mp3#t=1184.110,1248.170"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "judgment-under-uncertainty.html#p-thinking-v2-002268",
+      "audioref": "judgment-under-uncertainty.mp3#t=1248.520,1293.290"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "judgment-under-uncertainty.html#p-thinking-v2-002269",
+      "audioref": "judgment-under-uncertainty.mp3#t=1293.640,1294.260"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "judgment-under-uncertainty.html#p-thinking-v2-002269-part2",
+      "audioref": "judgment-under-uncertainty.mp3#t=1294.260,1340.790"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "judgment-under-uncertainty.html#p-thinking-v2-002271",
+      "audioref": "judgment-under-uncertainty.mp3#t=1341.140,1408.740"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "judgment-under-uncertainty.html#p-thinking-v2-002272",
+      "audioref": "judgment-under-uncertainty.mp3#t=1409.090,1456.790"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "judgment-under-uncertainty.html#p-thinking-v2-002273",
+      "audioref": "judgment-under-uncertainty.mp3#t=1457.140,1505.120"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "judgment-under-uncertainty.html#p-thinking-v2-002274",
+      "audioref": "judgment-under-uncertainty.mp3#t=1505.470,1569.530"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "judgment-under-uncertainty.html#p-thinking-v2-002275",
+      "audioref": "judgment-under-uncertainty.mp3#t=1569.880,1624.130"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "judgment-under-uncertainty.html#p-thinking-v2-002276",
+      "audioref": "judgment-under-uncertainty.mp3#t=1624.480,1652.550"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "judgment-under-uncertainty.html#p-thinking-v2-002277",
+      "audioref": "judgment-under-uncertainty.mp3#t=1652.900,1719.350"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "judgment-under-uncertainty.html#p-thinking-v2-002278",
+      "audioref": "judgment-under-uncertainty.mp3#t=1719.700,1750.090"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "judgment-under-uncertainty.html#p-thinking-v2-002279",
+      "audioref": "judgment-under-uncertainty.mp3#t=1750.440,1791.020"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "judgment-under-uncertainty.html#p-thinking-v2-002280",
+      "audioref": "judgment-under-uncertainty.mp3#t=1791.370,1792.482"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "judgment-under-uncertainty.html#p-thinking-v2-002280-part2",
+      "audioref": "judgment-under-uncertainty.mp3#t=1792.482,1817.830"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "judgment-under-uncertainty.html#p-thinking-v2-002282",
+      "audioref": "judgment-under-uncertainty.mp3#t=1818.180,1875.000"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "judgment-under-uncertainty.html#p-thinking-v2-002283",
+      "audioref": "judgment-under-uncertainty.mp3#t=1875.350,1898.460"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "judgment-under-uncertainty.html#p-thinking-v2-002284",
+      "audioref": "judgment-under-uncertainty.mp3#t=1898.810,1902.930"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "judgment-under-uncertainty.html#p-thinking-v2-002285",
+      "audioref": "judgment-under-uncertainty.mp3#t=1903.280,1905.800"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "judgment-under-uncertainty.html#p-thinking-v2-002286",
+      "audioref": "judgment-under-uncertainty.mp3#t=1906.150,1909.950"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "judgment-under-uncertainty.html#p-thinking-v2-002287",
+      "audioref": "judgment-under-uncertainty.mp3#t=1910.300,1949.090"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "judgment-under-uncertainty.html#p-thinking-v2-002288",
+      "audioref": "judgment-under-uncertainty.mp3#t=1949.440,2057.860"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "judgment-under-uncertainty.html#p-thinking-v2-002289",
+      "audioref": "judgment-under-uncertainty.mp3#t=2058.210,2127.380"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "judgment-under-uncertainty.html#p-thinking-v2-002290",
+      "audioref": "judgment-under-uncertainty.mp3#t=2127.730,2174.030"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "judgment-under-uncertainty.html#p-thinking-v2-002291",
+      "audioref": "judgment-under-uncertainty.mp3#t=2174.380,2208.460"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "judgment-under-uncertainty.html#p-thinking-v2-002292",
+      "audioref": "judgment-under-uncertainty.mp3#t=2208.810,2249.200"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "judgment-under-uncertainty.html#p-thinking-v2-002293",
+      "audioref": "judgment-under-uncertainty.mp3#t=2249.550,2291.800"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "judgment-under-uncertainty.html#p-thinking-v2-002294",
+      "audioref": "judgment-under-uncertainty.mp3#t=2292.150,2344.970"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "judgment-under-uncertainty.html#p-thinking-v2-002295",
+      "audioref": "judgment-under-uncertainty.mp3#t=2345.320,2417.200"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "judgment-under-uncertainty.html#p-thinking-v2-002296",
+      "audioref": "judgment-under-uncertainty.mp3#t=2417.550,2417.978"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "judgment-under-uncertainty.html#p-thinking-v2-002296-part2",
+      "audioref": "judgment-under-uncertainty.mp3#t=2417.978,2441.280"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "judgment-under-uncertainty.html#p-thinking-v2-002298",
+      "audioref": "judgment-under-uncertainty.mp3#t=2441.630,2473.930"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "judgment-under-uncertainty.html#p-thinking-v2-002299",
+      "audioref": "judgment-under-uncertainty.mp3#t=2474.280,2532.080"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "judgment-under-uncertainty.html#p-thinking-v2-002300",
+      "audioref": "judgment-under-uncertainty.mp3#t=2532.430,2562.310"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "judgment-under-uncertainty.html#p-thinking-v2-002301",
+      "audioref": "judgment-under-uncertainty.mp3#t=2562.660,2645.970"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "judgment-under-uncertainty.html#p-thinking-v2-002302",
+      "audioref": "judgment-under-uncertainty.mp3#t=2646.320,2733.180"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "judgment-under-uncertainty.html#p-thinking-v2-002303",
+      "audioref": "judgment-under-uncertainty.mp3#t=2733.530,2733.941"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "judgment-under-uncertainty.html#p-thinking-v2-002303-part2",
+      "audioref": "judgment-under-uncertainty.mp3#t=2733.941,2777.940"
+    }
+  ]
+}

@@ -1,0 +1,409 @@
+{
+  "version": 2,
+  "book": "思考，快与慢",
+  "chapter": "ch24",
+  "title": "第20章 未来是不可预测的",
+  "audio": "illusion-of-validity.mp3",
+  "duration": 1970.11,
+  "guided": [
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "illusion-of-validity.html#p-thinking-v2-001182",
+      "audioref": "illusion-of-validity.mp3#t=0.000,3.160"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "illusion-of-validity.html#p-thinking-v2-001183",
+      "audioref": "illusion-of-validity.mp3#t=3.510,54.960"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "illusion-of-validity.html#p-thinking-v2-001184",
+      "audioref": "illusion-of-validity.mp3#t=55.310,57.350"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "illusion-of-validity.html#p-thinking-v2-001185",
+      "audioref": "illusion-of-validity.mp3#t=57.700,83.080"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "illusion-of-validity.html#p-thinking-v2-001186",
+      "audioref": "illusion-of-validity.mp3#t=83.430,115.660"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "illusion-of-validity.html#p-thinking-v2-001187",
+      "audioref": "illusion-of-validity.mp3#t=116.010,149.510"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "illusion-of-validity.html#p-thinking-v2-001188",
+      "audioref": "illusion-of-validity.mp3#t=149.860,208.480"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "illusion-of-validity.html#p-thinking-v2-001189",
+      "audioref": "illusion-of-validity.mp3#t=208.830,276.370"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "illusion-of-validity.html#p-thinking-v2-001190",
+      "audioref": "illusion-of-validity.mp3#t=276.720,326.880"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "illusion-of-validity.html#p-thinking-v2-001191",
+      "audioref": "illusion-of-validity.mp3#t=327.230,358.420"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "illusion-of-validity.html#p-thinking-v2-001192",
+      "audioref": "illusion-of-validity.mp3#t=358.770,393.500"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "illusion-of-validity.html#p-thinking-v2-001193",
+      "audioref": "illusion-of-validity.mp3#t=393.850,439.870"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "illusion-of-validity.html#p-thinking-v2-001194",
+      "audioref": "illusion-of-validity.mp3#t=440.220,442.980"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "illusion-of-validity.html#p-thinking-v2-001195",
+      "audioref": "illusion-of-validity.mp3#t=443.330,485.770"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "illusion-of-validity.html#p-thinking-v2-001196",
+      "audioref": "illusion-of-validity.mp3#t=486.120,497.840"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "illusion-of-validity.html#p-thinking-v2-001197",
+      "audioref": "illusion-of-validity.mp3#t=498.190,538.830"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "illusion-of-validity.html#p-thinking-v2-001198",
+      "audioref": "illusion-of-validity.mp3#t=539.180,563.610"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "illusion-of-validity.html#p-thinking-v2-001199",
+      "audioref": "illusion-of-validity.mp3#t=563.960,565.760"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "illusion-of-validity.html#p-thinking-v2-001200",
+      "audioref": "illusion-of-validity.mp3#t=566.110,606.140"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "illusion-of-validity.html#p-thinking-v2-001201",
+      "audioref": "illusion-of-validity.mp3#t=606.490,659.700"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "illusion-of-validity.html#p-thinking-v2-001202",
+      "audioref": "illusion-of-validity.mp3#t=660.050,731.310"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "illusion-of-validity.html#p-thinking-v2-001203",
+      "audioref": "illusion-of-validity.mp3#t=731.660,766.580"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "illusion-of-validity.html#p-thinking-v2-001204",
+      "audioref": "illusion-of-validity.mp3#t=766.930,791.900"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "illusion-of-validity.html#p-thinking-v2-001205",
+      "audioref": "illusion-of-validity.mp3#t=792.250,843.910"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "illusion-of-validity.html#p-thinking-v2-001206",
+      "audioref": "illusion-of-validity.mp3#t=844.260,902.770"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "illusion-of-validity.html#p-thinking-v2-001207",
+      "audioref": "illusion-of-validity.mp3#t=903.120,957.470"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "illusion-of-validity.html#p-thinking-v2-001208",
+      "audioref": "illusion-of-validity.mp3#t=957.820,985.960"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "illusion-of-validity.html#p-thinking-v2-001209",
+      "audioref": "illusion-of-validity.mp3#t=986.310,1022.340"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "illusion-of-validity.html#p-thinking-v2-001210",
+      "audioref": "illusion-of-validity.mp3#t=1022.690,1067.630"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "illusion-of-validity.html#p-thinking-v2-001211",
+      "audioref": "illusion-of-validity.mp3#t=1067.980,1107.350"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "illusion-of-validity.html#p-thinking-v2-001212",
+      "audioref": "illusion-of-validity.mp3#t=1107.700,1147.290"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "illusion-of-validity.html#p-thinking-v2-001213",
+      "audioref": "illusion-of-validity.mp3#t=1147.640,1174.160"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "illusion-of-validity.html#p-thinking-v2-001214",
+      "audioref": "illusion-of-validity.mp3#t=1174.510,1210.290"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "illusion-of-validity.html#p-thinking-v2-001215",
+      "audioref": "illusion-of-validity.mp3#t=1210.640,1247.740"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "illusion-of-validity.html#p-thinking-v2-001216",
+      "audioref": "illusion-of-validity.mp3#t=1248.090,1252.370"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "illusion-of-validity.html#p-thinking-v2-001217",
+      "audioref": "illusion-of-validity.mp3#t=1252.720,1309.640"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "illusion-of-validity.html#p-thinking-v2-001218",
+      "audioref": "illusion-of-validity.mp3#t=1309.990,1334.650"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "illusion-of-validity.html#p-thinking-v2-001219",
+      "audioref": "illusion-of-validity.mp3#t=1335.000,1395.910"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "illusion-of-validity.html#p-thinking-v2-001220",
+      "audioref": "illusion-of-validity.mp3#t=1396.260,1426.040"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "illusion-of-validity.html#p-thinking-v2-001221",
+      "audioref": "illusion-of-validity.mp3#t=1426.390,1429.470"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "illusion-of-validity.html#p-thinking-v2-001222",
+      "audioref": "illusion-of-validity.mp3#t=1429.820,1470.470"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "illusion-of-validity.html#p-thinking-v2-001223",
+      "audioref": "illusion-of-validity.mp3#t=1470.820,1529.520"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "illusion-of-validity.html#p-thinking-v2-001224",
+      "audioref": "illusion-of-validity.mp3#t=1529.870,1592.140"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "illusion-of-validity.html#p-thinking-v2-001225",
+      "audioref": "illusion-of-validity.mp3#t=1592.490,1646.100"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "illusion-of-validity.html#p-thinking-v2-001226",
+      "audioref": "illusion-of-validity.mp3#t=1646.450,1672.430"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "illusion-of-validity.html#p-thinking-v2-001227",
+      "audioref": "illusion-of-validity.mp3#t=1672.780,1719.530"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "illusion-of-validity.html#p-thinking-v2-001228",
+      "audioref": "illusion-of-validity.mp3#t=1719.880,1747.460"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "illusion-of-validity.html#p-thinking-v2-001229",
+      "audioref": "illusion-of-validity.mp3#t=1747.810,1787.170"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "illusion-of-validity.html#p-thinking-v2-001230",
+      "audioref": "illusion-of-validity.mp3#t=1787.520,1829.550"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "illusion-of-validity.html#p-thinking-v2-001231",
+      "audioref": "illusion-of-validity.mp3#t=1829.900,1851.870"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "illusion-of-validity.html#p-thinking-v2-001232",
+      "audioref": "illusion-of-validity.mp3#t=1852.220,1925.330"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "illusion-of-validity.html#p-thinking-v2-001233",
+      "audioref": "illusion-of-validity.mp3#t=1925.680,1929.720"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "illusion-of-validity.html#p-thinking-v2-001234",
+      "audioref": "illusion-of-validity.mp3#t=1930.070,1941.000"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "illusion-of-validity.html#p-thinking-v2-001235",
+      "audioref": "illusion-of-validity.mp3#t=1941.350,1948.560"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "illusion-of-validity.html#p-thinking-v2-001236",
+      "audioref": "illusion-of-validity.mp3#t=1948.910,1953.230"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "illusion-of-validity.html#p-thinking-v2-001237",
+      "audioref": "illusion-of-validity.mp3#t=1953.580,1962.560"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "illusion-of-validity.html#p-thinking-v2-001238",
+      "audioref": "illusion-of-validity.mp3#t=1962.910,1970.110"
+    }
+  ]
+}

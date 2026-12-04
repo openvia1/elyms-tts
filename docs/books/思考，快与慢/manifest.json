@@ -1,0 +1,1001 @@
+{
+  "@context": "https://readium.org/webpub-manifest/context.jsonld",
+  "metadata": {
+    "@type": "http://schema.org/Audiobook",
+    "title": "思考，快与慢",
+    "creator": "丹尼尔·卡尼曼",
+    "narrator": "曳尔沐",
+    "identifier": "urn:uuid:76bfc860-b175-5cb5-9a2f-5551e1b23d13",
+    "language": "zh-CN",
+    "modified": "2026-12-04T00:54:23Z",
+    "duration": 63203.87
+  },
+  "links": [
+    {
+      "rel": "self",
+      "href": "manifest.json",
+      "type": "application/webpub+json"
+    }
+  ],
+  "audioBase": "audio/",
+  "resources": [
+    {
+      "href": "introduction.mp3",
+      "type": "audio/mpeg",
+      "duration": 1997.27
+    },
+    {
+      "href": "two-systems.mp3",
+      "type": "audio/mpeg",
+      "duration": 2.44
+    },
+    {
+      "href": "story-characters.mp3",
+      "type": "audio/mpeg",
+      "duration": 1607.97
+    },
+    {
+      "href": "attention-and-effort.mp3",
+      "type": "audio/mpeg",
+      "duration": 1184.49
+    },
+    {
+      "href": "lazy-controller.mp3",
+      "type": "audio/mpeg",
+      "duration": 1652.44
+    },
+    {
+      "href": "associative-machine.mp3",
+      "type": "audio/mpeg",
+      "duration": 1439.72
+    },
+    {
+      "href": "cognitive-ease.mp3",
+      "type": "audio/mpeg",
+      "duration": 1740.92
+    },
+    {
+      "href": "norms-surprises-causes.mp3",
+      "type": "audio/mpeg",
+      "duration": 1155.72
+    },
+    {
+      "href": "jumping-to-conclusions.mp3",
+      "type": "audio/mpeg",
+      "duration": 1514.49
+    },
+    {
+      "href": "how-judgments-happen.mp3",
+      "type": "audio/mpeg",
+      "duration": 1060.55
+    },
+    {
+      "href": "answering-an-easier-question.mp3",
+      "type": "audio/mpeg",
+      "duration": 1049.12
+    },
+    {
+      "href": "heuristics-and-biases.mp3",
+      "type": "audio/mpeg",
+      "duration": 3.24
+    },
+    {
+      "href": "law-of-small-numbers.mp3",
+      "type": "audio/mpeg",
+      "duration": 1562.54
+    },
+    {
+      "href": "anchors.mp3",
+      "type": "audio/mpeg",
+      "duration": 1497.04
+    },
+    {
+      "href": "availability.mp3",
+      "type": "audio/mpeg",
+      "duration": 1045.04
+    },
+    {
+      "href": "availability-emotion-risk.mp3",
+      "type": "audio/mpeg",
+      "duration": 1314.34
+    },
+    {
+      "href": "tom-w.mp3",
+      "type": "audio/mpeg",
+      "duration": 1289.73
+    },
+    {
+      "href": "linda-problem.mp3",
+      "type": "audio/mpeg",
+      "duration": 1482.17
+    },
+    {
+      "href": "causes-and-statistics.mp3",
+      "type": "audio/mpeg",
+      "duration": 1292.72
+    },
+    {
+      "href": "regression-to-mean.mp3",
+      "type": "audio/mpeg",
+      "duration": 1372.16
+    },
+    {
+      "href": "intuitive-predictions.mp3",
+      "type": "audio/mpeg",
+      "duration": 1491.58
+    },
+    {
+      "href": "overconfidence.mp3",
+      "type": "audio/mpeg",
+      "duration": 2.88
+    },
+    {
+      "href": "illusion-of-understanding.mp3",
+      "type": "audio/mpeg",
+      "duration": 1554.5
+    },
+    {
+      "href": "illusion-of-validity.mp3",
+      "type": "audio/mpeg",
+      "duration": 1970.11
+    },
+    {
+      "href": "intuitions-and-formulas.mp3",
+      "type": "audio/mpeg",
+      "duration": 1675.46
+    },
+    {
+      "href": "expert-intuition.mp3",
+      "type": "audio/mpeg",
+      "duration": 1584.0
+    },
+    {
+      "href": "outside-view.mp3",
+      "type": "audio/mpeg",
+      "duration": 1359.74
+    },
+    {
+      "href": "engine-of-capitalism.mp3",
+      "type": "audio/mpeg",
+      "duration": 1594.63
+    },
+    {
+      "href": "choices.mp3",
+      "type": "audio/mpeg",
+      "duration": 2.4
+    },
+    {
+      "href": "bernoullis-errors.mp3",
+      "type": "audio/mpeg",
+      "duration": 1376.58
+    },
+    {
+      "href": "prospect-theory.mp3",
+      "type": "audio/mpeg",
+      "duration": 1570.29
+    },
+    {
+      "href": "endowment-effect.mp3",
+      "type": "audio/mpeg",
+      "duration": 1571.39
+    },
+    {
+      "href": "bad-events-and-fairness.mp3",
+      "type": "audio/mpeg",
+      "duration": 1414.88
+    },
+    {
+      "href": "fourfold-pattern.mp3",
+      "type": "audio/mpeg",
+      "duration": 1770.44
+    },
+    {
+      "href": "rare-events.mp3",
+      "type": "audio/mpeg",
+      "duration": 1760.81
+    },
+    {
+      "href": "risk-policies.mp3",
+      "type": "audio/mpeg",
+      "duration": 1067.45
+    },
+    {
+      "href": "mental-accounting.mp3",
+      "type": "audio/mpeg",
+      "duration": 1655.39
+    },
+    {
+      "href": "reversals.mp3",
+      "type": "audio/mpeg",
+      "duration": 1297.73
+    },
+    {
+      "href": "frames-and-reality.mp3",
+      "type": "audio/mpeg",
+      "duration": 1661.89
+    },
+    {
+      "href": "two-selves.mp3",
+      "type": "audio/mpeg",
+      "duration": 1.88
+    },
+    {
+      "href": "experience-and-decision.mp3",
+      "type": "audio/mpeg",
+      "duration": 1185.83
+    },
+    {
+      "href": "life-as-story.mp3",
+      "type": "audio/mpeg",
+      "duration": 715.29
+    },
+    {
+      "href": "experienced-well-being.mp3",
+      "type": "audio/mpeg",
+      "duration": 952.96
+    },
+    {
+      "href": "thinking-about-life.mp3",
+      "type": "audio/mpeg",
+      "duration": 1493.51
+    },
+    {
+      "href": "conclusions.mp3",
+      "type": "audio/mpeg",
+      "duration": 1666.82
+    },
+    {
+      "href": "judgment-under-uncertainty.mp3",
+      "type": "audio/mpeg",
+      "duration": 2777.94
+    },
+    {
+      "href": "choices-values-and-frames.mp3",
+      "type": "audio/mpeg",
+      "duration": 2763.38
+    }
+  ],
+  "readingOrder": [
+    {
+      "href": "text/title-page.html",
+      "title": "扉页",
+      "type": "application/xhtml+xml",
+      "properties": {
+        "hasAudio": false
+      },
+      "duration": null
+    },
+    {
+      "href": "text/copyright.html",
+      "title": "版权页",
+      "type": "application/xhtml+xml",
+      "properties": {
+        "hasAudio": false
+      },
+      "duration": null
+    },
+    {
+      "href": "text/praise.html",
+      "title": "本书所获赞誉",
+      "type": "application/xhtml+xml",
+      "properties": {
+        "hasAudio": false
+      },
+      "duration": null
+    },
+    {
+      "href": "text/introduction.html",
+      "title": "序言",
+      "type": "application/xhtml+xml",
+      "properties": {
+        "hasAudio": true
+      },
+      "duration": 1997.27,
+      "alternate": [
+        {
+          "href": "timeline/introduction.json",
+          "type": "application/vnd.reader.timeline+json"
+        }
+      ]
+    },
+    {
+      "href": "text/two-systems.html",
+      "title": "第一部分 系统1，系统2",
+      "type": "application/xhtml+xml",
+      "properties": {
+        "hasAudio": true
+      },
+      "duration": 2.44,
+      "alternate": [
+        {
+          "href": "timeline/two-systems.json",
+          "type": "application/vnd.reader.timeline+json"
+        }
+      ]
+    },
+    {
+      "href": "text/story-characters.html",
+      "title": "第1章 一张愤怒的脸和一道乘法题",
+      "type": "application/xhtml+xml",
+      "properties": {
+        "hasAudio": true
+      },
+      "duration": 1607.97,
+      "alternate": [
+        {
+          "href": "timeline/story-characters.json",
+          "type": "application/vnd.reader.timeline+json"
+        }
+      ]
+    },
+    {
+      "href": "text/attention-and-effort.html",
+      "title": "第2章 电影的主角与配角",
+      "type": "application/xhtml+xml",
+      "properties": {
+        "hasAudio": true
+      },
+      "duration": 1184.49,
+      "alternate": [
+        {
+          "href": "timeline/attention-and-effort.json",
+          "type": "application/vnd.reader.timeline+json"
+        }
+      ]
+    },
+    {
+      "href": "text/lazy-controller.html",
+      "title": "第3章 惰性思维与延迟满足的矛盾",
+      "type": "application/xhtml+xml",
+      "properties": {
+        "hasAudio": true
+      },
+      "duration": 1652.44,
+      "alternate": [
+        {
+          "href": "timeline/lazy-controller.json",
+          "type": "application/vnd.reader.timeline+json"
+        }
+      ]
+    },
+    {
+      "href": "text/associative-machine.html",
+      "title": "第4章 联想的神奇力量",
+      "type": "application/xhtml+xml",
+      "properties": {
+        "hasAudio": true
+      },
+      "duration": 1439.72,
+      "alternate": [
+        {
+          "href": "timeline/associative-machine.json",
+          "type": "application/vnd.reader.timeline+json"
+        }
+      ]
+    },
+    {
+      "href": "text/cognitive-ease.html",
+      "title": "第5章 你的直觉有可能只是错觉",
+      "type": "application/xhtml+xml",
+      "properties": {
+        "hasAudio": true
+      },
+      "duration": 1740.92,
+      "alternate": [
+        {
+          "href": "timeline/cognitive-ease.json",
+          "type": "application/vnd.reader.timeline+json"
+        }
+      ]
+    },
+    {
+      "href": "text/norms-surprises-causes.html",
+      "title": "第6章 意料之外与情理之中",
+      "type": "application/xhtml+xml",
+      "properties": {
+        "hasAudio": true
+      },
+      "duration": 1155.72,
+      "alternate": [
+        {
+          "href": "timeline/norms-surprises-causes.json",
+          "type": "application/vnd.reader.timeline+json"
+        }
+      ]
+    },
+    {
+      "href": "text/jumping-to-conclusions.html",
+      "title": "第7章 字母“B”与数字“13”",
+      "type": "application/xhtml+xml",
+      "properties": {
+        "hasAudio": true
+      },
+      "duration": 1514.49,
+      "alternate": [
+        {
+          "href": "timeline/jumping-to-conclusions.json",
+          "type": "application/vnd.reader.timeline+json"
+        }
+      ]
+    },
+    {
+      "href": "text/how-judgments-happen.html",
+      "title": "第8章 我们究竟是如何作出判断的？",
+      "type": "application/xhtml+xml",
+      "properties": {
+        "hasAudio": true
+      },
+      "duration": 1060.55,
+      "alternate": [
+        {
+          "href": "timeline/how-judgments-happen.json",
+          "type": "application/vnd.reader.timeline+json"
+        }
+      ]
+    },
+    {
+      "href": "text/answering-an-easier-question.html",
+      "title": "第9章 目标问题与启发性问题形影不离",
+      "type": "application/xhtml+xml",
+      "properties": {
+        "hasAudio": true
+      },
+      "duration": 1049.12,
+      "alternate": [
+        {
+          "href": "timeline/answering-an-easier-question.json",
+          "type": "application/vnd.reader.timeline+json"
+        }
+      ]
+    },
+    {
+      "href": "text/heuristics-and-biases.html",
+      "title": "第二部分 启发法与偏见",
+      "type": "application/xhtml+xml",
+      "properties": {
+        "hasAudio": true
+      },
+      "duration": 3.24,
+      "alternate": [
+        {
+          "href": "timeline/heuristics-and-biases.json",
+          "type": "application/vnd.reader.timeline+json"
+        }
+      ]
+    },
+    {
+      "href": "text/law-of-small-numbers.html",
+      "title": "第10章 大数法则与小数定律",
+      "type": "application/xhtml+xml",
+      "properties": {
+        "hasAudio": true
+      },
+      "duration": 1562.54,
+      "alternate": [
+        {
+          "href": "timeline/law-of-small-numbers.json",
+          "type": "application/vnd.reader.timeline+json"
+        }
+      ]
+    },
+    {
+      "href": "text/anchors.html",
+      "title": "第11章 锚定效应在生活中随处可见",
+      "type": "application/xhtml+xml",
+      "properties": {
+        "hasAudio": true
+      },
+      "duration": 1497.04,
+      "alternate": [
+        {
+          "href": "timeline/anchors.json",
+          "type": "application/vnd.reader.timeline+json"
+        }
+      ]
+    },
+    {
+      "href": "text/availability.html",
+      "title": "第12章 科学地利用可得性启发法",
+      "type": "application/xhtml+xml",
+      "properties": {
+        "hasAudio": true
+      },
+      "duration": 1045.04,
+      "alternate": [
+        {
+          "href": "timeline/availability.json",
+          "type": "application/vnd.reader.timeline+json"
+        }
+      ]
+    },
+    {
+      "href": "text/availability-emotion-risk.html",
+      "title": "第13章 焦虑情绪与风险政策的设计",
+      "type": "application/xhtml+xml",
+      "properties": {
+        "hasAudio": true
+      },
+      "duration": 1314.34,
+      "alternate": [
+        {
+          "href": "timeline/availability-emotion-risk.json",
+          "type": "application/vnd.reader.timeline+json"
+        }
+      ]
+    },
+    {
+      "href": "text/tom-w.html",
+      "title": "第14章 猜一下，汤姆的专业是什么？",
+      "type": "application/xhtml+xml",
+      "properties": {
+        "hasAudio": true
+      },
+      "duration": 1289.73,
+      "alternate": [
+        {
+          "href": "timeline/tom-w.json",
+          "type": "application/vnd.reader.timeline+json"
+        }
+      ]
+    },
+    {
+      "href": "text/linda-problem.html",
+      "title": "第15章 琳达问题的社会效应",
+      "type": "application/xhtml+xml",
+      "properties": {
+        "hasAudio": true
+      },
+      "duration": 1482.17,
+      "alternate": [
+        {
+          "href": "timeline/linda-problem.json",
+          "type": "application/vnd.reader.timeline+json"
+        }
+      ]
+    },
+    {
+      "href": "text/causes-and-statistics.html",
+      "title": "第16章 因果关系比统计学信息更具说服力",
+      "type": "application/xhtml+xml",
+      "properties": {
+        "hasAudio": true
+      },
+      "duration": 1292.72,
+      "alternate": [
+        {
+          "href": "timeline/causes-and-statistics.json",
+          "type": "application/vnd.reader.timeline+json"
+        }
+      ]
+    },
+    {
+      "href": "text/regression-to-mean.html",
+      "title": "第17章 所有表现都会回归平均值",
+      "type": "application/xhtml+xml",
+      "properties": {
+        "hasAudio": true
+      },
+      "duration": 1372.16,
+      "alternate": [
+        {
+          "href": "timeline/regression-to-mean.json",
+          "type": "application/vnd.reader.timeline+json"
+        }
+      ]
+    },
+    {
+      "href": "text/intuitive-predictions.html",
+      "title": "第18章 如何让直觉性预测更恰当有效？",
+      "type": "application/xhtml+xml",
+      "properties": {
+        "hasAudio": true
+      },
+      "duration": 1491.58,
+      "alternate": [
+        {
+          "href": "timeline/intuitive-predictions.json",
+          "type": "application/vnd.reader.timeline+json"
+        }
+      ]
+    },
+    {
+      "href": "text/overconfidence.html",
+      "title": "第三部分 过度自信与决策失误",
+      "type": "application/xhtml+xml",
+      "properties": {
+        "hasAudio": true
+      },
+      "duration": 2.88,
+      "alternate": [
+        {
+          "href": "timeline/overconfidence.json",
+          "type": "application/vnd.reader.timeline+json"
+        }
+      ]
+    },
+    {
+      "href": "text/illusion-of-understanding.html",
+      "title": "第19章 “知道”的错觉",
+      "type": "application/xhtml+xml",
+      "properties": {
+        "hasAudio": true
+      },
+      "duration": 1554.5,
+      "alternate": [
+        {
+          "href": "timeline/illusion-of-understanding.json",
+          "type": "application/vnd.reader.timeline+json"
+        }
+      ]
+    },
+    {
+      "href": "text/illusion-of-validity.html",
+      "title": "第20章 未来是不可预测的",
+      "type": "application/xhtml+xml",
+      "properties": {
+        "hasAudio": true
+      },
+      "duration": 1970.11,
+      "alternate": [
+        {
+          "href": "timeline/illusion-of-validity.json",
+          "type": "application/vnd.reader.timeline+json"
+        }
+      ]
+    },
+    {
+      "href": "text/intuitions-and-formulas.html",
+      "title": "第21章 直觉判断与公式运算，孰优孰劣？",
+      "type": "application/xhtml+xml",
+      "properties": {
+        "hasAudio": true
+      },
+      "duration": 1675.46,
+      "alternate": [
+        {
+          "href": "timeline/intuitions-and-formulas.json",
+          "type": "application/vnd.reader.timeline+json"
+        }
+      ]
+    },
+    {
+      "href": "text/expert-intuition.html",
+      "title": "第22章 什么时候可以相信专家的直觉？",
+      "type": "application/xhtml+xml",
+      "properties": {
+        "hasAudio": true
+      },
+      "duration": 1584.0,
+      "alternate": [
+        {
+          "href": "timeline/expert-intuition.json",
+          "type": "application/vnd.reader.timeline+json"
+        }
+      ]
+    },
+    {
+      "href": "text/outside-view.html",
+      "title": "第23章 努力养成采纳外部意见的决策习惯",
+      "type": "application/xhtml+xml",
+      "properties": {
+        "hasAudio": true
+      },
+      "duration": 1359.74,
+      "alternate": [
+        {
+          "href": "timeline/outside-view.json",
+          "type": "application/vnd.reader.timeline+json"
+        }
+      ]
+    },
+    {
+      "href": "text/engine-of-capitalism.html",
+      "title": "第24章 乐观主义是一柄双刃剑",
+      "type": "application/xhtml+xml",
+      "properties": {
+        "hasAudio": true
+      },
+      "duration": 1594.63,
+      "alternate": [
+        {
+          "href": "timeline/engine-of-capitalism.json",
+          "type": "application/vnd.reader.timeline+json"
+        }
+      ]
+    },
+    {
+      "href": "text/choices.html",
+      "title": "第四部分 选择与风险",
+      "type": "application/xhtml+xml",
+      "properties": {
+        "hasAudio": true
+      },
+      "duration": 2.4,
+      "alternate": [
+        {
+          "href": "timeline/choices.json",
+          "type": "application/vnd.reader.timeline+json"
+        }
+      ]
+    },
+    {
+      "href": "text/bernoullis-errors.html",
+      "title": "第25章 事关风险与财富的抉择",
+      "type": "application/xhtml+xml",
+      "properties": {
+        "hasAudio": true
+      },
+      "duration": 1376.58,
+      "alternate": [
+        {
+          "href": "timeline/bernoullis-errors.json",
+          "type": "application/vnd.reader.timeline+json"
+        }
+      ]
+    },
+    {
+      "href": "text/prospect-theory.html",
+      "title": "第26章 更人性化的前景理论",
+      "type": "application/xhtml+xml",
+      "properties": {
+        "hasAudio": true
+      },
+      "duration": 1570.29,
+      "alternate": [
+        {
+          "href": "timeline/prospect-theory.json",
+          "type": "application/vnd.reader.timeline+json"
+        }
+      ]
+    },
+    {
+      "href": "text/endowment-effect.html",
+      "title": "第27章 禀赋效应与市场交易",
+      "type": "application/xhtml+xml",
+      "properties": {
+        "hasAudio": true
+      },
+      "duration": 1571.39,
+      "alternate": [
+        {
+          "href": "timeline/endowment-effect.json",
+          "type": "application/vnd.reader.timeline+json"
+        }
+      ]
+    },
+    {
+      "href": "text/bad-events-and-fairness.html",
+      "title": "第28章 公平性—经济交易的参照点",
+      "type": "application/xhtml+xml",
+      "properties": {
+        "hasAudio": true
+      },
+      "duration": 1414.88,
+      "alternate": [
+        {
+          "href": "timeline/bad-events-and-fairness.json",
+          "type": "application/vnd.reader.timeline+json"
+        }
+      ]
+    },
+    {
+      "href": "text/fourfold-pattern.html",
+      "title": "第29章 对结果可能性的权衡",
+      "type": "application/xhtml+xml",
+      "properties": {
+        "hasAudio": true
+      },
+      "duration": 1770.44,
+      "alternate": [
+        {
+          "href": "timeline/fourfold-pattern.json",
+          "type": "application/vnd.reader.timeline+json"
+        }
+      ]
+    },
+    {
+      "href": "text/rare-events.html",
+      "title": "第30章 被过分关注的罕见事件",
+      "type": "application/xhtml+xml",
+      "properties": {
+        "hasAudio": true
+      },
+      "duration": 1760.81,
+      "alternate": [
+        {
+          "href": "timeline/rare-events.json",
+          "type": "application/vnd.reader.timeline+json"
+        }
+      ]
+    },
+    {
+      "href": "text/risk-policies.html",
+      "title": "第31章 能带来长远收益的风险政策",
+      "type": "application/xhtml+xml",
+      "properties": {
+        "hasAudio": true
+      },
+      "duration": 1067.45,
+      "alternate": [
+        {
+          "href": "timeline/risk-policies.json",
+          "type": "application/vnd.reader.timeline+json"
+        }
+      ]
+    },
+    {
+      "href": "text/mental-accounting.html",
+      "title": "第32章 心理账户是如何影响我们的选择的？",
+      "type": "application/xhtml+xml",
+      "properties": {
+        "hasAudio": true
+      },
+      "duration": 1655.39,
+      "alternate": [
+        {
+          "href": "timeline/mental-accounting.json",
+          "type": "application/vnd.reader.timeline+json"
+        }
+      ]
+    },
+    {
+      "href": "text/reversals.html",
+      "title": "第33章 评估结果的逆转",
+      "type": "application/xhtml+xml",
+      "properties": {
+        "hasAudio": true
+      },
+      "duration": 1297.73,
+      "alternate": [
+        {
+          "href": "timeline/reversals.json",
+          "type": "application/vnd.reader.timeline+json"
+        }
+      ]
+    },
+    {
+      "href": "text/frames-and-reality.html",
+      "title": "第34章 善用框架效应，让生活更美好",
+      "type": "application/xhtml+xml",
+      "properties": {
+        "hasAudio": true
+      },
+      "duration": 1661.89,
+      "alternate": [
+        {
+          "href": "timeline/frames-and-reality.json",
+          "type": "application/vnd.reader.timeline+json"
+        }
+      ]
+    },
+    {
+      "href": "text/two-selves.html",
+      "title": "第五部分 两个自我",
+      "type": "application/xhtml+xml",
+      "properties": {
+        "hasAudio": true
+      },
+      "duration": 1.88,
+      "alternate": [
+        {
+          "href": "timeline/two-selves.json",
+          "type": "application/vnd.reader.timeline+json"
+        }
+      ]
+    },
+    {
+      "href": "text/experience-and-decision.html",
+      "title": "第35章 体验效用与决策效用的不一致",
+      "type": "application/xhtml+xml",
+      "properties": {
+        "hasAudio": true
+      },
+      "duration": 1185.83,
+      "alternate": [
+        {
+          "href": "timeline/experience-and-decision.json",
+          "type": "application/vnd.reader.timeline+json"
+        }
+      ]
+    },
+    {
+      "href": "text/life-as-story.html",
+      "title": "第36章 人生如戏",
+      "type": "application/xhtml+xml",
+      "properties": {
+        "hasAudio": true
+      },
+      "duration": 715.29,
+      "alternate": [
+        {
+          "href": "timeline/life-as-story.json",
+          "type": "application/vnd.reader.timeline+json"
+        }
+      ]
+    },
+    {
+      "href": "text/experienced-well-being.html",
+      "title": "第37章 你有多幸福？",
+      "type": "application/xhtml+xml",
+      "properties": {
+        "hasAudio": true
+      },
+      "duration": 952.96,
+      "alternate": [
+        {
+          "href": "timeline/experienced-well-being.json",
+          "type": "application/vnd.reader.timeline+json"
+        }
+      ]
+    },
+    {
+      "href": "text/thinking-about-life.html",
+      "title": "第38章 思考生活",
+      "type": "application/xhtml+xml",
+      "properties": {
+        "hasAudio": true
+      },
+      "duration": 1493.51,
+      "alternate": [
+        {
+          "href": "timeline/thinking-about-life.json",
+          "type": "application/vnd.reader.timeline+json"
+        }
+      ]
+    },
+    {
+      "href": "text/conclusions.html",
+      "title": "结语",
+      "type": "application/xhtml+xml",
+      "properties": {
+        "hasAudio": true
+      },
+      "duration": 1666.82,
+      "alternate": [
+        {
+          "href": "timeline/conclusions.json",
+          "type": "application/vnd.reader.timeline+json"
+        }
+      ]
+    },
+    {
+      "href": "text/judgment-under-uncertainty.html",
+      "title": "附录A 不确定性下的判断：启发法和偏见",
+      "type": "application/xhtml+xml",
+      "properties": {
+        "hasAudio": true
+      },
+      "duration": 2777.94,
+      "alternate": [
+        {
+          "href": "timeline/judgment-under-uncertainty.json",
+          "type": "application/vnd.reader.timeline+json"
+        }
+      ]
+    },
+    {
+      "href": "text/choices-values-and-frames.html",
+      "title": "附录B 选择、价值以及框架",
+      "type": "application/xhtml+xml",
+      "properties": {
+        "hasAudio": true
+      },
+      "duration": 2763.38,
+      "alternate": [
+        {
+          "href": "timeline/choices-values-and-frames.json",
+          "type": "application/vnd.reader.timeline+json"
+        }
+      ]
+    },
+    {
+      "href": "text/acknowledgments.html",
+      "title": "致谢",
+      "type": "application/xhtml+xml",
+      "properties": {
+        "hasAudio": false
+      },
+      "duration": null
+    }
+  ]
+}

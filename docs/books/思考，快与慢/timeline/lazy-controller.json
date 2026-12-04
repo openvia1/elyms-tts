@@ -1,0 +1,444 @@
+{
+  "version": 2,
+  "book": "思考，快与慢",
+  "chapter": "ch05",
+  "title": "第3章 惰性思维与延迟满足的矛盾",
+  "audio": "lazy-controller.mp3",
+  "duration": 1652.44,
+  "guided": [
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lazy-controller.html#p-thinking-v2-000240",
+      "audioref": "lazy-controller.mp3#t=0.000,4.200"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lazy-controller.html#p-thinking-v2-000241",
+      "audioref": "lazy-controller.mp3#t=4.550,48.090"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lazy-controller.html#p-thinking-v2-000242",
+      "audioref": "lazy-controller.mp3#t=48.440,80.570"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lazy-controller.html#p-thinking-v2-000243",
+      "audioref": "lazy-controller.mp3#t=80.920,128.690"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lazy-controller.html#p-thinking-v2-000244",
+      "audioref": "lazy-controller.mp3#t=129.040,166.060"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lazy-controller.html#p-thinking-v2-000245",
+      "audioref": "lazy-controller.mp3#t=166.410,208.170"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lazy-controller.html#p-thinking-v2-000246",
+      "audioref": "lazy-controller.mp3#t=208.520,284.860"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lazy-controller.html#p-thinking-v2-000247",
+      "audioref": "lazy-controller.mp3#t=285.210,288.570"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lazy-controller.html#p-thinking-v2-000248",
+      "audioref": "lazy-controller.mp3#t=288.920,337.960"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lazy-controller.html#p-thinking-v2-000249",
+      "audioref": "lazy-controller.mp3#t=338.310,387.010"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lazy-controller.html#p-thinking-v2-000250",
+      "audioref": "lazy-controller.mp3#t=387.360,409.830"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lazy-controller.html#p-thinking-v2-000251",
+      "audioref": "lazy-controller.mp3#t=410.180,478.540"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lazy-controller.html#p-thinking-v2-000252",
+      "audioref": "lazy-controller.mp3#t=478.890,491.370"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lazy-controller.html#p-thinking-v2-000253",
+      "audioref": "lazy-controller.mp3#t=491.720,493.000"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lazy-controller.html#p-thinking-v2-000254",
+      "audioref": "lazy-controller.mp3#t=493.350,496.510"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lazy-controller.html#p-thinking-v2-000255",
+      "audioref": "lazy-controller.mp3#t=496.860,499.060"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lazy-controller.html#p-thinking-v2-000256",
+      "audioref": "lazy-controller.mp3#t=499.410,501.730"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lazy-controller.html#p-thinking-v2-000257",
+      "audioref": "lazy-controller.mp3#t=502.080,504.760"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lazy-controller.html#p-thinking-v2-000258",
+      "audioref": "lazy-controller.mp3#t=505.110,508.750"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lazy-controller.html#p-thinking-v2-000259",
+      "audioref": "lazy-controller.mp3#t=509.100,511.620"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lazy-controller.html#p-thinking-v2-000260",
+      "audioref": "lazy-controller.mp3#t=511.970,513.370"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lazy-controller.html#p-thinking-v2-000261",
+      "audioref": "lazy-controller.mp3#t=513.720,516.240"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lazy-controller.html#p-thinking-v2-000262",
+      "audioref": "lazy-controller.mp3#t=516.590,519.190"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lazy-controller.html#p-thinking-v2-000263",
+      "audioref": "lazy-controller.mp3#t=519.540,522.340"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lazy-controller.html#p-thinking-v2-000264",
+      "audioref": "lazy-controller.mp3#t=522.690,526.370"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lazy-controller.html#p-thinking-v2-000265",
+      "audioref": "lazy-controller.mp3#t=526.720,569.850"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lazy-controller.html#p-thinking-v2-000266",
+      "audioref": "lazy-controller.mp3#t=570.200,610.610"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lazy-controller.html#p-thinking-v2-000267",
+      "audioref": "lazy-controller.mp3#t=610.960,687.060"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lazy-controller.html#p-thinking-v2-000268",
+      "audioref": "lazy-controller.mp3#t=687.410,764.800"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lazy-controller.html#p-thinking-v2-000269",
+      "audioref": "lazy-controller.mp3#t=765.150,766.870"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lazy-controller.html#p-thinking-v2-000270",
+      "audioref": "lazy-controller.mp3#t=767.220,779.190"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lazy-controller.html#p-thinking-v2-000271",
+      "audioref": "lazy-controller.mp3#t=779.540,785.350"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lazy-controller.html#p-thinking-v2-000272",
+      "audioref": "lazy-controller.mp3#t=785.700,788.780"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lazy-controller.html#p-thinking-v2-000273",
+      "audioref": "lazy-controller.mp3#t=789.130,791.050"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lazy-controller.html#p-thinking-v2-000274",
+      "audioref": "lazy-controller.mp3#t=791.400,792.515"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lazy-controller.html#p-thinking-v2-000274-part2",
+      "audioref": "lazy-controller.mp3#t=792.515,832.670"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lazy-controller.html#p-thinking-v2-000276",
+      "audioref": "lazy-controller.mp3#t=833.020,900.640"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lazy-controller.html#p-thinking-v2-000277",
+      "audioref": "lazy-controller.mp3#t=900.990,937.960"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lazy-controller.html#p-thinking-v2-000278",
+      "audioref": "lazy-controller.mp3#t=938.310,951.010"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lazy-controller.html#p-thinking-v2-000279",
+      "audioref": "lazy-controller.mp3#t=951.360,953.440"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lazy-controller.html#p-thinking-v2-000280",
+      "audioref": "lazy-controller.mp3#t=953.790,955.630"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lazy-controller.html#p-thinking-v2-000281",
+      "audioref": "lazy-controller.mp3#t=955.980,959.660"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lazy-controller.html#p-thinking-v2-000282",
+      "audioref": "lazy-controller.mp3#t=960.010,988.640"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lazy-controller.html#p-thinking-v2-000283",
+      "audioref": "lazy-controller.mp3#t=988.990,1009.630"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lazy-controller.html#p-thinking-v2-000284",
+      "audioref": "lazy-controller.mp3#t=1009.980,1013.720"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lazy-controller.html#p-thinking-v2-000285",
+      "audioref": "lazy-controller.mp3#t=1014.070,1017.750"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lazy-controller.html#p-thinking-v2-000286",
+      "audioref": "lazy-controller.mp3#t=1018.100,1078.400"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lazy-controller.html#p-thinking-v2-000287",
+      "audioref": "lazy-controller.mp3#t=1078.750,1139.300"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lazy-controller.html#p-thinking-v2-000288",
+      "audioref": "lazy-controller.mp3#t=1139.650,1198.440"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lazy-controller.html#p-thinking-v2-000289",
+      "audioref": "lazy-controller.mp3#t=1198.790,1202.870"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lazy-controller.html#p-thinking-v2-000290",
+      "audioref": "lazy-controller.mp3#t=1203.220,1207.770"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lazy-controller.html#p-thinking-v2-000291",
+      "audioref": "lazy-controller.mp3#t=1208.120,1226.850"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lazy-controller.html#p-thinking-v2-000292",
+      "audioref": "lazy-controller.mp3#t=1227.200,1280.840"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lazy-controller.html#p-thinking-v2-000293",
+      "audioref": "lazy-controller.mp3#t=1281.190,1324.860"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lazy-controller.html#p-thinking-v2-000294",
+      "audioref": "lazy-controller.mp3#t=1325.210,1394.540"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lazy-controller.html#p-thinking-v2-000295",
+      "audioref": "lazy-controller.mp3#t=1394.890,1498.640"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lazy-controller.html#p-thinking-v2-000296",
+      "audioref": "lazy-controller.mp3#t=1498.990,1617.550"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lazy-controller.html#p-thinking-v2-000297",
+      "audioref": "lazy-controller.mp3#t=1617.900,1619.860"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lazy-controller.html#p-thinking-v2-000298",
+      "audioref": "lazy-controller.mp3#t=1620.210,1624.670"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lazy-controller.html#p-thinking-v2-000299",
+      "audioref": "lazy-controller.mp3#t=1625.020,1635.020"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lazy-controller.html#p-thinking-v2-000300",
+      "audioref": "lazy-controller.mp3#t=1635.370,1642.590"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "lazy-controller.html#p-thinking-v2-000301",
+      "audioref": "lazy-controller.mp3#t=1642.940,1652.440"
+    }
+  ]
+}

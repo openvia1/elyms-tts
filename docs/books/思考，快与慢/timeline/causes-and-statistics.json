@@ -1,0 +1,346 @@
+{
+  "version": 2,
+  "book": "思考，快与慢",
+  "chapter": "ch19",
+  "title": "第16章 因果关系比统计学信息更具说服力",
+  "audio": "causes-and-statistics.mp3",
+  "duration": 1292.72,
+  "guided": [
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "causes-and-statistics.html#p-thinking-v2-000963",
+      "audioref": "causes-and-statistics.mp3#t=0.000,4.800"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "causes-and-statistics.html#p-thinking-v2-000964",
+      "audioref": "causes-and-statistics.mp3#t=5.150,8.350"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "causes-and-statistics.html#p-thinking-v2-000965",
+      "audioref": "causes-and-statistics.mp3#t=8.700,11.580"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "causes-and-statistics.html#p-thinking-v2-000966",
+      "audioref": "causes-and-statistics.mp3#t=11.930,18.840"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "causes-and-statistics.html#p-thinking-v2-000967",
+      "audioref": "causes-and-statistics.mp3#t=19.190,20.590"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "causes-and-statistics.html#p-thinking-v2-000968",
+      "audioref": "causes-and-statistics.mp3#t=20.940,27.060"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "causes-and-statistics.html#p-thinking-v2-000969",
+      "audioref": "causes-and-statistics.mp3#t=27.410,44.760"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "causes-and-statistics.html#p-thinking-v2-000970",
+      "audioref": "causes-and-statistics.mp3#t=45.110,49.030"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "causes-and-statistics.html#p-thinking-v2-000971",
+      "audioref": "causes-and-statistics.mp3#t=49.380,97.580"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "causes-and-statistics.html#p-thinking-v2-000972",
+      "audioref": "causes-and-statistics.mp3#t=97.930,100.690"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "causes-and-statistics.html#p-thinking-v2-000973",
+      "audioref": "causes-and-statistics.mp3#t=101.040,108.560"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "causes-and-statistics.html#p-thinking-v2-000974",
+      "audioref": "causes-and-statistics.mp3#t=108.910,110.430"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "causes-and-statistics.html#p-thinking-v2-000975",
+      "audioref": "causes-and-statistics.mp3#t=110.780,119.020"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "causes-and-statistics.html#p-thinking-v2-000976",
+      "audioref": "causes-and-statistics.mp3#t=119.370,122.410"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "causes-and-statistics.html#p-thinking-v2-000977",
+      "audioref": "causes-and-statistics.mp3#t=122.760,146.520"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "causes-and-statistics.html#p-thinking-v2-000978",
+      "audioref": "causes-and-statistics.mp3#t=146.870,164.660"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "causes-and-statistics.html#p-thinking-v2-000979",
+      "audioref": "causes-and-statistics.mp3#t=165.010,235.170"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "causes-and-statistics.html#p-thinking-v2-000980",
+      "audioref": "causes-and-statistics.mp3#t=235.520,254.670"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "causes-and-statistics.html#p-thinking-v2-000981",
+      "audioref": "causes-and-statistics.mp3#t=255.020,264.540"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "causes-and-statistics.html#p-thinking-v2-000982",
+      "audioref": "causes-and-statistics.mp3#t=264.890,273.810"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "causes-and-statistics.html#p-thinking-v2-000983",
+      "audioref": "causes-and-statistics.mp3#t=274.160,295.190"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "causes-and-statistics.html#p-thinking-v2-000984",
+      "audioref": "causes-and-statistics.mp3#t=295.540,300.060"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "causes-and-statistics.html#p-thinking-v2-000985",
+      "audioref": "causes-and-statistics.mp3#t=300.410,302.370"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "causes-and-statistics.html#p-thinking-v2-000986",
+      "audioref": "causes-and-statistics.mp3#t=302.720,337.190"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "causes-and-statistics.html#p-thinking-v2-000987",
+      "audioref": "causes-and-statistics.mp3#t=337.540,380.110"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "causes-and-statistics.html#p-thinking-v2-000988",
+      "audioref": "causes-and-statistics.mp3#t=380.460,432.500"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "causes-and-statistics.html#p-thinking-v2-000989",
+      "audioref": "causes-and-statistics.mp3#t=432.850,482.180"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "causes-and-statistics.html#p-thinking-v2-000990",
+      "audioref": "causes-and-statistics.mp3#t=482.530,544.010"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "causes-and-statistics.html#p-thinking-v2-000991",
+      "audioref": "causes-and-statistics.mp3#t=544.360,563.500"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "causes-and-statistics.html#p-thinking-v2-000992",
+      "audioref": "causes-and-statistics.mp3#t=563.850,571.570"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "causes-and-statistics.html#p-thinking-v2-000993",
+      "audioref": "causes-and-statistics.mp3#t=571.920,627.160"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "causes-and-statistics.html#p-thinking-v2-000994",
+      "audioref": "causes-and-statistics.mp3#t=627.510,630.270"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "causes-and-statistics.html#p-thinking-v2-000995",
+      "audioref": "causes-and-statistics.mp3#t=630.620,664.890"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "causes-and-statistics.html#p-thinking-v2-000996",
+      "audioref": "causes-and-statistics.mp3#t=665.240,752.800"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "causes-and-statistics.html#p-thinking-v2-000997",
+      "audioref": "causes-and-statistics.mp3#t=753.150,789.990"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "causes-and-statistics.html#p-thinking-v2-000998",
+      "audioref": "causes-and-statistics.mp3#t=790.340,817.070"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "causes-and-statistics.html#p-thinking-v2-000999",
+      "audioref": "causes-and-statistics.mp3#t=817.420,847.110"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "causes-and-statistics.html#p-thinking-v2-001000",
+      "audioref": "causes-and-statistics.mp3#t=847.460,875.200"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "causes-and-statistics.html#p-thinking-v2-001001",
+      "audioref": "causes-and-statistics.mp3#t=875.550,933.090"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "causes-and-statistics.html#p-thinking-v2-001002",
+      "audioref": "causes-and-statistics.mp3#t=933.440,992.600"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "causes-and-statistics.html#p-thinking-v2-001003",
+      "audioref": "causes-and-statistics.mp3#t=992.950,1054.080"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "causes-and-statistics.html#p-thinking-v2-001004",
+      "audioref": "causes-and-statistics.mp3#t=1054.430,1156.820"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "causes-and-statistics.html#p-thinking-v2-001005",
+      "audioref": "causes-and-statistics.mp3#t=1157.170,1190.190"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "causes-and-statistics.html#p-thinking-v2-001006",
+      "audioref": "causes-and-statistics.mp3#t=1190.540,1199.660"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "causes-and-statistics.html#p-thinking-v2-001007",
+      "audioref": "causes-and-statistics.mp3#t=1200.010,1270.920"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "causes-and-statistics.html#p-thinking-v2-001008",
+      "audioref": "causes-and-statistics.mp3#t=1271.270,1273.830"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "causes-and-statistics.html#p-thinking-v2-001009",
+      "audioref": "causes-and-statistics.mp3#t=1274.180,1284.850"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "causes-and-statistics.html#p-thinking-v2-001010",
+      "audioref": "causes-and-statistics.mp3#t=1285.200,1292.720"
+    }
+  ]
+}

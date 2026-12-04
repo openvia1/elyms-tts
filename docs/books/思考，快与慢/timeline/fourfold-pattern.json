@@ -1,0 +1,577 @@
+{
+  "version": 2,
+  "book": "思考，快与慢",
+  "chapter": "ch34",
+  "title": "第29章 对结果可能性的权衡",
+  "audio": "fourfold-pattern.mp3",
+  "duration": 1770.44,
+  "guided": [
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "fourfold-pattern.html#p-thinking-v2-001661",
+      "audioref": "fourfold-pattern.mp3#t=0.000,3.280"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "fourfold-pattern.html#p-thinking-v2-001662",
+      "audioref": "fourfold-pattern.mp3#t=3.630,66.990"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "fourfold-pattern.html#p-thinking-v2-001663",
+      "audioref": "fourfold-pattern.mp3#t=67.340,70.460"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "fourfold-pattern.html#p-thinking-v2-001664",
+      "audioref": "fourfold-pattern.mp3#t=70.810,123.540"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "fourfold-pattern.html#p-thinking-v2-001665",
+      "audioref": "fourfold-pattern.mp3#t=123.890,138.290"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "fourfold-pattern.html#p-thinking-v2-001666",
+      "audioref": "fourfold-pattern.mp3#t=138.640,141.150"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "fourfold-pattern.html#p-thinking-v2-001667",
+      "audioref": "fourfold-pattern.mp3#t=141.500,145.220"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "fourfold-pattern.html#p-thinking-v2-001668",
+      "audioref": "fourfold-pattern.mp3#t=145.570,149.350"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "fourfold-pattern.html#p-thinking-v2-001669",
+      "audioref": "fourfold-pattern.mp3#t=149.700,153.610"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "fourfold-pattern.html#p-thinking-v2-001670",
+      "audioref": "fourfold-pattern.mp3#t=153.960,163.710"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "fourfold-pattern.html#p-thinking-v2-001671",
+      "audioref": "fourfold-pattern.mp3#t=164.060,212.840"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "fourfold-pattern.html#p-thinking-v2-001672",
+      "audioref": "fourfold-pattern.mp3#t=213.190,279.730"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "fourfold-pattern.html#p-thinking-v2-001673",
+      "audioref": "fourfold-pattern.mp3#t=280.080,325.220"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "fourfold-pattern.html#p-thinking-v2-001674",
+      "audioref": "fourfold-pattern.mp3#t=325.570,348.530"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "fourfold-pattern.html#p-thinking-v2-001675",
+      "audioref": "fourfold-pattern.mp3#t=348.880,396.380"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "fourfold-pattern.html#p-thinking-v2-001676",
+      "audioref": "fourfold-pattern.mp3#t=396.730,400.370"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "fourfold-pattern.html#p-thinking-v2-001677",
+      "audioref": "fourfold-pattern.mp3#t=400.720,427.640"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "fourfold-pattern.html#p-thinking-v2-001678",
+      "audioref": "fourfold-pattern.mp3#t=427.990,457.250"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "fourfold-pattern.html#p-thinking-v2-001679",
+      "audioref": "fourfold-pattern.mp3#t=457.600,464.880"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "fourfold-pattern.html#p-thinking-v2-001680",
+      "audioref": "fourfold-pattern.mp3#t=465.230,472.180"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "fourfold-pattern.html#p-thinking-v2-001681",
+      "audioref": "fourfold-pattern.mp3#t=472.530,493.340"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "fourfold-pattern.html#p-thinking-v2-001682",
+      "audioref": "fourfold-pattern.mp3#t=493.690,537.510"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "fourfold-pattern.html#p-thinking-v2-001683",
+      "audioref": "fourfold-pattern.mp3#t=537.860,594.840"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "fourfold-pattern.html#p-thinking-v2-001684",
+      "audioref": "fourfold-pattern.mp3#t=595.190,633.800"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "fourfold-pattern.html#p-thinking-v2-001685",
+      "audioref": "fourfold-pattern.mp3#t=634.150,674.740"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "fourfold-pattern.html#p-thinking-v2-001686",
+      "audioref": "fourfold-pattern.mp3#t=675.090,733.480"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "fourfold-pattern.html#p-thinking-v2-001687",
+      "audioref": "fourfold-pattern.mp3#t=733.830,737.310"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "fourfold-pattern.html#p-thinking-v2-001688",
+      "audioref": "fourfold-pattern.mp3#t=737.660,754.440"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "fourfold-pattern.html#p-thinking-v2-001689",
+      "audioref": "fourfold-pattern.mp3#t=754.790,760.150"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "fourfold-pattern.html#p-thinking-v2-001690",
+      "audioref": "fourfold-pattern.mp3#t=760.500,761.896"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "fourfold-pattern.html#p-thinking-v2-001690-part2",
+      "audioref": "fourfold-pattern.mp3#t=761.896,763.990"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "fourfold-pattern.html#p-thinking-v2-001692",
+      "audioref": "fourfold-pattern.mp3#t=764.340,765.990"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "fourfold-pattern.html#p-thinking-v2-001692-part2",
+      "audioref": "fourfold-pattern.mp3#t=765.990,768.190"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "fourfold-pattern.html#p-thinking-v2-001694",
+      "audioref": "fourfold-pattern.mp3#t=768.540,770.630"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "fourfold-pattern.html#p-thinking-v2-001694-part2",
+      "audioref": "fourfold-pattern.mp3#t=770.630,772.720"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "fourfold-pattern.html#p-thinking-v2-001696",
+      "audioref": "fourfold-pattern.mp3#t=773.070,775.470"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "fourfold-pattern.html#p-thinking-v2-001697",
+      "audioref": "fourfold-pattern.mp3#t=775.820,778.260"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "fourfold-pattern.html#p-thinking-v2-001698",
+      "audioref": "fourfold-pattern.mp3#t=778.610,781.130"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "fourfold-pattern.html#p-thinking-v2-001699",
+      "audioref": "fourfold-pattern.mp3#t=781.480,784.360"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "fourfold-pattern.html#p-thinking-v2-001700",
+      "audioref": "fourfold-pattern.mp3#t=784.710,787.190"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "fourfold-pattern.html#p-thinking-v2-001701",
+      "audioref": "fourfold-pattern.mp3#t=787.540,790.290"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "fourfold-pattern.html#p-thinking-v2-001702",
+      "audioref": "fourfold-pattern.mp3#t=790.640,791.986"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "fourfold-pattern.html#p-thinking-v2-001702-part2",
+      "audioref": "fourfold-pattern.mp3#t=791.986,841.340"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "fourfold-pattern.html#p-thinking-v2-001704",
+      "audioref": "fourfold-pattern.mp3#t=841.690,884.910"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "fourfold-pattern.html#p-thinking-v2-001705",
+      "audioref": "fourfold-pattern.mp3#t=885.260,923.860"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "fourfold-pattern.html#p-thinking-v2-001706",
+      "audioref": "fourfold-pattern.mp3#t=924.210,983.920"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "fourfold-pattern.html#p-thinking-v2-001707",
+      "audioref": "fourfold-pattern.mp3#t=984.270,1004.510"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "fourfold-pattern.html#p-thinking-v2-001708",
+      "audioref": "fourfold-pattern.mp3#t=1004.860,1019.060"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "fourfold-pattern.html#p-thinking-v2-001709",
+      "audioref": "fourfold-pattern.mp3#t=1019.410,1029.210"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "fourfold-pattern.html#p-thinking-v2-001710",
+      "audioref": "fourfold-pattern.mp3#t=1029.560,1043.630"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "fourfold-pattern.html#p-thinking-v2-001711",
+      "audioref": "fourfold-pattern.mp3#t=1043.980,1077.920"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "fourfold-pattern.html#p-thinking-v2-001712",
+      "audioref": "fourfold-pattern.mp3#t=1078.270,1082.430"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "fourfold-pattern.html#p-thinking-v2-001713",
+      "audioref": "fourfold-pattern.mp3#t=1082.780,1109.270"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "fourfold-pattern.html#p-thinking-v2-001714",
+      "audioref": "fourfold-pattern.mp3#t=1109.620,1110.387"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "fourfold-pattern.html#p-thinking-v2-001714-part2",
+      "audioref": "fourfold-pattern.mp3#t=1110.387,1114.220"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "fourfold-pattern.html#p-thinking-v2-001716",
+      "audioref": "fourfold-pattern.mp3#t=1114.570,1118.170"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "fourfold-pattern.html#p-thinking-v2-001717",
+      "audioref": "fourfold-pattern.mp3#t=1118.520,1134.170"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "fourfold-pattern.html#p-thinking-v2-001718",
+      "audioref": "fourfold-pattern.mp3#t=1134.520,1141.080"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "fourfold-pattern.html#p-thinking-v2-001719",
+      "audioref": "fourfold-pattern.mp3#t=1141.430,1152.430"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "fourfold-pattern.html#p-thinking-v2-001720",
+      "audioref": "fourfold-pattern.mp3#t=1152.780,1166.590"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "fourfold-pattern.html#p-thinking-v2-001721",
+      "audioref": "fourfold-pattern.mp3#t=1166.940,1195.310"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "fourfold-pattern.html#p-thinking-v2-001722",
+      "audioref": "fourfold-pattern.mp3#t=1195.660,1214.940"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "fourfold-pattern.html#p-thinking-v2-001723",
+      "audioref": "fourfold-pattern.mp3#t=1215.290,1261.000"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "fourfold-pattern.html#p-thinking-v2-001724",
+      "audioref": "fourfold-pattern.mp3#t=1261.350,1304.100"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "fourfold-pattern.html#p-thinking-v2-001725",
+      "audioref": "fourfold-pattern.mp3#t=1304.450,1333.080"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "fourfold-pattern.html#p-thinking-v2-001726",
+      "audioref": "fourfold-pattern.mp3#t=1333.430,1385.550"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "fourfold-pattern.html#p-thinking-v2-001727",
+      "audioref": "fourfold-pattern.mp3#t=1385.900,1388.340"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "fourfold-pattern.html#p-thinking-v2-001728",
+      "audioref": "fourfold-pattern.mp3#t=1388.690,1405.250"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "fourfold-pattern.html#p-thinking-v2-001729",
+      "audioref": "fourfold-pattern.mp3#t=1405.600,1469.090"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "fourfold-pattern.html#p-thinking-v2-001730",
+      "audioref": "fourfold-pattern.mp3#t=1469.440,1548.980"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "fourfold-pattern.html#p-thinking-v2-001731",
+      "audioref": "fourfold-pattern.mp3#t=1549.330,1619.710"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "fourfold-pattern.html#p-thinking-v2-001732",
+      "audioref": "fourfold-pattern.mp3#t=1620.060,1664.290"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "fourfold-pattern.html#p-thinking-v2-001733",
+      "audioref": "fourfold-pattern.mp3#t=1664.640,1672.040"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "fourfold-pattern.html#p-thinking-v2-001734",
+      "audioref": "fourfold-pattern.mp3#t=1672.390,1679.830"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "fourfold-pattern.html#p-thinking-v2-001735",
+      "audioref": "fourfold-pattern.mp3#t=1680.180,1709.500"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "fourfold-pattern.html#p-thinking-v2-001736",
+      "audioref": "fourfold-pattern.mp3#t=1709.850,1711.890"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "fourfold-pattern.html#p-thinking-v2-001737",
+      "audioref": "fourfold-pattern.mp3#t=1712.240,1728.180"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "fourfold-pattern.html#p-thinking-v2-001738",
+      "audioref": "fourfold-pattern.mp3#t=1728.530,1733.990"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "fourfold-pattern.html#p-thinking-v2-001739",
+      "audioref": "fourfold-pattern.mp3#t=1734.340,1740.100"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "fourfold-pattern.html#p-thinking-v2-001740",
+      "audioref": "fourfold-pattern.mp3#t=1740.450,1749.580"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "fourfold-pattern.html#p-thinking-v2-001741",
+      "audioref": "fourfold-pattern.mp3#t=1749.930,1770.440"
+    }
+  ]
+}

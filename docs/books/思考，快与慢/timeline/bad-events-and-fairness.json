@@ -1,0 +1,304 @@
+{
+  "version": 2,
+  "book": "思考，快与慢",
+  "chapter": "ch33",
+  "title": "第28章 公平性—经济交易的参照点",
+  "audio": "bad-events-and-fairness.mp3",
+  "duration": 1414.88,
+  "guided": [
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "bad-events-and-fairness.html#p-thinking-v2-001619",
+      "audioref": "bad-events-and-fairness.mp3#t=0.000,4.200"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "bad-events-and-fairness.html#p-thinking-v2-001620",
+      "audioref": "bad-events-and-fairness.mp3#t=4.550,79.390"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "bad-events-and-fairness.html#p-thinking-v2-001621",
+      "audioref": "bad-events-and-fairness.mp3#t=79.740,80.407"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "bad-events-and-fairness.html#p-thinking-v2-001621-part2",
+      "audioref": "bad-events-and-fairness.mp3#t=80.407,215.430"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "bad-events-and-fairness.html#p-thinking-v2-001623",
+      "audioref": "bad-events-and-fairness.mp3#t=215.780,267.560"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "bad-events-and-fairness.html#p-thinking-v2-001624",
+      "audioref": "bad-events-and-fairness.mp3#t=267.910,343.770"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "bad-events-and-fairness.html#p-thinking-v2-001625",
+      "audioref": "bad-events-and-fairness.mp3#t=344.120,407.370"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "bad-events-and-fairness.html#p-thinking-v2-001626",
+      "audioref": "bad-events-and-fairness.mp3#t=407.720,409.280"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "bad-events-and-fairness.html#p-thinking-v2-001627",
+      "audioref": "bad-events-and-fairness.mp3#t=409.630,438.610"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "bad-events-and-fairness.html#p-thinking-v2-001628",
+      "audioref": "bad-events-and-fairness.mp3#t=438.960,509.030"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "bad-events-and-fairness.html#p-thinking-v2-001629",
+      "audioref": "bad-events-and-fairness.mp3#t=509.380,541.800"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "bad-events-and-fairness.html#p-thinking-v2-001630",
+      "audioref": "bad-events-and-fairness.mp3#t=542.150,544.670"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "bad-events-and-fairness.html#p-thinking-v2-001631",
+      "audioref": "bad-events-and-fairness.mp3#t=545.020,546.116"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "bad-events-and-fairness.html#p-thinking-v2-001631-part2",
+      "audioref": "bad-events-and-fairness.mp3#t=546.116,577.240"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "bad-events-and-fairness.html#p-thinking-v2-001633",
+      "audioref": "bad-events-and-fairness.mp3#t=577.590,622.400"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "bad-events-and-fairness.html#p-thinking-v2-001634",
+      "audioref": "bad-events-and-fairness.mp3#t=622.750,651.620"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "bad-events-and-fairness.html#p-thinking-v2-001635",
+      "audioref": "bad-events-and-fairness.mp3#t=651.970,654.010"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "bad-events-and-fairness.html#p-thinking-v2-001636",
+      "audioref": "bad-events-and-fairness.mp3#t=654.360,719.260"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "bad-events-and-fairness.html#p-thinking-v2-001637",
+      "audioref": "bad-events-and-fairness.mp3#t=719.610,753.200"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "bad-events-and-fairness.html#p-thinking-v2-001638",
+      "audioref": "bad-events-and-fairness.mp3#t=753.550,843.660"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "bad-events-and-fairness.html#p-thinking-v2-001639",
+      "audioref": "bad-events-and-fairness.mp3#t=844.010,847.810"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "bad-events-and-fairness.html#p-thinking-v2-001640",
+      "audioref": "bad-events-and-fairness.mp3#t=848.160,902.720"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "bad-events-and-fairness.html#p-thinking-v2-001641",
+      "audioref": "bad-events-and-fairness.mp3#t=903.070,949.160"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "bad-events-and-fairness.html#p-thinking-v2-001642",
+      "audioref": "bad-events-and-fairness.mp3#t=949.510,959.420"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "bad-events-and-fairness.html#p-thinking-v2-001643",
+      "audioref": "bad-events-and-fairness.mp3#t=959.770,965.410"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "bad-events-and-fairness.html#p-thinking-v2-001644",
+      "audioref": "bad-events-and-fairness.mp3#t=965.760,1010.640"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "bad-events-and-fairness.html#p-thinking-v2-001645",
+      "audioref": "bad-events-and-fairness.mp3#t=1010.990,1036.750"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "bad-events-and-fairness.html#p-thinking-v2-001646",
+      "audioref": "bad-events-and-fairness.mp3#t=1037.100,1054.870"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "bad-events-and-fairness.html#p-thinking-v2-001647",
+      "audioref": "bad-events-and-fairness.mp3#t=1055.220,1060.820"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "bad-events-and-fairness.html#p-thinking-v2-001648",
+      "audioref": "bad-events-and-fairness.mp3#t=1061.170,1086.090"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "bad-events-and-fairness.html#p-thinking-v2-001649",
+      "audioref": "bad-events-and-fairness.mp3#t=1086.440,1117.870"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "bad-events-and-fairness.html#p-thinking-v2-001650",
+      "audioref": "bad-events-and-fairness.mp3#t=1118.220,1164.070"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "bad-events-and-fairness.html#p-thinking-v2-001651",
+      "audioref": "bad-events-and-fairness.mp3#t=1164.420,1265.030"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "bad-events-and-fairness.html#p-thinking-v2-001652",
+      "audioref": "bad-events-and-fairness.mp3#t=1265.380,1315.300"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "bad-events-and-fairness.html#p-thinking-v2-001653",
+      "audioref": "bad-events-and-fairness.mp3#t=1315.650,1369.100"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "bad-events-and-fairness.html#p-thinking-v2-001654",
+      "audioref": "bad-events-and-fairness.mp3#t=1369.450,1371.370"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "bad-events-and-fairness.html#p-thinking-v2-001655",
+      "audioref": "bad-events-and-fairness.mp3#t=1371.720,1379.770"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "bad-events-and-fairness.html#p-thinking-v2-001656",
+      "audioref": "bad-events-and-fairness.mp3#t=1380.120,1388.140"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "bad-events-and-fairness.html#p-thinking-v2-001657",
+      "audioref": "bad-events-and-fairness.mp3#t=1388.490,1397.350"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "bad-events-and-fairness.html#p-thinking-v2-001658",
+      "audioref": "bad-events-and-fairness.mp3#t=1397.700,1406.220"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "bad-events-and-fairness.html#p-thinking-v2-001659",
+      "audioref": "bad-events-and-fairness.mp3#t=1406.570,1412.250"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "bad-events-and-fairness.html#p-thinking-v2-001660",
+      "audioref": "bad-events-and-fairness.mp3#t=1412.600,1414.880"
+    }
+  ]
+}

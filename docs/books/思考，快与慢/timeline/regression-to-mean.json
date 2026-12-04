@@ -1,0 +1,416 @@
+{
+  "version": 2,
+  "book": "思考，快与慢",
+  "chapter": "ch20",
+  "title": "第17章 所有表现都会回归平均值",
+  "audio": "regression-to-mean.mp3",
+  "duration": 1372.16,
+  "guided": [
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "regression-to-mean.html#p-thinking-v2-001011",
+      "audioref": "regression-to-mean.mp3#t=0.000,4.160"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "regression-to-mean.html#p-thinking-v2-001012",
+      "audioref": "regression-to-mean.mp3#t=4.510,30.420"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "regression-to-mean.html#p-thinking-v2-001013",
+      "audioref": "regression-to-mean.mp3#t=30.770,71.940"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "regression-to-mean.html#p-thinking-v2-001014",
+      "audioref": "regression-to-mean.mp3#t=72.290,135.010"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "regression-to-mean.html#p-thinking-v2-001015",
+      "audioref": "regression-to-mean.mp3#t=135.360,186.030"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "regression-to-mean.html#p-thinking-v2-001016",
+      "audioref": "regression-to-mean.mp3#t=186.380,233.890"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "regression-to-mean.html#p-thinking-v2-001017",
+      "audioref": "regression-to-mean.mp3#t=234.240,237.400"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "regression-to-mean.html#p-thinking-v2-001018",
+      "audioref": "regression-to-mean.mp3#t=237.750,247.950"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "regression-to-mean.html#p-thinking-v2-001019",
+      "audioref": "regression-to-mean.mp3#t=248.300,254.190"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "regression-to-mean.html#p-thinking-v2-001020",
+      "audioref": "regression-to-mean.mp3#t=254.540,310.710"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "regression-to-mean.html#p-thinking-v2-001021",
+      "audioref": "regression-to-mean.mp3#t=311.060,337.370"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "regression-to-mean.html#p-thinking-v2-001022",
+      "audioref": "regression-to-mean.mp3#t=337.720,343.920"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "regression-to-mean.html#p-thinking-v2-001023",
+      "audioref": "regression-to-mean.mp3#t=344.270,350.230"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "regression-to-mean.html#p-thinking-v2-001024",
+      "audioref": "regression-to-mean.mp3#t=350.580,398.590"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "regression-to-mean.html#p-thinking-v2-001025",
+      "audioref": "regression-to-mean.mp3#t=398.940,410.210"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "regression-to-mean.html#p-thinking-v2-001026",
+      "audioref": "regression-to-mean.mp3#t=410.560,420.600"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "regression-to-mean.html#p-thinking-v2-001027",
+      "audioref": "regression-to-mean.mp3#t=420.950,428.370"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "regression-to-mean.html#p-thinking-v2-001028",
+      "audioref": "regression-to-mean.mp3#t=428.720,475.120"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "regression-to-mean.html#p-thinking-v2-001029",
+      "audioref": "regression-to-mean.mp3#t=475.470,503.500"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "regression-to-mean.html#p-thinking-v2-001030",
+      "audioref": "regression-to-mean.mp3#t=503.850,549.820"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "regression-to-mean.html#p-thinking-v2-001031",
+      "audioref": "regression-to-mean.mp3#t=550.170,627.140"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "regression-to-mean.html#p-thinking-v2-001032",
+      "audioref": "regression-to-mean.mp3#t=627.490,630.770"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "regression-to-mean.html#p-thinking-v2-001033",
+      "audioref": "regression-to-mean.mp3#t=631.120,652.080"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "regression-to-mean.html#p-thinking-v2-001034",
+      "audioref": "regression-to-mean.mp3#t=652.430,676.940"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "regression-to-mean.html#p-thinking-v2-001035",
+      "audioref": "regression-to-mean.mp3#t=677.290,707.240"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "regression-to-mean.html#p-thinking-v2-001036",
+      "audioref": "regression-to-mean.mp3#t=707.590,746.820"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "regression-to-mean.html#p-thinking-v2-001037",
+      "audioref": "regression-to-mean.mp3#t=747.170,783.860"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "regression-to-mean.html#p-thinking-v2-001038",
+      "audioref": "regression-to-mean.mp3#t=784.210,785.570"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "regression-to-mean.html#p-thinking-v2-001039",
+      "audioref": "regression-to-mean.mp3#t=785.920,789.200"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "regression-to-mean.html#p-thinking-v2-001040",
+      "audioref": "regression-to-mean.mp3#t=789.550,792.710"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "regression-to-mean.html#p-thinking-v2-001041",
+      "audioref": "regression-to-mean.mp3#t=793.060,796.780"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "regression-to-mean.html#p-thinking-v2-001042",
+      "audioref": "regression-to-mean.mp3#t=797.130,803.010"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "regression-to-mean.html#p-thinking-v2-001043",
+      "audioref": "regression-to-mean.mp3#t=803.360,806.720"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "regression-to-mean.html#p-thinking-v2-001044",
+      "audioref": "regression-to-mean.mp3#t=807.070,810.750"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "regression-to-mean.html#p-thinking-v2-001045",
+      "audioref": "regression-to-mean.mp3#t=811.100,843.240"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "regression-to-mean.html#p-thinking-v2-001046",
+      "audioref": "regression-to-mean.mp3#t=843.590,864.590"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "regression-to-mean.html#p-thinking-v2-001047",
+      "audioref": "regression-to-mean.mp3#t=864.940,877.310"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "regression-to-mean.html#p-thinking-v2-001048",
+      "audioref": "regression-to-mean.mp3#t=877.660,894.290"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "regression-to-mean.html#p-thinking-v2-001049",
+      "audioref": "regression-to-mean.mp3#t=894.640,917.940"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "regression-to-mean.html#p-thinking-v2-001050",
+      "audioref": "regression-to-mean.mp3#t=918.290,922.210"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "regression-to-mean.html#p-thinking-v2-001051",
+      "audioref": "regression-to-mean.mp3#t=922.560,926.760"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "regression-to-mean.html#p-thinking-v2-001052",
+      "audioref": "regression-to-mean.mp3#t=927.110,954.030"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "regression-to-mean.html#p-thinking-v2-001053",
+      "audioref": "regression-to-mean.mp3#t=954.380,957.940"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "regression-to-mean.html#p-thinking-v2-001054",
+      "audioref": "regression-to-mean.mp3#t=958.290,990.030"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "regression-to-mean.html#p-thinking-v2-001055",
+      "audioref": "regression-to-mean.mp3#t=990.380,994.060"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "regression-to-mean.html#p-thinking-v2-001056",
+      "audioref": "regression-to-mean.mp3#t=994.410,1032.270"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "regression-to-mean.html#p-thinking-v2-001057",
+      "audioref": "regression-to-mean.mp3#t=1032.620,1121.820"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "regression-to-mean.html#p-thinking-v2-001058",
+      "audioref": "regression-to-mean.mp3#t=1122.170,1149.130"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "regression-to-mean.html#p-thinking-v2-001059",
+      "audioref": "regression-to-mean.mp3#t=1149.480,1155.800"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "regression-to-mean.html#p-thinking-v2-001060",
+      "audioref": "regression-to-mean.mp3#t=1156.150,1242.960"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "regression-to-mean.html#p-thinking-v2-001061",
+      "audioref": "regression-to-mean.mp3#t=1243.310,1269.070"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "regression-to-mean.html#p-thinking-v2-001062",
+      "audioref": "regression-to-mean.mp3#t=1269.420,1282.620"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "regression-to-mean.html#p-thinking-v2-001063",
+      "audioref": "regression-to-mean.mp3#t=1282.970,1312.750"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "regression-to-mean.html#p-thinking-v2-001064",
+      "audioref": "regression-to-mean.mp3#t=1313.100,1343.410"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "regression-to-mean.html#p-thinking-v2-001065",
+      "audioref": "regression-to-mean.mp3#t=1343.760,1346.130"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "regression-to-mean.html#p-thinking-v2-001066",
+      "audioref": "regression-to-mean.mp3#t=1346.480,1353.950"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "regression-to-mean.html#p-thinking-v2-001067",
+      "audioref": "regression-to-mean.mp3#t=1354.300,1362.980"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "regression-to-mean.html#p-thinking-v2-001068",
+      "audioref": "regression-to-mean.mp3#t=1363.330,1372.160"
+    }
+  ]
+}

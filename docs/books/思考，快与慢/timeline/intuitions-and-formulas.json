@@ -1,0 +1,332 @@
+{
+  "version": 2,
+  "book": "思考，快与慢",
+  "chapter": "ch25",
+  "title": "第21章 直觉判断与公式运算，孰优孰劣？",
+  "audio": "intuitions-and-formulas.mp3",
+  "duration": 1675.46,
+  "guided": [
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "intuitions-and-formulas.html#p-thinking-v2-001239",
+      "audioref": "intuitions-and-formulas.mp3#t=0.000,4.960"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "intuitions-and-formulas.html#p-thinking-v2-001240",
+      "audioref": "intuitions-and-formulas.mp3#t=5.310,61.190"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "intuitions-and-formulas.html#p-thinking-v2-001241",
+      "audioref": "intuitions-and-formulas.mp3#t=61.540,120.490"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "intuitions-and-formulas.html#p-thinking-v2-001242",
+      "audioref": "intuitions-and-formulas.mp3#t=120.840,156.370"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "intuitions-and-formulas.html#p-thinking-v2-001243",
+      "audioref": "intuitions-and-formulas.mp3#t=156.720,207.960"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "intuitions-and-formulas.html#p-thinking-v2-001244",
+      "audioref": "intuitions-and-formulas.mp3#t=208.310,222.520"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "intuitions-and-formulas.html#p-thinking-v2-001245",
+      "audioref": "intuitions-and-formulas.mp3#t=222.870,225.830"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "intuitions-and-formulas.html#p-thinking-v2-001246",
+      "audioref": "intuitions-and-formulas.mp3#t=226.180,272.680"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "intuitions-and-formulas.html#p-thinking-v2-001247",
+      "audioref": "intuitions-and-formulas.mp3#t=273.030,344.680"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "intuitions-and-formulas.html#p-thinking-v2-001248",
+      "audioref": "intuitions-and-formulas.mp3#t=345.030,415.590"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "intuitions-and-formulas.html#p-thinking-v2-001249",
+      "audioref": "intuitions-and-formulas.mp3#t=415.940,477.200"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "intuitions-and-formulas.html#p-thinking-v2-001250",
+      "audioref": "intuitions-and-formulas.mp3#t=477.550,536.960"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "intuitions-and-formulas.html#p-thinking-v2-001251",
+      "audioref": "intuitions-and-formulas.mp3#t=537.310,586.900"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "intuitions-and-formulas.html#p-thinking-v2-001252",
+      "audioref": "intuitions-and-formulas.mp3#t=587.250,651.640"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "intuitions-and-formulas.html#p-thinking-v2-001253",
+      "audioref": "intuitions-and-formulas.mp3#t=651.990,676.550"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "intuitions-and-formulas.html#p-thinking-v2-001254",
+      "audioref": "intuitions-and-formulas.mp3#t=676.900,679.820"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "intuitions-and-formulas.html#p-thinking-v2-001255",
+      "audioref": "intuitions-and-formulas.mp3#t=680.170,683.010"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "intuitions-and-formulas.html#p-thinking-v2-001256",
+      "audioref": "intuitions-and-formulas.mp3#t=683.360,701.930"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "intuitions-and-formulas.html#p-thinking-v2-001257",
+      "audioref": "intuitions-and-formulas.mp3#t=702.280,744.750"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "intuitions-and-formulas.html#p-thinking-v2-001258",
+      "audioref": "intuitions-and-formulas.mp3#t=745.100,823.260"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "intuitions-and-formulas.html#p-thinking-v2-001259",
+      "audioref": "intuitions-and-formulas.mp3#t=823.610,826.530"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "intuitions-and-formulas.html#p-thinking-v2-001260",
+      "audioref": "intuitions-and-formulas.mp3#t=826.880,845.060"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "intuitions-and-formulas.html#p-thinking-v2-001261",
+      "audioref": "intuitions-and-formulas.mp3#t=845.410,866.870"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "intuitions-and-formulas.html#p-thinking-v2-001262",
+      "audioref": "intuitions-and-formulas.mp3#t=867.220,921.100"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "intuitions-and-formulas.html#p-thinking-v2-001263",
+      "audioref": "intuitions-and-formulas.mp3#t=921.450,977.930"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "intuitions-and-formulas.html#p-thinking-v2-001264",
+      "audioref": "intuitions-and-formulas.mp3#t=978.280,1024.550"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "intuitions-and-formulas.html#p-thinking-v2-001265",
+      "audioref": "intuitions-and-formulas.mp3#t=1024.900,1073.820"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "intuitions-and-formulas.html#p-thinking-v2-001266",
+      "audioref": "intuitions-and-formulas.mp3#t=1074.170,1123.590"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "intuitions-and-formulas.html#p-thinking-v2-001267",
+      "audioref": "intuitions-and-formulas.mp3#t=1123.940,1174.880"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "intuitions-and-formulas.html#p-thinking-v2-001268",
+      "audioref": "intuitions-and-formulas.mp3#t=1175.230,1178.710"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "intuitions-and-formulas.html#p-thinking-v2-001269",
+      "audioref": "intuitions-and-formulas.mp3#t=1179.060,1212.880"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "intuitions-and-formulas.html#p-thinking-v2-001270",
+      "audioref": "intuitions-and-formulas.mp3#t=1213.230,1259.960"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "intuitions-and-formulas.html#p-thinking-v2-001271",
+      "audioref": "intuitions-and-formulas.mp3#t=1260.310,1283.060"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "intuitions-and-formulas.html#p-thinking-v2-001272",
+      "audioref": "intuitions-and-formulas.mp3#t=1283.410,1328.110"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "intuitions-and-formulas.html#p-thinking-v2-001273",
+      "audioref": "intuitions-and-formulas.mp3#t=1328.460,1368.930"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "intuitions-and-formulas.html#p-thinking-v2-001274",
+      "audioref": "intuitions-and-formulas.mp3#t=1369.280,1410.690"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "intuitions-and-formulas.html#p-thinking-v2-001275",
+      "audioref": "intuitions-and-formulas.mp3#t=1411.040,1443.030"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "intuitions-and-formulas.html#p-thinking-v2-001276",
+      "audioref": "intuitions-and-formulas.mp3#t=1443.380,1468.930"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "intuitions-and-formulas.html#p-thinking-v2-001277",
+      "audioref": "intuitions-and-formulas.mp3#t=1469.280,1508.930"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "intuitions-and-formulas.html#p-thinking-v2-001278",
+      "audioref": "intuitions-and-formulas.mp3#t=1509.280,1543.110"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "intuitions-and-formulas.html#p-thinking-v2-001279",
+      "audioref": "intuitions-and-formulas.mp3#t=1543.460,1592.490"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "intuitions-and-formulas.html#p-thinking-v2-001280",
+      "audioref": "intuitions-and-formulas.mp3#t=1592.840,1646.310"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "intuitions-and-formulas.html#p-thinking-v2-001281",
+      "audioref": "intuitions-and-formulas.mp3#t=1646.660,1649.780"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "intuitions-and-formulas.html#p-thinking-v2-001282",
+      "audioref": "intuitions-and-formulas.mp3#t=1650.130,1656.730"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "intuitions-and-formulas.html#p-thinking-v2-001283",
+      "audioref": "intuitions-and-formulas.mp3#t=1657.080,1666.280"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "intuitions-and-formulas.html#p-thinking-v2-001284",
+      "audioref": "intuitions-and-formulas.mp3#t=1666.630,1675.460"
+    }
+  ]
+}

@@ -1,0 +1,752 @@
+{
+  "version": 2,
+  "book": "信息简史",
+  "chapter": "ch07",
+  "title": "第6章 新电线，新逻辑（没有别的什么东西比它更严密地为未知所包裹）",
+  "audio": "new-wires-new-logic.mp3",
+  "duration": 4711.51,
+  "guided": [
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-wires-new-logic.html#p-info-history-v2-000677",
+      "audioref": "new-wires-new-logic.mp3#t=0.000,7.200"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-wires-new-logic.html#p-info-history-v2-000678",
+      "audioref": "new-wires-new-logic.mp3#t=7.550,20.250"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-wires-new-logic.html#p-info-history-v2-000679",
+      "audioref": "new-wires-new-logic.mp3#t=20.600,24.060"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-wires-new-logic.html#p-info-history-v2-000680",
+      "audioref": "new-wires-new-logic.mp3#t=24.410,108.380"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-wires-new-logic.html#p-info-history-v2-000681",
+      "audioref": "new-wires-new-logic.mp3#t=108.730,265.420"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-wires-new-logic.html#p-info-history-v2-000682",
+      "audioref": "new-wires-new-logic.mp3#t=265.770,344.400"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-wires-new-logic.html#p-info-history-v2-000684",
+      "audioref": "new-wires-new-logic.mp3#t=344.750,387.030"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-wires-new-logic.html#p-info-history-v2-000685",
+      "audioref": "new-wires-new-logic.mp3#t=387.380,390.340"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-wires-new-logic.html#p-info-history-v2-000686",
+      "audioref": "new-wires-new-logic.mp3#t=390.690,393.970"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-wires-new-logic.html#p-info-history-v2-000687",
+      "audioref": "new-wires-new-logic.mp3#t=394.320,430.230"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-wires-new-logic.html#p-info-history-v2-000688",
+      "audioref": "new-wires-new-logic.mp3#t=430.580,485.510"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-wires-new-logic.html#p-info-history-v2-000689",
+      "audioref": "new-wires-new-logic.mp3#t=485.860,543.560"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-wires-new-logic.html#p-info-history-v2-000690",
+      "audioref": "new-wires-new-logic.mp3#t=543.910,623.750"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-wires-new-logic.html#p-info-history-v2-000691",
+      "audioref": "new-wires-new-logic.mp3#t=624.100,628.220"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-wires-new-logic.html#p-info-history-v2-000692",
+      "audioref": "new-wires-new-logic.mp3#t=628.570,675.900"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-wires-new-logic.html#p-info-history-v2-000693",
+      "audioref": "new-wires-new-logic.mp3#t=676.250,812.280"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-wires-new-logic.html#p-info-history-v2-000694",
+      "audioref": "new-wires-new-logic.mp3#t=812.630,895.980"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-wires-new-logic.html#p-info-history-v2-000695",
+      "audioref": "new-wires-new-logic.mp3#t=896.330,899.810"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-wires-new-logic.html#p-info-history-v2-000697",
+      "audioref": "new-wires-new-logic.mp3#t=900.160,933.360"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-wires-new-logic.html#p-info-history-v2-000698",
+      "audioref": "new-wires-new-logic.mp3#t=933.710,941.830"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-wires-new-logic.html#p-info-history-v2-000699",
+      "audioref": "new-wires-new-logic.mp3#t=942.180,955.770"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-wires-new-logic.html#p-info-history-v2-000700",
+      "audioref": "new-wires-new-logic.mp3#t=956.120,965.270"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-wires-new-logic.html#p-info-history-v2-000701",
+      "audioref": "new-wires-new-logic.mp3#t=965.620,1030.390"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-wires-new-logic.html#p-info-history-v2-000702",
+      "audioref": "new-wires-new-logic.mp3#t=1030.740,1047.580"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-wires-new-logic.html#p-info-history-v2-000703",
+      "audioref": "new-wires-new-logic.mp3#t=1047.930,1120.880"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-wires-new-logic.html#p-info-history-v2-000704",
+      "audioref": "new-wires-new-logic.mp3#t=1121.230,1147.490"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-wires-new-logic.html#p-info-history-v2-000705",
+      "audioref": "new-wires-new-logic.mp3#t=1147.840,1236.480"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-wires-new-logic.html#p-info-history-v2-000706",
+      "audioref": "new-wires-new-logic.mp3#t=1236.830,1252.700"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-wires-new-logic.html#p-info-history-v2-000707",
+      "audioref": "new-wires-new-logic.mp3#t=1253.050,1297.580"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-wires-new-logic.html#p-info-history-v2-000708",
+      "audioref": "new-wires-new-logic.mp3#t=1297.930,1319.750"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-wires-new-logic.html#p-info-history-v2-000709",
+      "audioref": "new-wires-new-logic.mp3#t=1320.100,1322.076"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-wires-new-logic.html#p-info-history-v2-000709-part2",
+      "audioref": "new-wires-new-logic.mp3#t=1322.076,1333.710"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-wires-new-logic.html#p-info-history-v2-000711",
+      "audioref": "new-wires-new-logic.mp3#t=1334.060,1421.490"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-wires-new-logic.html#p-info-history-v2-000712",
+      "audioref": "new-wires-new-logic.mp3#t=1421.840,1488.690"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-wires-new-logic.html#p-info-history-v2-000713",
+      "audioref": "new-wires-new-logic.mp3#t=1489.040,1546.940"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-wires-new-logic.html#p-info-history-v2-000714",
+      "audioref": "new-wires-new-logic.mp3#t=1547.290,1551.010"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-wires-new-logic.html#p-info-history-v2-000715",
+      "audioref": "new-wires-new-logic.mp3#t=1551.360,1555.620"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-wires-new-logic.html#p-info-history-v2-000716",
+      "audioref": "new-wires-new-logic.mp3#t=1555.970,1615.900"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-wires-new-logic.html#p-info-history-v2-000717",
+      "audioref": "new-wires-new-logic.mp3#t=1616.250,1619.050"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-wires-new-logic.html#p-info-history-v2-000718",
+      "audioref": "new-wires-new-logic.mp3#t=1619.400,1691.300"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-wires-new-logic.html#p-info-history-v2-000719",
+      "audioref": "new-wires-new-logic.mp3#t=1691.650,1744.660"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-wires-new-logic.html#p-info-history-v2-000720",
+      "audioref": "new-wires-new-logic.mp3#t=1745.010,1779.510"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-wires-new-logic.html#p-info-history-v2-000721",
+      "audioref": "new-wires-new-logic.mp3#t=1779.860,1821.020"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-wires-new-logic.html#p-info-history-v2-000722",
+      "audioref": "new-wires-new-logic.mp3#t=1821.370,1878.960"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-wires-new-logic.html#p-info-history-v2-000723",
+      "audioref": "new-wires-new-logic.mp3#t=1879.310,1921.540"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-wires-new-logic.html#p-info-history-v2-000724",
+      "audioref": "new-wires-new-logic.mp3#t=1921.890,1949.670"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-wires-new-logic.html#p-info-history-v2-000725",
+      "audioref": "new-wires-new-logic.mp3#t=1950.020,2004.700"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-wires-new-logic.html#p-info-history-v2-000726",
+      "audioref": "new-wires-new-logic.mp3#t=2005.050,2036.970"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-wires-new-logic.html#p-info-history-v2-000727",
+      "audioref": "new-wires-new-logic.mp3#t=2037.320,2039.269"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-wires-new-logic.html#p-info-history-v2-000727-part2",
+      "audioref": "new-wires-new-logic.mp3#t=2039.269,2056.160"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-wires-new-logic.html#p-info-history-v2-000729",
+      "audioref": "new-wires-new-logic.mp3#t=2056.510,2074.080"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-wires-new-logic.html#p-info-history-v2-000730",
+      "audioref": "new-wires-new-logic.mp3#t=2074.430,2092.380"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-wires-new-logic.html#p-info-history-v2-000731",
+      "audioref": "new-wires-new-logic.mp3#t=2092.730,2128.350"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-wires-new-logic.html#p-info-history-v2-000732",
+      "audioref": "new-wires-new-logic.mp3#t=2128.700,2147.260"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-wires-new-logic.html#p-info-history-v2-000733",
+      "audioref": "new-wires-new-logic.mp3#t=2147.610,2161.360"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-wires-new-logic.html#p-info-history-v2-000734",
+      "audioref": "new-wires-new-logic.mp3#t=2161.710,2231.770"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-wires-new-logic.html#p-info-history-v2-000735",
+      "audioref": "new-wires-new-logic.mp3#t=2232.120,2271.700"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-wires-new-logic.html#p-info-history-v2-000736",
+      "audioref": "new-wires-new-logic.mp3#t=2272.050,2280.820"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-wires-new-logic.html#p-info-history-v2-000737",
+      "audioref": "new-wires-new-logic.mp3#t=2281.170,2296.740"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-wires-new-logic.html#p-info-history-v2-000738",
+      "audioref": "new-wires-new-logic.mp3#t=2297.090,2375.860"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-wires-new-logic.html#p-info-history-v2-000739",
+      "audioref": "new-wires-new-logic.mp3#t=2376.210,2461.350"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-wires-new-logic.html#p-info-history-v2-000740",
+      "audioref": "new-wires-new-logic.mp3#t=2461.700,2561.570"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-wires-new-logic.html#p-info-history-v2-000741",
+      "audioref": "new-wires-new-logic.mp3#t=2561.920,2601.760"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-wires-new-logic.html#p-info-history-v2-000742",
+      "audioref": "new-wires-new-logic.mp3#t=2602.110,2639.080"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-wires-new-logic.html#p-info-history-v2-000743",
+      "audioref": "new-wires-new-logic.mp3#t=2639.430,2688.610"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-wires-new-logic.html#p-info-history-v2-000744",
+      "audioref": "new-wires-new-logic.mp3#t=2688.960,2793.620"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-wires-new-logic.html#p-info-history-v2-000745",
+      "audioref": "new-wires-new-logic.mp3#t=2793.970,2851.480"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-wires-new-logic.html#p-info-history-v2-000746",
+      "audioref": "new-wires-new-logic.mp3#t=2851.830,2901.460"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-wires-new-logic.html#p-info-history-v2-000747",
+      "audioref": "new-wires-new-logic.mp3#t=2901.810,2972.960"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-wires-new-logic.html#p-info-history-v2-000748",
+      "audioref": "new-wires-new-logic.mp3#t=2973.310,3004.890"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-wires-new-logic.html#p-info-history-v2-000749",
+      "audioref": "new-wires-new-logic.mp3#t=3005.240,3052.970"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-wires-new-logic.html#p-info-history-v2-000750",
+      "audioref": "new-wires-new-logic.mp3#t=3053.320,3095.080"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-wires-new-logic.html#p-info-history-v2-000751",
+      "audioref": "new-wires-new-logic.mp3#t=3095.430,3146.880"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-wires-new-logic.html#p-info-history-v2-000752",
+      "audioref": "new-wires-new-logic.mp3#t=3147.230,3159.140"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-wires-new-logic.html#p-info-history-v2-000753",
+      "audioref": "new-wires-new-logic.mp3#t=3159.490,3241.480"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-wires-new-logic.html#p-info-history-v2-000754",
+      "audioref": "new-wires-new-logic.mp3#t=3241.830,3278.620"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-wires-new-logic.html#p-info-history-v2-000755",
+      "audioref": "new-wires-new-logic.mp3#t=3278.970,3387.040"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-wires-new-logic.html#p-info-history-v2-000756",
+      "audioref": "new-wires-new-logic.mp3#t=3387.390,3475.820"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-wires-new-logic.html#p-info-history-v2-000757",
+      "audioref": "new-wires-new-logic.mp3#t=3476.170,3550.810"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-wires-new-logic.html#p-info-history-v2-000758",
+      "audioref": "new-wires-new-logic.mp3#t=3551.160,3668.380"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-wires-new-logic.html#p-info-history-v2-000759",
+      "audioref": "new-wires-new-logic.mp3#t=3668.730,3734.840"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-wires-new-logic.html#p-info-history-v2-000760",
+      "audioref": "new-wires-new-logic.mp3#t=3735.190,3830.520"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-wires-new-logic.html#p-info-history-v2-000761",
+      "audioref": "new-wires-new-logic.mp3#t=3830.870,3868.930"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-wires-new-logic.html#p-info-history-v2-000762",
+      "audioref": "new-wires-new-logic.mp3#t=3869.280,3886.970"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-wires-new-logic.html#p-info-history-v2-000763",
+      "audioref": "new-wires-new-logic.mp3#t=3887.320,3920.530"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-wires-new-logic.html#p-info-history-v2-000764",
+      "audioref": "new-wires-new-logic.mp3#t=3920.880,3951.230"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-wires-new-logic.html#p-info-history-v2-000765",
+      "audioref": "new-wires-new-logic.mp3#t=3951.580,3982.450"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-wires-new-logic.html#p-info-history-v2-000766",
+      "audioref": "new-wires-new-logic.mp3#t=3982.800,4004.240"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-wires-new-logic.html#p-info-history-v2-000767",
+      "audioref": "new-wires-new-logic.mp3#t=4004.590,4082.060"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-wires-new-logic.html#p-info-history-v2-000768",
+      "audioref": "new-wires-new-logic.mp3#t=4082.410,4179.530"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-wires-new-logic.html#p-info-history-v2-000769",
+      "audioref": "new-wires-new-logic.mp3#t=4179.880,4268.800"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-wires-new-logic.html#p-info-history-v2-000770",
+      "audioref": "new-wires-new-logic.mp3#t=4269.150,4322.080"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-wires-new-logic.html#p-info-history-v2-000771",
+      "audioref": "new-wires-new-logic.mp3#t=4322.430,4356.250"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-wires-new-logic.html#p-info-history-v2-000772",
+      "audioref": "new-wires-new-logic.mp3#t=4356.600,4448.170"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-wires-new-logic.html#p-info-history-v2-000773",
+      "audioref": "new-wires-new-logic.mp3#t=4448.520,4465.710"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-wires-new-logic.html#p-info-history-v2-000774",
+      "audioref": "new-wires-new-logic.mp3#t=4466.060,4477.380"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-wires-new-logic.html#p-info-history-v2-000775",
+      "audioref": "new-wires-new-logic.mp3#t=4477.730,4504.640"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-wires-new-logic.html#p-info-history-v2-000776",
+      "audioref": "new-wires-new-logic.mp3#t=4504.990,4536.980"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-wires-new-logic.html#p-info-history-v2-000777",
+      "audioref": "new-wires-new-logic.mp3#t=4537.330,4537.613"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-wires-new-logic.html#p-info-history-v2-000777-part2",
+      "audioref": "new-wires-new-logic.mp3#t=4537.613,4542.290"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-wires-new-logic.html#p-info-history-v2-000779",
+      "audioref": "new-wires-new-logic.mp3#t=4542.640,4543.461"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-wires-new-logic.html#p-info-history-v2-000779-part2",
+      "audioref": "new-wires-new-logic.mp3#t=4543.461,4594.130"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-wires-new-logic.html#p-info-history-v2-000781",
+      "audioref": "new-wires-new-logic.mp3#t=4594.480,4605.430"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-wires-new-logic.html#p-info-history-v2-000782",
+      "audioref": "new-wires-new-logic.mp3#t=4605.780,4641.650"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-wires-new-logic.html#p-info-history-v2-000783",
+      "audioref": "new-wires-new-logic.mp3#t=4642.000,4691.130"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "new-wires-new-logic.html#p-info-history-v2-000784",
+      "audioref": "new-wires-new-logic.mp3#t=4691.480,4711.160"
+    }
+  ]
+}

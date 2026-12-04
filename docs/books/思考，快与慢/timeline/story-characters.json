@@ -1,0 +1,556 @@
+{
+  "version": 2,
+  "book": "思考，快与慢",
+  "chapter": "ch03",
+  "title": "第1章 一张愤怒的脸和一道乘法题",
+  "audio": "story-characters.mp3",
+  "duration": 1607.97,
+  "guided": [
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "story-characters.html#p-thinking-v2-000127",
+      "audioref": "story-characters.mp3#t=0.000,3.960"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "story-characters.html#p-thinking-v2-000128",
+      "audioref": "story-characters.mp3#t=4.310,8.790"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "story-characters.html#p-thinking-v2-000129",
+      "audioref": "story-characters.mp3#t=9.140,9.546"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "story-characters.html#p-thinking-v2-000129-part2",
+      "audioref": "story-characters.mp3#t=9.546,52.750"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "story-characters.html#p-thinking-v2-000131",
+      "audioref": "story-characters.mp3#t=53.100,55.460"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "story-characters.html#p-thinking-v2-000132",
+      "audioref": "story-characters.mp3#t=55.810,57.250"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "story-characters.html#p-thinking-v2-000133",
+      "audioref": "story-characters.mp3#t=57.600,91.210"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "story-characters.html#p-thinking-v2-000134",
+      "audioref": "story-characters.mp3#t=91.560,146.250"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "story-characters.html#p-thinking-v2-000135",
+      "audioref": "story-characters.mp3#t=146.600,148.320"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "story-characters.html#p-thinking-v2-000136",
+      "audioref": "story-characters.mp3#t=148.670,175.290"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "story-characters.html#p-thinking-v2-000137",
+      "audioref": "story-characters.mp3#t=175.640,183.300"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "story-characters.html#p-thinking-v2-000138",
+      "audioref": "story-characters.mp3#t=183.650,204.980"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "story-characters.html#p-thinking-v2-000139",
+      "audioref": "story-characters.mp3#t=205.330,258.720"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "story-characters.html#p-thinking-v2-000140",
+      "audioref": "story-characters.mp3#t=259.070,265.310"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "story-characters.html#p-thinking-v2-000141",
+      "audioref": "story-characters.mp3#t=265.660,268.020"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "story-characters.html#p-thinking-v2-000142",
+      "audioref": "story-characters.mp3#t=268.370,270.210"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "story-characters.html#p-thinking-v2-000143",
+      "audioref": "story-characters.mp3#t=270.560,273.680"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "story-characters.html#p-thinking-v2-000144",
+      "audioref": "story-characters.mp3#t=274.030,277.390"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "story-characters.html#p-thinking-v2-000145",
+      "audioref": "story-characters.mp3#t=277.740,279.500"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "story-characters.html#p-thinking-v2-000146",
+      "audioref": "story-characters.mp3#t=279.850,281.930"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "story-characters.html#p-thinking-v2-000147",
+      "audioref": "story-characters.mp3#t=282.280,284.080"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "story-characters.html#p-thinking-v2-000148",
+      "audioref": "story-characters.mp3#t=284.430,287.270"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "story-characters.html#p-thinking-v2-000149",
+      "audioref": "story-characters.mp3#t=287.620,293.300"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "story-characters.html#p-thinking-v2-000150",
+      "audioref": "story-characters.mp3#t=293.650,295.010"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "story-characters.html#p-thinking-v2-000151",
+      "audioref": "story-characters.mp3#t=295.360,301.520"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "story-characters.html#p-thinking-v2-000152",
+      "audioref": "story-characters.mp3#t=301.870,370.180"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "story-characters.html#p-thinking-v2-000153",
+      "audioref": "story-characters.mp3#t=370.530,426.080"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "story-characters.html#p-thinking-v2-000154",
+      "audioref": "story-characters.mp3#t=426.430,439.900"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "story-characters.html#p-thinking-v2-000155",
+      "audioref": "story-characters.mp3#t=440.250,442.890"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "story-characters.html#p-thinking-v2-000156",
+      "audioref": "story-characters.mp3#t=443.240,445.000"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "story-characters.html#p-thinking-v2-000157",
+      "audioref": "story-characters.mp3#t=445.350,449.310"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "story-characters.html#p-thinking-v2-000158",
+      "audioref": "story-characters.mp3#t=449.660,452.020"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "story-characters.html#p-thinking-v2-000159",
+      "audioref": "story-characters.mp3#t=452.370,456.230"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "story-characters.html#p-thinking-v2-000160",
+      "audioref": "story-characters.mp3#t=456.580,458.500"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "story-characters.html#p-thinking-v2-000161",
+      "audioref": "story-characters.mp3#t=458.850,462.170"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "story-characters.html#p-thinking-v2-000162",
+      "audioref": "story-characters.mp3#t=462.520,466.280"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "story-characters.html#p-thinking-v2-000163",
+      "audioref": "story-characters.mp3#t=466.630,469.150"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "story-characters.html#p-thinking-v2-000164",
+      "audioref": "story-characters.mp3#t=469.500,475.540"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "story-characters.html#p-thinking-v2-000165",
+      "audioref": "story-characters.mp3#t=475.890,478.090"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "story-characters.html#p-thinking-v2-000166",
+      "audioref": "story-characters.mp3#t=478.440,479.880"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "story-characters.html#p-thinking-v2-000167",
+      "audioref": "story-characters.mp3#t=480.230,482.870"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "story-characters.html#p-thinking-v2-000168",
+      "audioref": "story-characters.mp3#t=483.220,533.130"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "story-characters.html#p-thinking-v2-000169",
+      "audioref": "story-characters.mp3#t=533.480,545.220"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "story-characters.html#p-thinking-v2-000170",
+      "audioref": "story-characters.mp3#t=545.570,604.400"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "story-characters.html#p-thinking-v2-000171",
+      "audioref": "story-characters.mp3#t=604.750,631.670"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "story-characters.html#p-thinking-v2-000172",
+      "audioref": "story-characters.mp3#t=632.020,729.620"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "story-characters.html#p-thinking-v2-000173",
+      "audioref": "story-characters.mp3#t=729.970,733.210"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "story-characters.html#p-thinking-v2-000174",
+      "audioref": "story-characters.mp3#t=733.560,780.930"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "story-characters.html#p-thinking-v2-000175",
+      "audioref": "story-characters.mp3#t=781.280,826.500"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "story-characters.html#p-thinking-v2-000176",
+      "audioref": "story-characters.mp3#t=826.850,855.570"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "story-characters.html#p-thinking-v2-000177",
+      "audioref": "story-characters.mp3#t=855.920,880.660"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "story-characters.html#p-thinking-v2-000178",
+      "audioref": "story-characters.mp3#t=881.010,910.970"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "story-characters.html#p-thinking-v2-000179",
+      "audioref": "story-characters.mp3#t=911.320,931.670"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "story-characters.html#p-thinking-v2-000180",
+      "audioref": "story-characters.mp3#t=932.020,933.900"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "story-characters.html#p-thinking-v2-000181",
+      "audioref": "story-characters.mp3#t=934.250,944.090"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "story-characters.html#p-thinking-v2-000182",
+      "audioref": "story-characters.mp3#t=944.440,963.950"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "story-characters.html#p-thinking-v2-000183",
+      "audioref": "story-characters.mp3#t=964.300,964.757"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "story-characters.html#p-thinking-v2-000183-part2",
+      "audioref": "story-characters.mp3#t=964.757,994.900"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "story-characters.html#p-thinking-v2-000185",
+      "audioref": "story-characters.mp3#t=995.250,1099.590"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "story-characters.html#p-thinking-v2-000186",
+      "audioref": "story-characters.mp3#t=1099.940,1103.020"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "story-characters.html#p-thinking-v2-000187",
+      "audioref": "story-characters.mp3#t=1103.370,1109.130"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "story-characters.html#p-thinking-v2-000188",
+      "audioref": "story-characters.mp3#t=1109.480,1109.937"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "story-characters.html#p-thinking-v2-000188-part2",
+      "audioref": "story-characters.mp3#t=1109.937,1141.950"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "story-characters.html#p-thinking-v2-000190",
+      "audioref": "story-characters.mp3#t=1142.300,1201.420"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "story-characters.html#p-thinking-v2-000191",
+      "audioref": "story-characters.mp3#t=1201.770,1256.220"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "story-characters.html#p-thinking-v2-000192",
+      "audioref": "story-characters.mp3#t=1256.570,1307.690"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "story-characters.html#p-thinking-v2-000193",
+      "audioref": "story-characters.mp3#t=1308.040,1371.280"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "story-characters.html#p-thinking-v2-000194",
+      "audioref": "story-characters.mp3#t=1371.630,1373.230"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "story-characters.html#p-thinking-v2-000195",
+      "audioref": "story-characters.mp3#t=1373.580,1388.740"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "story-characters.html#p-thinking-v2-000196",
+      "audioref": "story-characters.mp3#t=1389.090,1446.960"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "story-characters.html#p-thinking-v2-000197",
+      "audioref": "story-characters.mp3#t=1447.310,1481.550"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "story-characters.html#p-thinking-v2-000198",
+      "audioref": "story-characters.mp3#t=1481.900,1543.740"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "story-characters.html#p-thinking-v2-000199",
+      "audioref": "story-characters.mp3#t=1544.090,1549.510"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "story-characters.html#p-thinking-v2-000200",
+      "audioref": "story-characters.mp3#t=1549.860,1590.920"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "story-characters.html#p-thinking-v2-000201",
+      "audioref": "story-characters.mp3#t=1591.270,1593.910"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "story-characters.html#p-thinking-v2-000202",
+      "audioref": "story-characters.mp3#t=1594.260,1597.660"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "story-characters.html#p-thinking-v2-000203",
+      "audioref": "story-characters.mp3#t=1598.010,1603.280"
+    },
+    {
+      "role": [
+        "paragraph"
+      ],
+      "textref": "story-characters.html#p-thinking-v2-000204",
+      "audioref": "story-characters.mp3#t=1603.630,1607.970"
+    }
+  ]
+}
