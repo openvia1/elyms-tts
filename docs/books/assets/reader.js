@@ -55,6 +55,7 @@
   const data = JSON.parse($('page-data').textContent);
   const prefix = storagePrefix + data.book + ':';
   const old = read(prefix + data.chapter, {}) || {};
+  const lineFollow = data.lineFollow === true;
   const preferences = read(prefix + 'ui', null);
   const ui = preferences && typeof preferences === 'object' && !Array.isArray(preferences) ? preferences : {};
   const small = matchMedia('(max-width: 600px)');
@@ -67,8 +68,9 @@
   const player = $('player');
   const bar = $('bar');
   const playHere = $('play-here');
-  const times = paras.flatMap(p => p.subs.map(sub => sub[0]));
-  let audioTime = clamp(Number(old.t) || 0, 0, data.duration);
+  const times = lineFollow ? paras.map(p => p.s) : paras.flatMap(p => p.subs.map(sub => sub[0]));
+  let audioTime = clamp(recordingTime(old.t, old.audioRevision), 0, data.duration);
+  let linePainter;
   let pendingTime = null;
   let returnAfterSeek = false;
   let rate = clamp(Number(read(prefix + 'rate', 1)) || 1, .5, 2);
@@ -89,12 +91,19 @@
     let low = 0, high = list.length;
     while (low < high) {
       const mid = (low + high) >>> 1;
-      if (predicate(list[mid])) low = mid + 1;
+      if (predicate(list[mid], mid)) low = mid + 1;
       else high = mid;
     }
     return low - 1;
   }
-  function readLine() { return document.querySelector('.reader-head').getBoundingClientRect().bottom + 20; }
+  function recordingTime(value, revision) {
+    const time = Math.max(0, Number(value) || 0);
+    if (!time || !data.previousTimeline || revision === data.audioRevision) return time;
+    const index = findLastIndex(data.previousTimeline, item => item[0] <= time);
+    return data.previousTimeline[index]?.[2] ?? 0;
+  }
+  const head = document.querySelector('.reader-head');
+  function readLine() { return head.getBoundingClientRect().bottom + 20; }
   function locate() {
     const y = readLine();
     const index = Math.max(0, findLastIndex(anchors, node => node.getBoundingClientRect().top <= y));
@@ -122,6 +131,7 @@
     clearTimeout(saveTimer);
     saveTimer = 0;
     const position = { ...locate(), t: audioTime };
+    if (data.audioRevision) position.audioRevision = data.audioRevision;
     write(prefix + data.chapter, position);
     if (!document.hidden) write(prefix + 'last', { book: data.book, chapter: data.chapter, title: data.title, t: audioTime });
   }
@@ -141,7 +151,8 @@
   window.addEventListener('scroll', () => { if (!scrollFrame) scrollFrame = requestAnimationFrame(trackScroll); }, { passive: true });
   window.addEventListener('resize', () => {
     if (!ui.fs) applyUI();
-    if (lastAnchor) restore(lastAnchor);
+    if (linePainter?.following()) linePainter.refresh();
+    else if (lastAnchor) restore(lastAnchor);
     progress();
   });
   window.addEventListener('pageshow', e => { if (e.persisted) persist(); });
@@ -197,7 +208,10 @@
       const box = dialog.getBoundingClientRect();
       if (e.clientX < box.left || e.clientX > box.right || e.clientY < box.top || e.clientY > box.bottom) dialog.close();
     });
-    dialog.addEventListener('close', () => { dialogTrigger?.focus({ preventScroll: true }); });
+    dialog.addEventListener('close', () => {
+      dialogTrigger?.focus({ preventScroll: true });
+      linePainter?.refresh();
+    });
   }
   const art = $('art'), artViewport = $('art-viewport'), artScale = $('art-scale');
   function zoomArt(zoom) {
@@ -230,8 +244,12 @@
       showDialog($('note'), ref);
     } else if (!event.target.closest('button,a') && getSelection()?.isCollapsed) {
       const span = event.target.closest('.sg');
-      if (span && player && !player.hidden) { setDetached(false); seek(Number(span.dataset.t)); play(); }
-      else if (toolSheet.matches) tools(!$('tools').classList.contains('open'));
+      const paragraph = lineFollow && paras[byId.get(event.target.closest('[data-anchor]')?.id)];
+      if (player && !player.hidden && (paragraph || span)) {
+        setDetached(false);
+        seek(paragraph ? linePainter.timeAt(paragraph, event.clientY) : Number(span.dataset.t));
+        play();
+      } else if (toolSheet.matches) tools(!$('tools').classList.contains('open'));
     }
   });
   document.querySelector('.paper').addEventListener('click', e => {
@@ -244,6 +262,7 @@
     const id = locate().a;
     const paragraph = paras[byId.get(id)];
     if (paragraph) {
+      if (lineFollow) return linePainter.timeAt(paragraph, readLine());
       const spans = paragraph.node.querySelectorAll('.sg');
       const index = Math.max(0, findLastIndex(spans, span => span.getBoundingClientRect().top <= readLine()));
       return paragraph.subs[index]?.[0] ?? paragraph.s;
@@ -255,7 +274,9 @@
   function addMark() {
     const position = locate(), saved = marks();
     if (saved.some(m => m.c === data.chapter && m.a === position.a && Math.abs((m.r || 0) - position.r) < .05)) { toast('此处已有书签'); return; }
-    saved.push({ ...position, c: data.chapter, t: audioTime, x: $(position.a).textContent.trim().slice(0, 52) || '原书插图', ts: Date.now() });
+    const mark = { ...position, c: data.chapter, t: audioTime, x: $(position.a).textContent.trim().slice(0, 52) || '原书插图', ts: Date.now() };
+    if (data.audioRevision) mark.audioRevision = data.audioRevision;
+    saved.push(mark);
     write(prefix + 'marks', saved); renderMarks(); toast('已收藏当前位置');
   }
   function renderMarks() {
@@ -268,7 +289,10 @@
       open.className = 'mark-link';
       const params = new URLSearchParams();
       if (m.a) { params.set('anchor', m.a); params.set('r', Number(m.r) || 0); }
-      else params.set('time', Number(m.t) || 0);
+      else {
+        params.set('time', Number(m.t) || 0);
+        if (m.audioRevision) params.set('recording', m.audioRevision);
+      }
       open.href = chapter.h + '?' + params;
       const name = document.createElement('small'); name.textContent = chapter.t;
       open.append(name, m.x || '朗读 ' + fmt(m.t));
@@ -276,7 +300,7 @@
         if (m.c !== data.chapter) return;
         event.preventDefault(); $('marks').close();
         if (player && !player.hidden) setDetached(true);
-        restore(m.a ? m : { a: paraAt(m.t)?.id }); persist();
+        restore(m.a ? m : { a: paraAt(recordingTime(m.t, m.audioRevision))?.id }); persist();
       };
       remove.className = 'remove-mark'; remove.textContent = '移除'; remove.setAttribute('aria-label', '移除书签 ' + chapter.t);
       remove.onclick = () => { const fresh = marks(); const at = fresh.findIndex(x => x.ts === m.ts && x.c === m.c && x.t === m.t); if (at >= 0) fresh.splice(at, 1); write(prefix + 'marks', fresh); renderMarks(); $('add-mark').focus(); };
@@ -286,6 +310,139 @@
   }
   $('add-mark').onclick = addMark;
 
+  function makeLinePainter() {
+    const highlight = document.createElement('span');
+    highlight.id = 'line-highlight';
+    highlight.hidden = true;
+    highlight.setAttribute('aria-hidden', 'true');
+    reader.prepend(highlight);
+    document.body.classList.add('line-audio');
+    let layouts = new WeakMap();
+    let visibleLine, visibleParagraph;
+    let frame = 0;
+
+    function layoutFor(paragraph) {
+      const cached = layouts.get(paragraph.node);
+      if (cached) return cached;
+      const range = document.createRange();
+      const walker = document.createTreeWalker(paragraph.node, NodeFilter.SHOW_TEXT, {
+        acceptNode: text => text.parentElement.closest('a,button,template,script,style')
+          ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT,
+      });
+      const top = paragraph.node.getBoundingClientRect().top;
+      const nodes = [], fragments = [];
+      let offset = 0;
+      while (walker.nextNode()) {
+        const node = walker.currentNode;
+        if (!node.length) continue;
+        nodes.push({ node, offset });
+        offset += node.length;
+        range.selectNodeContents(node);
+        for (const rect of range.getClientRects()) {
+          if (rect.width && rect.height) {
+            fragments.push({ top: rect.top - top, bottom: rect.bottom - top, left: rect.left, right: rect.right });
+          }
+        }
+      }
+      const lines = [];
+      for (const rect of fragments.sort((a, b) => a.top - b.top)) {
+        const line = lines.at(-1);
+        if (line && Math.min(line.bottom, rect.bottom) - rect.top > Math.min(line.bottom-line.top, rect.bottom-rect.top) / 2) {
+          line.bottom = Math.max(line.bottom, rect.bottom);
+          line.left = Math.min(line.left, rect.left);
+          line.right = Math.max(line.right, rect.right);
+        } else lines.push(rect);
+      }
+      const result = { range, nodes, lines, cues: new Map() };
+      layouts.set(paragraph.node, result);
+      return result;
+    }
+    const midpoint = line => (line.top + line.bottom) / 2;
+    function nearLine(lines, y) {
+      const before = findLastIndex(lines, line => midpoint(line) <= y);
+      if (before < 0) return lines[0];
+      const after = lines[before + 1];
+      return after && midpoint(after) - y < y - midpoint(lines[before]) ? after : lines[before];
+    }
+    function lineForCue(paragraph, layout, index) {
+      if (layout.cues.has(index)) return layout.cues.get(index);
+      const [start, end] = paragraph.words[index];
+      const { nodes, lines, range } = layout;
+      const entry = nodes[findLastIndex(nodes, item => item.offset <= start)];
+      if (!entry) return undefined;
+      range.setStart(entry.node, start - entry.offset);
+      range.setEnd(entry.node, Math.min(entry.node.length, end - entry.offset));
+      const rect = Array.from(range.getClientRects()).find(box => box.width && box.height);
+      const line = rect && nearLine(lines, midpoint(rect) - paragraph.node.getBoundingClientRect().top);
+      layout.cues.set(index, line);
+      return line;
+    }
+    function timeAt(paragraph, y) {
+      if (!paragraph.words.length) return paragraph.s;
+      const layout = layoutFor(paragraph);
+      const target = nearLine(layout.lines, y - paragraph.node.getBoundingClientRect().top);
+      if (!target) return paragraph.s;
+      const before = findLastIndex(paragraph.words, (_, index) => lineForCue(paragraph, layout, index)?.top < target.top);
+      return (paragraph.words[before + 1] ?? paragraph.words.at(-1))[2];
+    }
+    function isFollowing() { return !player.hidden && following && !detached; }
+    function clear() {
+      highlight.hidden = true;
+      visibleLine = visibleParagraph = null;
+      cancelAnimationFrame(frame);
+      frame = 0;
+    }
+    function paint(time, force = false) {
+      if (player.hidden) return;
+      const at = Math.max(0, findLastIndex(paras, p => (p.words[0]?.[2] ?? p.s) <= time + .001));
+      const paragraph = paras[at];
+      if (!paragraph) return;
+      const layout = layoutFor(paragraph);
+      const index = Math.max(0, findLastIndex(paragraph.words, word => word[2] <= time + .001));
+      const line = paragraph.words.length ? lineForCue(paragraph, layout, index) : layout.lines[0];
+      if (!force && line === visibleLine && paragraph === visibleParagraph) return;
+      if (!line && !layout.fallback) {
+        const box = paragraph.node.getBoundingClientRect();
+        layout.fallback = {top: 0, bottom: box.height, left: box.left, right: box.right};
+      }
+      const position = line || layout.fallback;
+      visibleLine = line; visibleParagraph = paragraph;
+      if (active !== paragraph.node) {
+        active?.classList.remove('playing');
+        active = paragraph.node;
+        active.classList.add('playing');
+      }
+      const top = paragraph.node.getBoundingClientRect().top;
+      const origin = reader.getBoundingClientRect();
+      Object.assign(highlight.style, {
+        top: `${top + position.top - origin.top}px`, left: `${position.left - origin.left}px`,
+        width: `${position.right - position.left}px`, height: `${position.bottom - position.top}px`,
+      });
+      highlight.hidden = false;
+      if (isFollowing() && !document.querySelector('dialog[open]')) {
+        const center = (head.getBoundingClientRect().bottom + player.getBoundingClientRect().top) / 2;
+        const delta = top + midpoint(position) - center;
+        if (Math.abs(delta) > .75) moveTo(window.scrollY + delta);
+      }
+    }
+    function refresh() {
+      layouts = new WeakMap();
+      paint(audioTime, true);
+    }
+    function tick() {
+      frame = 0;
+      if (audio.paused || player.hidden) return;
+      if (!audio.seeking && audio.readyState >= 2) paint(audio.currentTime);
+      frame = requestAnimationFrame(tick);
+    }
+    audio.addEventListener('playing', () => { if (!frame) frame = requestAnimationFrame(tick); });
+    const layoutObserver = new ResizeObserver(refresh);
+    layoutObserver.observe(reader);
+    layoutObserver.observe(player);
+    document.fonts?.ready.then(refresh);
+    return { paint, timeAt, refresh, clear, following: isFollowing };
+  }
+
   function focusAudio(force = false) {
     const node = activeSpan || active || (force && paraAt(audioTime)?.node);
     if (!node || document.querySelector('dialog[open]')) return;
@@ -293,8 +450,13 @@
     const bottom = player.getBoundingClientRect().top;
     if (force || box.bottom < readLine() || box.top > bottom - 36) moveTo(window.scrollY + box.top - Math.max(readLine(), window.innerHeight * .25));
   }
-  function paintAudio() {
+  function paintAudio(forceLine = false) {
     if (!audio || player.hidden) return;
+    if (lineFollow) linePainter.paint(audioTime, forceLine);
+    else paintLegacyHighlight();
+    if (!scrubbing) { bar.value = audioTime; displayTime(audioTime); }
+  }
+  function paintLegacyHighlight() {
     const p = paraAt(audioTime);
     const node = p && audioTime >= p.s - .002 && audioTime <= p.e + .002 ? p.node : null;
     const spanIndex = node ? Math.max(0, findLastIndex(p.subs, s => s[0] <= audioTime + .001)) : -1;
@@ -308,14 +470,18 @@
         if (rect.bottom < readLine() || rect.top > player.getBoundingClientRect().top) setDetached(true);
       }
     }
-    if (!scrubbing) { bar.value = audioTime; displayTime(audioTime); }
+  }
+  function setLineFollowing() {
+    following = ui.follow = $('follow').checked = true;
+    write(prefix + 'ui', ui);
   }
   function returnToAudio() {
     returnAfterSeek = false;
     if (audio.readyState >= 1) audioTime = audio.currentTime;
     setDetached(false);
-    paintAudio();
-    focusAudio(true);
+    if (lineFollow) setLineFollowing();
+    paintAudio(true);
+    if (!lineFollow) focusAudio(true);
     queueSave();
   }
   function displayTime(t) {
@@ -326,24 +492,33 @@
     audioTime = clamp(value, 0, Number(bar.max));
     if (audio.readyState >= 1) { pendingTime = null; audio.currentTime = audioTime; }
     else pendingTime = audioTime;
-    paintAudio(); queueSave();
+    paintAudio(true); queueSave();
   }
   function play() { audio.play().catch(() => { toast(audio.error ? '音频暂时无法载入' : '请轻点播放继续听书'); }); }
+  function setListening(enabled) {
+    if (!lineFollow) { document.body.classList.toggle('listening', enabled); return; }
+    const scroll = window.scrollY;
+    const before = anchors[0].getBoundingClientRect().top + scroll;
+    document.body.classList.toggle('listening', enabled);
+    const after = anchors[0].getBoundingClientRect().top + window.scrollY;
+    moveTo(scroll + after - before);
+  }
   function openPlayer(t) {
-    tools(false); player.hidden = false; document.body.classList.add('listening'); $('listen').setAttribute('aria-pressed', 'true');
+    tools(false); player.hidden = false; setListening(true); $('listen').setAttribute('aria-pressed', 'true');
     if (!audio.hasAttribute('src') || audio.error) { audio.preload = 'metadata'; audio.src = data.audio; audio.load(); }
     seek(t); play();
   }
   function closePlayer() {
     returnAfterSeek = false;
-    audio.pause(); player.hidden = true; document.body.classList.remove('listening'); $('listen').setAttribute('aria-pressed', 'false');
+    audio.pause(); player.hidden = true; setListening(false); $('listen').setAttribute('aria-pressed', 'false');
+    linePainter?.clear();
     active?.classList.remove('playing'); activeSpan?.classList.remove('on'); active = activeSpan = null; setDetached(false);
     (toolSheet.matches ? $('mobile-menu') : $('listen')).focus({ preventScroll: true });
   }
   function step(direction) {
     const index = findLastIndex(times, t => t <= audioTime + .05);
     const target = times[clamp(index + direction, 0, times.length - 1)];
-    if (target != null) { seek(target); if (!detached) focusAudio(true); }
+    if (target != null) { seek(target); if (!lineFollow && !detached) focusAudio(true); }
   }
   function installAudio() {
     bar.max = data.duration;
@@ -352,7 +527,7 @@
       if (!player.hidden) { tools(false); $('btn-play').focus(); return; }
       const t = audioTime || timeAtReadingPosition();
       const p = paraAt(t), box = p?.node.getBoundingClientRect();
-      setDetached(!!box && (box.bottom < readLine() || box.top > window.innerHeight - 80));
+      setDetached(!lineFollow && !!box && (box.bottom < readLine() || box.top > window.innerHeight - 80));
       openPlayer(t);
     };
     $('btn-play').onclick = () => { if (audio.paused) play(); else audio.pause(); };
@@ -375,7 +550,11 @@
       rate = speeds[(speeds.indexOf(rate) + 1) % speeds.length];
       audio.playbackRate = rate; $('btn-rate').textContent = rate + '×'; write(prefix + 'rate', rate);
     };
-    $('follow').onchange = e => { following = ui.follow = e.target.checked; write(prefix + 'ui', ui); };
+    $('follow').onchange = e => {
+      following = ui.follow = e.target.checked;
+      if (lineFollow && following) { setDetached(false); paintAudio(true); }
+      write(prefix + 'ui', ui);
+    };
     $('auto-next').onchange = e => { autoNext = e.target.checked; write(prefix + 'autonext', autoNext); };
     bar.addEventListener('input', () => { scrubbing = true; displayTime(Number(bar.value)); });
     bar.addEventListener('change', () => { scrubbing = false; seek(Number(bar.value)); });
@@ -385,11 +564,18 @@
       audio.playbackRate = rate; if (pendingTime !== null) seek(pendingTime);
       if (returnAfterSeek && !audio.seeking) returnToAudio();
     });
-    audio.addEventListener('seeked', () => { if (returnAfterSeek && !audio.seeking) returnToAudio(); });
+    audio.addEventListener('seeked', () => {
+      if (returnAfterSeek && !audio.seeking) returnToAudio();
+      else if (lineFollow && pendingTime === null) { audioTime = audio.currentTime; paintAudio(true); }
+    });
     audio.addEventListener('timeupdate', () => { if (pendingTime === null && audio.readyState >= 1) audioTime = audio.currentTime; paintAudio(); queueSave(); });
     for (const name of ['play', 'pause']) audio.addEventListener(name, () => {
       $('btn-play').setAttribute('aria-label', audio.paused ? '播放' : '暂停'); setIcon($('btn-play'), audio.paused ? 'play' : 'pause');
-      if (audio.paused && pendingTime === null && audio.readyState >= 1) { audioTime = audio.currentTime; persist(); }
+      if (audio.paused && pendingTime === null && audio.readyState >= 1) {
+        audioTime = audio.currentTime;
+        if (lineFollow) paintAudio();
+        persist();
+      }
     });
     audio.addEventListener('error', () => {
       returnAfterSeek = false;
@@ -415,6 +601,7 @@
     if (!player.hidden && (e.key === 'ArrowLeft' || e.key === 'ArrowRight')) { e.preventDefault(); step(e.key === 'ArrowLeft' ? -1 : 1); }
   });
   applyUI();
+  if (lineFollow) linePainter = makeLinePainter();
   if (audio) installAudio();
   const params = new URLSearchParams(location.search);
   const hash = location.hash.slice(1);
@@ -423,7 +610,7 @@
   let destination = saved;
   if (nextAudio) destination = { a: anchors[0].id, top: true };
   else if (params.has('anchor')) destination = { a: params.get('anchor'), r: Number(params.get('r')) || 0 };
-  else if (params.has('time')) destination = { a: paraAt(Number(params.get('time')))?.id };
+  else if (params.has('time')) destination = { a: paraAt(recordingTime(params.get('time'), params.get('recording')))?.id };
   else if (hash) destination = { a: hash };
   restore(destination);
   if (params.has('anchor') || params.has('time') || hash && $(hash)) {

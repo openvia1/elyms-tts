@@ -256,3 +256,25 @@ legend { padding: 0; margin-bottom: 6px; }
   #btn-prev, #btn-play, #btn-next, #btn-rate, #close-player { grid-row: 2; }
 }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition-duration: 0s !important; scroll-behavior: auto !important; } }
+
+body.line-audio.listening .paper {
+  padding-top: max(clamp(18px, 4vw, 58px), 50vh);
+  padding-bottom: max(150px, calc(50vh + 90px));
+  overflow-anchor: none;
+}
+body.line-audio #reader { position: relative; isolation: isolate; }
+body.line-audio .player button { touch-action: manipulation; }
+body.line-audio #reader .spoken-table { white-space: pre-wrap; text-align: left; }
+#line-highlight {
+  position: absolute;
+  z-index: -1;
+  pointer-events: none;
+  border-radius: 4px;
+  background: var(--highlight);
+  box-shadow: 0 0 0 2px var(--highlight);
+}
+.audio-edition {
+  margin: .55em 0;
+  color: var(--rust);
+  font-size: 13px;
+}
